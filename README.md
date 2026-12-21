@@ -2,7 +2,7 @@
 
 [Play Game of Countries](https://gameofcountries.org/)
 
-Game of Countries is a free, non-commercial educational game (early version): learn about the world’s countries by playing. Inspired by Tradle.  No ads, tracking, cookies or accounts. Made with the help of AI.
+Game of Countries is a free, non-commercial educational game. Learn about the world’s countries by playing. Inspired by Tradle. No ads, tracking, cookies or accounts. Made with the help of AI.
 
 Can you identify a country from its goods exports or electricity mix? Make up to
 six guesses by typing a name or selecting a country on the map, then explore the country's economy, population, geography and energy
