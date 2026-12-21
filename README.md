@@ -51,12 +51,9 @@ not deploy the official website.
 
 ## Reuse and attribution
 
-You can use, modify and share the software for free under the [MIT licence](LICENSE).
-
-The project’s original educational text, guides and contributions to the dataset
-are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Credit Game of Countries, link to this repository and the licence, and identify
-your changes.
+You can use, modify and share the project’s original work under the
+[MIT licence](LICENSE). This includes the code, guides, educational text
+and the project’s own contributions to the dataset.
 
 Read the [data notice](docs/DATA-NOTICE.md) before reusing data. Third parties
 retain their rights. For example, FAO restricts using its data to promote a
