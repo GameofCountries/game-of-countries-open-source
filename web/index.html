@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Game of Countries</title>
+    <meta name="description" content="Guess a country from its exports or electricity mix, or compare two countries in a single pick. Play all three geography games for free." />
+    <!-- favicon.ico for browsers without SVG favicons (Safari before 26); the SVG for the rest. -->
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- The game data download starts with the script's, instead of after it has run (src/lib/data.ts fetches the
+         same relative URL; crossorigin matches fetch()'s request mode, so the browser reuses this response). -->
+    <link rel="preload" href="__GAME_PRELOAD__" as="fetch" type="application/json" crossorigin="anonymous" />
+    <!-- Link previews (Reddit, LinkedIn and others). -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Game of Countries" />
+    <meta property="og:title" content="Game of Countries · Three free geography games" />
+    <meta property="og:description" content="Guess a country from its exports or electricity mix, or compare two countries in a single pick. Play all three geography games for free." />
+    <meta name="twitter:title" content="Game of Countries · Three free geography games" />
+    <meta name="twitter:description" content="Guess a country from its exports or electricity mix, or compare two countries in a single pick. Play all three geography games for free." />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121212" />
+    <script>
+      // Apply a saved light/dark choice before the page draws, so it does not flash.
+      try {
+        var t = JSON.parse(localStorage.getItem('cg1:pref:theme') || '""');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <main class="shell boot">
+        <header class="top starting">
+          <h1 class="serif brand-name">Game of Countries</h1>
+        </header>
+        <div class="game-loading muted" role="status">Loading the game…</div>
+        <noscript>Enable JavaScript and reload to play Exports, Electricity mix and Compare.</noscript>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+group,label,hs2_from,hs2_to
+animal_products,Animal products,01,05
+plant_products,"Fruit, vegetables and grains",06,14
+food_drink,"Food, drink and tobacco",15,24
+minerals_ores,Minerals and ores,25,26
+fuels,"Fuels (oil, gas, coal)",27,27
+chemicals,Chemicals and medicines,28,38
+plastics_rubber,Plastics and rubber,39,40
+textiles_clothing,"Textiles, clothing and leather",41,43
+wood_paper,Wood and paper,44,49
+textiles_clothing,"Textiles, clothing and leather",50,67
+stone_glass,"Stone, ceramics and glass",68,70
+precious,Gold and precious stones,71,71
+metals,Metals,72,83
+machinery_electronics,Machinery and electronics,84,85
+vehicles,"Vehicles, ships and aircraft",86,89
+instruments,Instruments and medical devices,90,92
+other,Other manufactured goods,93,99

@@ -1,0 +1,24 @@
+section,hscode,description,parent,level
+II,10,Test product 10,TOTAL,2
+II,1001,Test product 1001,10,4
+II,100199,Test product 100199,1001,6
+IV,22,Test product 22,TOTAL,2
+IV,2204,Test product 2204,22,4
+IV,220421,Test product 220421,2204,6
+V,27,Test product 27,TOTAL,2
+V,2709,Test product 2709,27,4
+V,270900,Test product 270900,2709,6
+VI,30,Test product 30,TOTAL,2
+VI,3004,Test product 3004,30,4
+VI,300490,Test product 300490,3004,6
+XVI,85,Test product 85,TOTAL,2
+XVI,8542,Test product 8542,85,4
+XVI,854231,Test product 854231,8542,6
+XVII,87,Test product 87,TOTAL,2
+XVII,8703,Test product 8703,87,4
+XVII,870323,Test product 870323,8703,6
+XVII,8708,Test product 8708,87,4
+XVII,870899,Test product 870899,8708,6
+XVII,88,Test product 88,TOTAL,2
+XVII,8802,Test product 8802,88,4
+XVII,880240,Test product 880240,8802,6

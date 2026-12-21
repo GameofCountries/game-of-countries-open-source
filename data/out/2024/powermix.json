@@ -1,0 +1,5565 @@
+{
+ "AFG": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.018,
+    "twh": 0.03
+   },
+   "hydro": {
+    "share": 0.4499,
+    "twh": 0.75
+   },
+   "other_fossil": {
+    "share": 0.06,
+    "twh": 0.1
+   },
+   "solar": {
+    "share": 0.4721,
+    "twh": 0.787
+   }
+  },
+  "src": "ember",
+  "total": 1.667,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "AGO": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0032,
+    "twh": 0.05
+   },
+   "gas": {
+    "share": 0.0884,
+    "twh": 1.4
+   },
+   "hydro": {
+    "share": 0.6947,
+    "twh": 11.0
+   },
+   "other_fossil": {
+    "share": 0.1705,
+    "twh": 2.7
+   },
+   "solar": {
+    "share": 0.0432,
+    "twh": 0.684
+   }
+  },
+  "src": "ember",
+  "total": 15.834,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ALB": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.9272,
+    "twh": 8.0
+   },
+   "solar": {
+    "share": 0.0728,
+    "twh": 0.628
+   }
+  },
+  "src": "ember",
+  "total": 8.628,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ARE": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0038,
+    "twh": 0.68
+   },
+   "gas": {
+    "share": 0.6933,
+    "twh": 124.284
+   },
+   "nuclear": {
+    "share": 0.2176,
+    "twh": 39.0
+   },
+   "other_fossil": {
+    "share": 0.0036,
+    "twh": 0.639
+   },
+   "solar": {
+    "share": 0.0805,
+    "twh": 14.433
+   },
+   "wind": {
+    "share": 0.0012,
+    "twh": 0.222
+   }
+  },
+  "src": "ember",
+  "total": 179.258,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ARG": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0171,
+    "twh": 2.624
+   },
+   "coal": {
+    "share": 0.0086,
+    "twh": 1.326
+   },
+   "gas": {
+    "share": 0.5394,
+    "twh": 82.86
+   },
+   "hydro": {
+    "share": 0.1919,
+    "twh": 29.482
+   },
+   "nuclear": {
+    "share": 0.068,
+    "twh": 10.449
+   },
+   "other_fossil": {
+    "share": 0.0413,
+    "twh": 6.345
+   },
+   "solar": {
+    "share": 0.0284,
+    "twh": 4.364
+   },
+   "wind": {
+    "share": 0.1052,
+    "twh": 16.165
+   }
+  },
+  "src": "ember",
+  "total": 153.615,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ARM": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.4023,
+    "twh": 3.52
+   },
+   "hydro": {
+    "share": 0.2286,
+    "twh": 2.0
+   },
+   "nuclear": {
+    "share": 0.3006,
+    "twh": 2.63
+   },
+   "solar": {
+    "share": 0.0686,
+    "twh": 0.6
+   }
+  },
+  "src": "ember",
+  "total": 8.75,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ATG": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.9264,
+    "twh": 0.34
+   },
+   "solar": {
+    "share": 0.0736,
+    "twh": 0.027
+   }
+  },
+  "src": "ember",
+  "total": 0.367,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "AUS": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0121,
+    "twh": 3.43
+   },
+   "coal": {
+    "share": 0.4501,
+    "twh": 127.804
+   },
+   "gas": {
+    "share": 0.172,
+    "twh": 48.844
+   },
+   "hydro": {
+    "share": 0.047,
+    "twh": 13.337
+   },
+   "other_fossil": {
+    "share": 0.0203,
+    "twh": 5.762
+   },
+   "solar": {
+    "share": 0.1826,
+    "twh": 51.849
+   },
+   "wind": {
+    "share": 0.1159,
+    "twh": 32.894
+   }
+  },
+  "src": "ember",
+  "total": 283.92,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "AUT": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0595,
+    "twh": 4.67
+   },
+   "gas": {
+    "share": 0.0961,
+    "twh": 7.54
+   },
+   "hydro": {
+    "share": 0.5825,
+    "twh": 45.71
+   },
+   "other_fossil": {
+    "share": 0.0417,
+    "twh": 3.27
+   },
+   "solar": {
+    "share": 0.1037,
+    "twh": 8.14
+   },
+   "wind": {
+    "share": 0.1166,
+    "twh": 9.147
+   }
+  },
+  "src": "ember",
+  "total": 78.477,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "AZE": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0035,
+    "twh": 0.1
+   },
+   "gas": {
+    "share": 0.8689,
+    "twh": 24.5
+   },
+   "hydro": {
+    "share": 0.1064,
+    "twh": 3.0
+   },
+   "other_fossil": {
+    "share": 0.0025,
+    "twh": 0.07
+   },
+   "solar": {
+    "share": 0.0155,
+    "twh": 0.438
+   },
+   "wind": {
+    "share": 0.0032,
+    "twh": 0.09
+   }
+  },
+  "src": "ember",
+  "total": 28.198,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BDI": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0193,
+    "twh": 0.01
+   },
+   "hydro": {
+    "share": 0.695,
+    "twh": 0.36
+   },
+   "other_fossil": {
+    "share": 0.2317,
+    "twh": 0.12
+   },
+   "solar": {
+    "share": 0.0541,
+    "twh": 0.028
+   }
+  },
+  "src": "ember",
+  "total": 0.518,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BEL": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0475,
+    "twh": 3.61
+   },
+   "gas": {
+    "share": 0.1865,
+    "twh": 14.17
+   },
+   "hydro": {
+    "share": 0.0072,
+    "twh": 0.55
+   },
+   "nuclear": {
+    "share": 0.4113,
+    "twh": 31.25
+   },
+   "other_fossil": {
+    "share": 0.0501,
+    "twh": 3.81
+   },
+   "solar": {
+    "share": 0.1127,
+    "twh": 8.56
+   },
+   "wind": {
+    "share": 0.1846,
+    "twh": 14.028
+   }
+  },
+  "src": "ember",
+  "total": 75.978,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BEN": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.6078,
+    "twh": 0.73
+   },
+   "other_fossil": {
+    "share": 0.1998,
+    "twh": 0.24
+   },
+   "solar": {
+    "share": 0.1923,
+    "twh": 0.231
+   }
+  },
+  "src": "ember",
+  "total": 1.201,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BFA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0458,
+    "twh": 0.09
+   },
+   "hydro": {
+    "share": 0.0458,
+    "twh": 0.09
+   },
+   "other_fossil": {
+    "share": 0.7132,
+    "twh": 1.4
+   },
+   "solar": {
+    "share": 0.1951,
+    "twh": 0.383
+   }
+  },
+  "src": "ember",
+  "total": 1.963,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BGD": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.1987,
+    "twh": 20.29
+   },
+   "gas": {
+    "share": 0.6563,
+    "twh": 67.03
+   },
+   "hydro": {
+    "share": 0.0069,
+    "twh": 0.7
+   },
+   "other_fossil": {
+    "share": 0.1224,
+    "twh": 12.5
+   },
+   "solar": {
+    "share": 0.0159,
+    "twh": 1.619
+   }
+  },
+  "src": "ember",
+  "total": 102.139,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BGR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0449,
+    "twh": 1.72
+   },
+   "coal": {
+    "share": 0.2289,
+    "twh": 8.76
+   },
+   "gas": {
+    "share": 0.0533,
+    "twh": 2.04
+   },
+   "hydro": {
+    "share": 0.0729,
+    "twh": 2.79
+   },
+   "nuclear": {
+    "share": 0.4123,
+    "twh": 15.78
+   },
+   "other_fossil": {
+    "share": 0.0068,
+    "twh": 0.26
+   },
+   "solar": {
+    "share": 0.1434,
+    "twh": 5.49
+   },
+   "wind": {
+    "share": 0.0375,
+    "twh": 1.435
+   }
+  },
+  "src": "ember",
+  "total": 38.275,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BHR": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.9974,
+    "twh": 37.85
+   },
+   "solar": {
+    "share": 0.0026,
+    "twh": 0.1
+   }
+  },
+  "src": "ember",
+  "total": 37.95,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BHS": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.9794,
+    "twh": 2.23
+   },
+   "solar": {
+    "share": 0.0206,
+    "twh": 0.047
+   }
+  },
+  "src": "ember",
+  "total": 2.277,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BIH": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0026,
+    "twh": 0.04
+   },
+   "coal": {
+    "share": 0.5875,
+    "twh": 9.143
+   },
+   "hydro": {
+    "share": 0.3504,
+    "twh": 5.454
+   },
+   "other_fossil": {
+    "share": 0.0096,
+    "twh": 0.15
+   },
+   "solar": {
+    "share": 0.0263,
+    "twh": 0.409
+   },
+   "wind": {
+    "share": 0.0236,
+    "twh": 0.367
+   }
+  },
+  "src": "ember",
+  "total": 15.563,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BLR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.012,
+    "twh": 0.55
+   },
+   "coal": {
+    "share": 0.0004,
+    "twh": 0.02
+   },
+   "gas": {
+    "share": 0.5887,
+    "twh": 27.0
+   },
+   "hydro": {
+    "share": 0.0087,
+    "twh": 0.4
+   },
+   "nuclear": {
+    "share": 0.3421,
+    "twh": 15.69
+   },
+   "other_fossil": {
+    "share": 0.0371,
+    "twh": 1.7
+   },
+   "solar": {
+    "share": 0.0067,
+    "twh": 0.307
+   },
+   "wind": {
+    "share": 0.0044,
+    "twh": 0.2
+   }
+  },
+  "src": "ember",
+  "total": 45.867,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BLZ": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.3285,
+    "twh": 0.16
+   },
+   "hydro": {
+    "share": 0.4928,
+    "twh": 0.24
+   },
+   "other_fossil": {
+    "share": 0.1232,
+    "twh": 0.06
+   },
+   "solar": {
+    "share": 0.0554,
+    "twh": 0.027
+   }
+  },
+  "src": "ember",
+  "total": 0.487,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BOL": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.031,
+    "twh": 0.42
+   },
+   "gas": {
+    "share": 0.6452,
+    "twh": 8.73
+   },
+   "hydro": {
+    "share": 0.2439,
+    "twh": 3.3
+   },
+   "other_fossil": {
+    "share": 0.0148,
+    "twh": 0.2
+   },
+   "solar": {
+    "share": 0.0296,
+    "twh": 0.4
+   },
+   "wind": {
+    "share": 0.0355,
+    "twh": 0.48
+   }
+  },
+  "src": "ember",
+  "total": 13.53,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BRA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0818,
+    "twh": 61.433
+   },
+   "coal": {
+    "share": 0.0188,
+    "twh": 14.126
+   },
+   "gas": {
+    "share": 0.0636,
+    "twh": 47.792
+   },
+   "hydro": {
+    "share": 0.5614,
+    "twh": 421.799
+   },
+   "nuclear": {
+    "share": 0.021,
+    "twh": 15.767
+   },
+   "other_fossil": {
+    "share": 0.0161,
+    "twh": 12.1
+   },
+   "solar": {
+    "share": 0.0941,
+    "twh": 70.665
+   },
+   "wind": {
+    "share": 0.1433,
+    "twh": 107.654
+   }
+  },
+  "src": "ember",
+  "total": 751.336,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BRB": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.0244,
+    "twh": 0.03
+   },
+   "other_fossil": {
+    "share": 0.798,
+    "twh": 0.98
+   },
+   "solar": {
+    "share": 0.1775,
+    "twh": 0.218
+   }
+  },
+  "src": "ember",
+  "total": 1.228,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BRN": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.1979,
+    "twh": 1.1
+   },
+   "gas": {
+    "share": 0.7915,
+    "twh": 4.4
+   },
+   "other_fossil": {
+    "share": 0.009,
+    "twh": 0.05
+   },
+   "solar": {
+    "share": 0.0016,
+    "twh": 0.009
+   }
+  },
+  "src": "ember",
+  "total": 5.559,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BTN": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.9995,
+    "twh": 11.0
+   },
+   "solar": {
+    "share": 0.0005,
+    "twh": 0.006
+   }
+  },
+  "src": "ember",
+  "total": 11.006,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "BWA": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.9664,
+    "twh": 3.37
+   },
+   "other_fossil": {
+    "share": 0.0143,
+    "twh": 0.05
+   },
+   "solar": {
+    "share": 0.0192,
+    "twh": 0.067
+   }
+  },
+  "src": "ember",
+  "total": 3.487,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CAF": {
+  "flag": "other_year",
+  "sources": {
+   "hydro": {
+    "share": 0.7292,
+    "twh": 0.14
+   },
+   "solar": {
+    "share": 0.2708,
+    "twh": 0.052
+   }
+  },
+  "src": "ember",
+  "total": 0.192,
+  "unit": "TWh",
+  "year": 2023
+ },
+ "CAN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0156,
+    "twh": 10.02
+   },
+   "coal": {
+    "share": 0.0256,
+    "twh": 16.443
+   },
+   "gas": {
+    "share": 0.1888,
+    "twh": 121.313
+   },
+   "hydro": {
+    "share": 0.5399,
+    "twh": 346.902
+   },
+   "nuclear": {
+    "share": 0.1323,
+    "twh": 84.995
+   },
+   "other_fossil": {
+    "share": 0.0113,
+    "twh": 7.233
+   },
+   "solar": {
+    "share": 0.0123,
+    "twh": 7.93
+   },
+   "wind": {
+    "share": 0.0743,
+    "twh": 47.748
+   }
+  },
+  "src": "ember",
+  "total": 642.584,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CHE": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0133,
+    "twh": 1.04
+   },
+   "gas": {
+    "share": 0.0034,
+    "twh": 0.266
+   },
+   "hydro": {
+    "share": 0.5735,
+    "twh": 44.947
+   },
+   "nuclear": {
+    "share": 0.3066,
+    "twh": 24.03
+   },
+   "other_fossil": {
+    "share": 0.0155,
+    "twh": 1.216
+   },
+   "other_renewables": {
+    "share": 0.0133,
+    "twh": 1.04
+   },
+   "solar": {
+    "share": 0.0723,
+    "twh": 5.668
+   },
+   "wind": {
+    "share": 0.0022,
+    "twh": 0.172
+   }
+  },
+  "src": "ember",
+  "total": 78.379,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CHL": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0564,
+    "twh": 5.0
+   },
+   "coal": {
+    "share": 0.153,
+    "twh": 13.56
+   },
+   "gas": {
+    "share": 0.143,
+    "twh": 12.67
+   },
+   "hydro": {
+    "share": 0.2934,
+    "twh": 26.0
+   },
+   "other_fossil": {
+    "share": 0.0036,
+    "twh": 0.32
+   },
+   "other_renewables": {
+    "share": 0.0051,
+    "twh": 0.45
+   },
+   "solar": {
+    "share": 0.2278,
+    "twh": 20.19
+   },
+   "wind": {
+    "share": 0.1177,
+    "twh": 10.43
+   }
+  },
+  "src": "ember",
+  "total": 88.62,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CHN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0124,
+    "twh": 124.183
+   },
+   "coal": {
+    "share": 0.5822,
+    "twh": 5836.352
+   },
+   "gas": {
+    "share": 0.032,
+    "twh": 320.719
+   },
+   "hydro": {
+    "share": 0.136,
+    "twh": 1363.81
+   },
+   "nuclear": {
+    "share": 0.045,
+    "twh": 450.85
+   },
+   "other_fossil": {
+    "share": 0.0093,
+    "twh": 93.014
+   },
+   "solar": {
+    "share": 0.0837,
+    "twh": 839.04
+   },
+   "wind": {
+    "share": 0.0995,
+    "twh": 997.04
+   }
+  },
+  "src": "ember",
+  "total": 10025.008,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CIV": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0091,
+    "twh": 0.1
+   },
+   "gas": {
+    "share": 0.6947,
+    "twh": 7.65
+   },
+   "hydro": {
+    "share": 0.2724,
+    "twh": 3.0
+   },
+   "other_fossil": {
+    "share": 0.0018,
+    "twh": 0.02
+   },
+   "solar": {
+    "share": 0.022,
+    "twh": 0.242
+   }
+  },
+  "src": "ember",
+  "total": 11.012,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CMR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0053,
+    "twh": 0.04
+   },
+   "gas": {
+    "share": 0.2127,
+    "twh": 1.6
+   },
+   "hydro": {
+    "share": 0.6952,
+    "twh": 5.23
+   },
+   "other_fossil": {
+    "share": 0.0465,
+    "twh": 0.35
+   },
+   "solar": {
+    "share": 0.0403,
+    "twh": 0.303
+   }
+  },
+  "src": "ember",
+  "total": 7.523,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "COD": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0007,
+    "twh": 0.01
+   },
+   "hydro": {
+    "share": 0.9874,
+    "twh": 13.4
+   },
+   "solar": {
+    "share": 0.0119,
+    "twh": 0.161
+   }
+  },
+  "src": "ember",
+  "total": 13.571,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "COG": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0055,
+    "twh": 0.03
+   },
+   "gas": {
+    "share": 0.7381,
+    "twh": 4.03
+   },
+   "hydro": {
+    "share": 0.2015,
+    "twh": 1.1
+   },
+   "other_fossil": {
+    "share": 0.0531,
+    "twh": 0.29
+   },
+   "solar": {
+    "share": 0.0018,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 5.46,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "COL": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0249,
+    "twh": 2.22
+   },
+   "coal": {
+    "share": 0.1216,
+    "twh": 10.851
+   },
+   "gas": {
+    "share": 0.208,
+    "twh": 18.569
+   },
+   "hydro": {
+    "share": 0.5478,
+    "twh": 48.897
+   },
+   "other_fossil": {
+    "share": 0.058,
+    "twh": 5.173
+   },
+   "solar": {
+    "share": 0.0382,
+    "twh": 3.408
+   },
+   "wind": {
+    "share": 0.0016,
+    "twh": 0.144
+   }
+  },
+  "src": "ember",
+  "total": 89.262,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "COM": {
+  "flag": "other_year",
+  "sources": {
+   "other_fossil": {
+    "share": 0.9333,
+    "twh": 0.14
+   },
+   "solar": {
+    "share": 0.0667,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 0.15,
+  "unit": "TWh",
+  "year": 2023
+ },
+ "CPV": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.7423,
+    "twh": 0.36
+   },
+   "solar": {
+    "share": 0.0928,
+    "twh": 0.045
+   },
+   "wind": {
+    "share": 0.1649,
+    "twh": 0.08
+   }
+  },
+  "src": "ember",
+  "total": 0.485,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CRI": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0055,
+    "twh": 0.06
+   },
+   "hydro": {
+    "share": 0.7279,
+    "twh": 8.0
+   },
+   "other_fossil": {
+    "share": 0.0009,
+    "twh": 0.01
+   },
+   "other_renewables": {
+    "share": 0.1456,
+    "twh": 1.6
+   },
+   "solar": {
+    "share": 0.0074,
+    "twh": 0.081
+   },
+   "wind": {
+    "share": 0.1128,
+    "twh": 1.24
+   }
+  },
+  "src": "ember",
+  "total": 10.991,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CUB": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0177,
+    "twh": 0.35
+   },
+   "gas": {
+    "share": 0.1341,
+    "twh": 2.65
+   },
+   "hydro": {
+    "share": 0.0061,
+    "twh": 0.12
+   },
+   "other_fossil": {
+    "share": 0.8094,
+    "twh": 16.0
+   },
+   "solar": {
+    "share": 0.0292,
+    "twh": 0.577
+   },
+   "wind": {
+    "share": 0.0035,
+    "twh": 0.07
+   }
+  },
+  "src": "ember",
+  "total": 19.767,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CYP": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0104,
+    "twh": 0.06
+   },
+   "other_fossil": {
+    "share": 0.7618,
+    "twh": 4.4
+   },
+   "solar": {
+    "share": 0.1922,
+    "twh": 1.11
+   },
+   "wind": {
+    "share": 0.0357,
+    "twh": 0.206
+   }
+  },
+  "src": "ember",
+  "total": 5.776,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "CZE": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0739,
+    "twh": 5.38
+   },
+   "coal": {
+    "share": 0.3641,
+    "twh": 26.52
+   },
+   "gas": {
+    "share": 0.052,
+    "twh": 3.79
+   },
+   "hydro": {
+    "share": 0.0365,
+    "twh": 2.66
+   },
+   "nuclear": {
+    "share": 0.4078,
+    "twh": 29.7
+   },
+   "other_fossil": {
+    "share": 0.0069,
+    "twh": 0.5
+   },
+   "solar": {
+    "share": 0.0493,
+    "twh": 3.59
+   },
+   "wind": {
+    "share": 0.0094,
+    "twh": 0.688
+   }
+  },
+  "src": "ember",
+  "total": 72.828,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "DEU": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.1039,
+    "twh": 51.08
+   },
+   "coal": {
+    "share": 0.2162,
+    "twh": 106.33
+   },
+   "gas": {
+    "share": 0.1594,
+    "twh": 78.41
+   },
+   "hydro": {
+    "share": 0.0485,
+    "twh": 23.83
+   },
+   "other_fossil": {
+    "share": 0.0415,
+    "twh": 20.39
+   },
+   "other_renewables": {
+    "share": 0.0004,
+    "twh": 0.22
+   },
+   "solar": {
+    "share": 0.1507,
+    "twh": 74.13
+   },
+   "wind": {
+    "share": 0.2794,
+    "twh": 137.429
+   }
+  },
+  "src": "ember",
+  "total": 491.819,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "DJI": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.2832,
+    "twh": 0.13
+   },
+   "solar": {
+    "share": 0.5643,
+    "twh": 0.259
+   },
+   "wind": {
+    "share": 0.1525,
+    "twh": 0.07
+   }
+  },
+  "src": "ember",
+  "total": 0.459,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "DMA": {
+  "flag": "other_year",
+  "sources": {
+   "hydro": {
+    "share": 0.125,
+    "twh": 0.02
+   },
+   "other_fossil": {
+    "share": 0.8125,
+    "twh": 0.13
+   },
+   "solar": {
+    "share": 0.0625,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 0.16,
+  "unit": "TWh",
+  "year": 2023
+ },
+ "DNK": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.2008,
+    "twh": 7.06
+   },
+   "coal": {
+    "share": 0.0498,
+    "twh": 1.75
+   },
+   "gas": {
+    "share": 0.0259,
+    "twh": 0.91
+   },
+   "hydro": {
+    "share": 0.0006,
+    "twh": 0.02
+   },
+   "other_fossil": {
+    "share": 0.0321,
+    "twh": 1.13
+   },
+   "solar": {
+    "share": 0.1075,
+    "twh": 3.78
+   },
+   "wind": {
+    "share": 0.5834,
+    "twh": 20.517
+   }
+  },
+  "src": "ember",
+  "total": 35.167,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "DOM": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0083,
+    "twh": 0.21
+   },
+   "coal": {
+    "share": 0.2852,
+    "twh": 7.2
+   },
+   "gas": {
+    "share": 0.2772,
+    "twh": 7.0
+   },
+   "hydro": {
+    "share": 0.0582,
+    "twh": 1.47
+   },
+   "other_fossil": {
+    "share": 0.2099,
+    "twh": 5.3
+   },
+   "solar": {
+    "share": 0.1096,
+    "twh": 2.768
+   },
+   "wind": {
+    "share": 0.0515,
+    "twh": 1.3
+   }
+  },
+  "src": "ember",
+  "total": 25.248,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "DZA": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.9865,
+    "twh": 95.0
+   },
+   "hydro": {
+    "share": 0.0002,
+    "twh": 0.02
+   },
+   "other_fossil": {
+    "share": 0.0034,
+    "twh": 0.33
+   },
+   "solar": {
+    "share": 0.0097,
+    "twh": 0.93
+   },
+   "wind": {
+    "share": 0.0002,
+    "twh": 0.02
+   }
+  },
+  "src": "ember",
+  "total": 96.3,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ECU": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0119,
+    "twh": 0.39
+   },
+   "gas": {
+    "share": 0.029,
+    "twh": 0.95
+   },
+   "hydro": {
+    "share": 0.7021,
+    "twh": 23.0
+   },
+   "other_fossil": {
+    "share": 0.2457,
+    "twh": 8.05
+   },
+   "solar": {
+    "share": 0.0043,
+    "twh": 0.14
+   },
+   "wind": {
+    "share": 0.007,
+    "twh": 0.23
+   }
+  },
+  "src": "ember",
+  "total": 32.76,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "EGY": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.7791,
+    "twh": 185.137
+   },
+   "hydro": {
+    "share": 0.0651,
+    "twh": 15.458
+   },
+   "other_fossil": {
+    "share": 0.1009,
+    "twh": 23.982
+   },
+   "solar": {
+    "share": 0.0289,
+    "twh": 6.87
+   },
+   "wind": {
+    "share": 0.026,
+    "twh": 6.177
+   }
+  },
+  "src": "ember",
+  "total": 237.624,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ERI": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.8403,
+    "twh": 0.4
+   },
+   "solar": {
+    "share": 0.1597,
+    "twh": 0.076
+   }
+  },
+  "src": "ember",
+  "total": 0.476,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ESP": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.022,
+    "twh": 6.17
+   },
+   "coal": {
+    "share": 0.0092,
+    "twh": 2.58
+   },
+   "gas": {
+    "share": 0.1863,
+    "twh": 52.34
+   },
+   "hydro": {
+    "share": 0.1225,
+    "twh": 34.41
+   },
+   "nuclear": {
+    "share": 0.1941,
+    "twh": 54.53
+   },
+   "other_fossil": {
+    "share": 0.0371,
+    "twh": 10.41
+   },
+   "other_renewables": {
+    "share": 0.0,
+    "twh": 0.01
+   },
+   "solar": {
+    "share": 0.2075,
+    "twh": 58.29
+   },
+   "wind": {
+    "share": 0.2213,
+    "twh": 62.182
+   }
+  },
+  "src": "ember",
+  "total": 280.922,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "EST": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.2145,
+    "twh": 1.34
+   },
+   "gas": {
+    "share": 0.0128,
+    "twh": 0.08
+   },
+   "hydro": {
+    "share": 0.0048,
+    "twh": 0.03
+   },
+   "other_fossil": {
+    "share": 0.4306,
+    "twh": 2.69
+   },
+   "solar": {
+    "share": 0.1713,
+    "twh": 1.07
+   },
+   "wind": {
+    "share": 0.166,
+    "twh": 1.037
+   }
+  },
+  "src": "ember",
+  "total": 6.247,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ETH": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0004,
+    "twh": 0.01
+   },
+   "hydro": {
+    "share": 0.9676,
+    "twh": 24.42
+   },
+   "other_renewables": {
+    "share": 0.0012,
+    "twh": 0.03
+   },
+   "solar": {
+    "share": 0.0031,
+    "twh": 0.078
+   },
+   "wind": {
+    "share": 0.0277,
+    "twh": 0.7
+   }
+  },
+  "src": "ember",
+  "total": 25.238,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "FIN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.126,
+    "twh": 10.39
+   },
+   "coal": {
+    "share": 0.0101,
+    "twh": 0.83
+   },
+   "gas": {
+    "share": 0.0099,
+    "twh": 0.82
+   },
+   "hydro": {
+    "share": 0.1734,
+    "twh": 14.3
+   },
+   "nuclear": {
+    "share": 0.3952,
+    "twh": 32.6
+   },
+   "other_fossil": {
+    "share": 0.0265,
+    "twh": 2.19
+   },
+   "solar": {
+    "share": 0.0114,
+    "twh": 0.94
+   },
+   "wind": {
+    "share": 0.2475,
+    "twh": 20.416
+   }
+  },
+  "src": "ember",
+  "total": 82.486,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "FJI": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.1023,
+    "twh": 0.12
+   },
+   "hydro": {
+    "share": 0.5115,
+    "twh": 0.6
+   },
+   "other_fossil": {
+    "share": 0.3581,
+    "twh": 0.42
+   },
+   "solar": {
+    "share": 0.0281,
+    "twh": 0.033
+   }
+  },
+  "src": "ember",
+  "total": 1.173,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "FRA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0189,
+    "twh": 10.68
+   },
+   "coal": {
+    "share": 0.0018,
+    "twh": 1.02
+   },
+   "gas": {
+    "share": 0.0321,
+    "twh": 18.1
+   },
+   "hydro": {
+    "share": 0.126,
+    "twh": 71.12
+   },
+   "nuclear": {
+    "share": 0.674,
+    "twh": 380.45
+   },
+   "other_fossil": {
+    "share": 0.0169,
+    "twh": 9.54
+   },
+   "other_renewables": {
+    "share": 0.001,
+    "twh": 0.57
+   },
+   "solar": {
+    "share": 0.0444,
+    "twh": 25.06
+   },
+   "wind": {
+    "share": 0.0849,
+    "twh": 47.952
+   }
+  },
+  "src": "ember",
+  "total": 564.492,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GAB": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0038,
+    "twh": 0.01
+   },
+   "gas": {
+    "share": 0.441,
+    "twh": 1.15
+   },
+   "hydro": {
+    "share": 0.3489,
+    "twh": 0.91
+   },
+   "other_fossil": {
+    "share": 0.2032,
+    "twh": 0.53
+   },
+   "solar": {
+    "share": 0.0031,
+    "twh": 0.008
+   }
+  },
+  "src": "ember",
+  "total": 2.608,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GBR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.1409,
+    "twh": 40.09
+   },
+   "coal": {
+    "share": 0.0067,
+    "twh": 1.9
+   },
+   "gas": {
+    "share": 0.3033,
+    "twh": 86.3
+   },
+   "hydro": {
+    "share": 0.0202,
+    "twh": 5.76
+   },
+   "nuclear": {
+    "share": 0.1427,
+    "twh": 40.59
+   },
+   "other_fossil": {
+    "share": 0.0402,
+    "twh": 11.45
+   },
+   "solar": {
+    "share": 0.052,
+    "twh": 14.79
+   },
+   "wind": {
+    "share": 0.2939,
+    "twh": 83.61
+   }
+  },
+  "src": "ember",
+  "total": 284.49,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GEO": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.1954,
+    "twh": 2.81
+   },
+   "hydro": {
+    "share": 0.7648,
+    "twh": 11.0
+   },
+   "solar": {
+    "share": 0.0336,
+    "twh": 0.483
+   },
+   "wind": {
+    "share": 0.0063,
+    "twh": 0.09
+   }
+  },
+  "src": "ember",
+  "total": 14.383,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GHA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0008,
+    "twh": 0.02
+   },
+   "gas": {
+    "share": 0.6031,
+    "twh": 14.91
+   },
+   "hydro": {
+    "share": 0.3479,
+    "twh": 8.6
+   },
+   "other_fossil": {
+    "share": 0.0231,
+    "twh": 0.57
+   },
+   "solar": {
+    "share": 0.0252,
+    "twh": 0.623
+   }
+  },
+  "src": "ember",
+  "total": 24.723,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GIN": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.7314,
+    "twh": 3.0
+   },
+   "other_fossil": {
+    "share": 0.2438,
+    "twh": 1.0
+   },
+   "solar": {
+    "share": 0.0249,
+    "twh": 0.102
+   }
+  },
+  "src": "ember",
+  "total": 4.102,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GMB": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.8932,
+    "twh": 0.51
+   },
+   "solar": {
+    "share": 0.1068,
+    "twh": 0.061
+   }
+  },
+  "src": "ember",
+  "total": 0.571,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GNB": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.9302,
+    "twh": 0.08
+   },
+   "solar": {
+    "share": 0.0698,
+    "twh": 0.006
+   }
+  },
+  "src": "ember",
+  "total": 0.086,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GNQ": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.7224,
+    "twh": 1.08
+   },
+   "hydro": {
+    "share": 0.2676,
+    "twh": 0.4
+   },
+   "other_fossil": {
+    "share": 0.0067,
+    "twh": 0.01
+   },
+   "solar": {
+    "share": 0.0033,
+    "twh": 0.005
+   }
+  },
+  "src": "ember",
+  "total": 1.495,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GRC": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0124,
+    "twh": 0.71
+   },
+   "coal": {
+    "share": 0.0573,
+    "twh": 3.27
+   },
+   "gas": {
+    "share": 0.3772,
+    "twh": 21.53
+   },
+   "hydro": {
+    "share": 0.0627,
+    "twh": 3.58
+   },
+   "other_fossil": {
+    "share": 0.0732,
+    "twh": 4.18
+   },
+   "solar": {
+    "share": 0.1973,
+    "twh": 11.26
+   },
+   "wind": {
+    "share": 0.2199,
+    "twh": 12.551
+   }
+  },
+  "src": "ember",
+  "total": 57.081,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GRD": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.96,
+    "twh": 0.24
+   },
+   "solar": {
+    "share": 0.04,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 0.25,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GTM": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.2201,
+    "twh": 3.5
+   },
+   "coal": {
+    "share": 0.1572,
+    "twh": 2.5
+   },
+   "hydro": {
+    "share": 0.3962,
+    "twh": 6.3
+   },
+   "other_fossil": {
+    "share": 0.1572,
+    "twh": 2.5
+   },
+   "other_renewables": {
+    "share": 0.0214,
+    "twh": 0.34
+   },
+   "solar": {
+    "share": 0.0245,
+    "twh": 0.39
+   },
+   "wind": {
+    "share": 0.0233,
+    "twh": 0.37
+   }
+  },
+  "src": "ember",
+  "total": 15.9,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "GUY": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0142,
+    "twh": 0.02
+   },
+   "gas": {
+    "share": 0.0071,
+    "twh": 0.01
+   },
+   "other_fossil": {
+    "share": 0.9413,
+    "twh": 1.33
+   },
+   "solar": {
+    "share": 0.0375,
+    "twh": 0.053
+   }
+  },
+  "src": "ember",
+  "total": 1.413,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "HND": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0674,
+    "twh": 0.84
+   },
+   "coal": {
+    "share": 0.0048,
+    "twh": 0.06
+   },
+   "hydro": {
+    "share": 0.3047,
+    "twh": 3.8
+   },
+   "other_fossil": {
+    "share": 0.441,
+    "twh": 5.5
+   },
+   "other_renewables": {
+    "share": 0.0281,
+    "twh": 0.35
+   },
+   "solar": {
+    "share": 0.094,
+    "twh": 1.172
+   },
+   "wind": {
+    "share": 0.0601,
+    "twh": 0.75
+   }
+  },
+  "src": "ember",
+  "total": 12.472,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "HRV": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0654,
+    "twh": 1.0
+   },
+   "coal": {
+    "share": 0.0523,
+    "twh": 0.8
+   },
+   "gas": {
+    "share": 0.2127,
+    "twh": 3.25
+   },
+   "hydro": {
+    "share": 0.4404,
+    "twh": 6.73
+   },
+   "other_fossil": {
+    "share": 0.0007,
+    "twh": 0.01
+   },
+   "solar": {
+    "share": 0.0537,
+    "twh": 0.82
+   },
+   "wind": {
+    "share": 0.1748,
+    "twh": 2.672
+   }
+  },
+  "src": "ember",
+  "total": 15.282,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "HTI": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.1452,
+    "twh": 0.16
+   },
+   "other_fossil": {
+    "share": 0.6352,
+    "twh": 0.7
+   },
+   "solar": {
+    "share": 0.2196,
+    "twh": 0.242
+   }
+  },
+  "src": "ember",
+  "total": 1.102,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "HUN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0482,
+    "twh": 1.83
+   },
+   "coal": {
+    "share": 0.0643,
+    "twh": 2.44
+   },
+   "gas": {
+    "share": 0.1878,
+    "twh": 7.13
+   },
+   "hydro": {
+    "share": 0.0061,
+    "twh": 0.23
+   },
+   "nuclear": {
+    "share": 0.4219,
+    "twh": 16.02
+   },
+   "other_fossil": {
+    "share": 0.0119,
+    "twh": 0.45
+   },
+   "other_renewables": {
+    "share": 0.0003,
+    "twh": 0.01
+   },
+   "solar": {
+    "share": 0.2423,
+    "twh": 9.2
+   },
+   "wind": {
+    "share": 0.0175,
+    "twh": 0.663
+   }
+  },
+  "src": "ember",
+  "total": 37.973,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "IDN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0457,
+    "twh": 23.17
+   },
+   "coal": {
+    "share": 0.6842,
+    "twh": 347.086
+   },
+   "gas": {
+    "share": 0.1413,
+    "twh": 71.681
+   },
+   "hydro": {
+    "share": 0.0657,
+    "twh": 33.351
+   },
+   "other_fossil": {
+    "share": 0.0263,
+    "twh": 13.316
+   },
+   "other_renewables": {
+    "share": 0.0331,
+    "twh": 16.772
+   },
+   "solar": {
+    "share": 0.0028,
+    "twh": 1.421
+   },
+   "wind": {
+    "share": 0.0009,
+    "twh": 0.467
+   }
+  },
+  "src": "ember",
+  "total": 507.264,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "IND": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0112,
+    "twh": 23.063
+   },
+   "coal": {
+    "share": 0.7373,
+    "twh": 1513.525
+   },
+   "gas": {
+    "share": 0.0276,
+    "twh": 56.604
+   },
+   "hydro": {
+    "share": 0.0763,
+    "twh": 156.655
+   },
+   "nuclear": {
+    "share": 0.0267,
+    "twh": 54.704
+   },
+   "other_fossil": {
+    "share": 0.0065,
+    "twh": 13.405
+   },
+   "solar": {
+    "share": 0.0746,
+    "twh": 153.167
+   },
+   "wind": {
+    "share": 0.0397,
+    "twh": 81.544
+   }
+  },
+  "src": "ember",
+  "total": 2052.667,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "IRL": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0322,
+    "twh": 1.0
+   },
+   "coal": {
+    "share": 0.0203,
+    "twh": 0.63
+   },
+   "gas": {
+    "share": 0.486,
+    "twh": 15.1
+   },
+   "hydro": {
+    "share": 0.0248,
+    "twh": 0.77
+   },
+   "other_fossil": {
+    "share": 0.0286,
+    "twh": 0.89
+   },
+   "solar": {
+    "share": 0.0351,
+    "twh": 1.09
+   },
+   "wind": {
+    "share": 0.373,
+    "twh": 11.591
+   }
+  },
+  "src": "ember",
+  "total": 31.071,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "IRN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0001,
+    "twh": 0.034
+   },
+   "coal": {
+    "share": 0.0018,
+    "twh": 0.729
+   },
+   "gas": {
+    "share": 0.7209,
+    "twh": 285.956
+   },
+   "hydro": {
+    "share": 0.0476,
+    "twh": 18.873
+   },
+   "nuclear": {
+    "share": 0.0177,
+    "twh": 7.037
+   },
+   "other_fossil": {
+    "share": 0.2042,
+    "twh": 81.017
+   },
+   "solar": {
+    "share": 0.0047,
+    "twh": 1.848
+   },
+   "wind": {
+    "share": 0.0029,
+    "twh": 1.169
+   }
+  },
+  "src": "ember",
+  "total": 396.663,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "IRQ": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.529,
+    "twh": 79.3
+   },
+   "hydro": {
+    "share": 0.0133,
+    "twh": 2.0
+   },
+   "other_fossil": {
+    "share": 0.4536,
+    "twh": 68.0
+   },
+   "solar": {
+    "share": 0.0041,
+    "twh": 0.61
+   }
+  },
+  "src": "ember",
+  "total": 149.91,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ISL": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.7066,
+    "twh": 13.46
+   },
+   "other_renewables": {
+    "share": 0.2924,
+    "twh": 5.57
+   },
+   "solar": {
+    "share": 0.0005,
+    "twh": 0.01
+   },
+   "wind": {
+    "share": 0.0005,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 19.05,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ISR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0014,
+    "twh": 0.11
+   },
+   "coal": {
+    "share": 0.143,
+    "twh": 11.5
+   },
+   "gas": {
+    "share": 0.7139,
+    "twh": 57.4
+   },
+   "hydro": {
+    "share": 0.0001,
+    "twh": 0.01
+   },
+   "other_fossil": {
+    "share": 0.005,
+    "twh": 0.4
+   },
+   "solar": {
+    "share": 0.1308,
+    "twh": 10.52
+   },
+   "wind": {
+    "share": 0.0057,
+    "twh": 0.46
+   }
+  },
+  "src": "ember",
+  "total": 80.4,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ITA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0644,
+    "twh": 17.23
+   },
+   "coal": {
+    "share": 0.0148,
+    "twh": 3.95
+   },
+   "gas": {
+    "share": 0.4432,
+    "twh": 118.59
+   },
+   "hydro": {
+    "share": 0.1986,
+    "twh": 53.13
+   },
+   "other_fossil": {
+    "share": 0.0403,
+    "twh": 10.78
+   },
+   "other_renewables": {
+    "share": 0.0212,
+    "twh": 5.67
+   },
+   "solar": {
+    "share": 0.1345,
+    "twh": 35.99
+   },
+   "wind": {
+    "share": 0.0831,
+    "twh": 22.224
+   }
+  },
+  "src": "ember",
+  "total": 267.564,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "JAM": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0119,
+    "twh": 0.06
+   },
+   "gas": {
+    "share": 0.5547,
+    "twh": 2.8
+   },
+   "hydro": {
+    "share": 0.0238,
+    "twh": 0.12
+   },
+   "other_fossil": {
+    "share": 0.2971,
+    "twh": 1.5
+   },
+   "solar": {
+    "share": 0.0551,
+    "twh": 0.278
+   },
+   "wind": {
+    "share": 0.0574,
+    "twh": 0.29
+   }
+  },
+  "src": "ember",
+  "total": 5.048,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "JOR": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.5687,
+    "twh": 14.67
+   },
+   "hydro": {
+    "share": 0.0008,
+    "twh": 0.02
+   },
+   "other_fossil": {
+    "share": 0.1279,
+    "twh": 3.3
+   },
+   "solar": {
+    "share": 0.2348,
+    "twh": 6.057
+   },
+   "wind": {
+    "share": 0.0678,
+    "twh": 1.75
+   }
+  },
+  "src": "ember",
+  "total": 25.797,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "JPN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.043,
+    "twh": 43.602
+   },
+   "coal": {
+    "share": 0.3226,
+    "twh": 327.465
+   },
+   "gas": {
+    "share": 0.3419,
+    "twh": 346.979
+   },
+   "hydro": {
+    "share": 0.0783,
+    "twh": 79.482
+   },
+   "nuclear": {
+    "share": 0.0837,
+    "twh": 84.906
+   },
+   "other_fossil": {
+    "share": 0.0243,
+    "twh": 24.701
+   },
+   "solar": {
+    "share": 0.0954,
+    "twh": 96.789
+   },
+   "wind": {
+    "share": 0.0109,
+    "twh": 11.051
+   }
+  },
+  "src": "ember",
+  "total": 1014.975,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "KAZ": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0,
+    "twh": 0.002
+   },
+   "coal": {
+    "share": 0.5839,
+    "twh": 69.398
+   },
+   "gas": {
+    "share": 0.262,
+    "twh": 31.136
+   },
+   "hydro": {
+    "share": 0.0949,
+    "twh": 11.285
+   },
+   "other_fossil": {
+    "share": 0.0043,
+    "twh": 0.512
+   },
+   "solar": {
+    "share": 0.0175,
+    "twh": 2.076
+   },
+   "wind": {
+    "share": 0.0374,
+    "twh": 4.45
+   }
+  },
+  "src": "ember",
+  "total": 118.859,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "KEN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0142,
+    "twh": 0.2
+   },
+   "hydro": {
+    "share": 0.2194,
+    "twh": 3.1
+   },
+   "other_fossil": {
+    "share": 0.08,
+    "twh": 1.13
+   },
+   "other_renewables": {
+    "share": 0.4247,
+    "twh": 6.0
+   },
+   "solar": {
+    "share": 0.1082,
+    "twh": 1.529
+   },
+   "wind": {
+    "share": 0.1536,
+    "twh": 2.17
+   }
+  },
+  "src": "ember",
+  "total": 14.129,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "KGZ": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.0968,
+    "twh": 1.53
+   },
+   "gas": {
+    "share": 0.012,
+    "twh": 0.19
+   },
+   "hydro": {
+    "share": 0.8859,
+    "twh": 14.0
+   },
+   "other_fossil": {
+    "share": 0.0032,
+    "twh": 0.05
+   },
+   "solar": {
+    "share": 0.0021,
+    "twh": 0.033
+   }
+  },
+  "src": "ember",
+  "total": 15.803,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "KHM": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0052,
+    "twh": 0.08
+   },
+   "coal": {
+    "share": 0.6092,
+    "twh": 9.43
+   },
+   "hydro": {
+    "share": 0.2823,
+    "twh": 4.37
+   },
+   "other_fossil": {
+    "share": 0.0342,
+    "twh": 0.53
+   },
+   "solar": {
+    "share": 0.0691,
+    "twh": 1.07
+   }
+  },
+  "src": "ember",
+  "total": 15.48,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "KIR": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.7143,
+    "twh": 0.03
+   },
+   "solar": {
+    "share": 0.2857,
+    "twh": 0.012
+   }
+  },
+  "src": "ember",
+  "total": 0.042,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "KNA": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.9292,
+    "twh": 0.21
+   },
+   "solar": {
+    "share": 0.0265,
+    "twh": 0.006
+   },
+   "wind": {
+    "share": 0.0442,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 0.226,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "KOR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0322,
+    "twh": 20.226
+   },
+   "coal": {
+    "share": 0.2971,
+    "twh": 186.508
+   },
+   "gas": {
+    "share": 0.2874,
+    "twh": 180.421
+   },
+   "hydro": {
+    "share": 0.0068,
+    "twh": 4.3
+   },
+   "nuclear": {
+    "share": 0.3007,
+    "twh": 188.754
+   },
+   "other_fossil": {
+    "share": 0.0102,
+    "twh": 6.389
+   },
+   "solar": {
+    "share": 0.0597,
+    "twh": 37.45
+   },
+   "wind": {
+    "share": 0.006,
+    "twh": 3.737
+   }
+  },
+  "src": "ember",
+  "total": 627.785,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "KWT": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.6208,
+    "twh": 57.42
+   },
+   "other_fossil": {
+    "share": 0.3568,
+    "twh": 33.0
+   },
+   "solar": {
+    "share": 0.0023,
+    "twh": 0.211
+   },
+   "wind": {
+    "share": 0.0201,
+    "twh": 1.86
+   }
+  },
+  "src": "ember",
+  "total": 92.491,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LAO": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0008,
+    "twh": 0.04
+   },
+   "coal": {
+    "share": 0.2329,
+    "twh": 12.18
+   },
+   "hydro": {
+    "share": 0.7647,
+    "twh": 40.0
+   },
+   "solar": {
+    "share": 0.0017,
+    "twh": 0.088
+   }
+  },
+  "src": "ember",
+  "total": 52.308,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LBN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0057,
+    "twh": 0.03
+   },
+   "hydro": {
+    "share": 0.1322,
+    "twh": 0.7
+   },
+   "other_fossil": {
+    "share": 0.5667,
+    "twh": 3.0
+   },
+   "solar": {
+    "share": 0.2935,
+    "twh": 1.554
+   },
+   "wind": {
+    "share": 0.0019,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 5.294,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LBR": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.5085,
+    "twh": 0.3
+   },
+   "other_fossil": {
+    "share": 0.4407,
+    "twh": 0.26
+   },
+   "solar": {
+    "share": 0.0508,
+    "twh": 0.03
+   }
+  },
+  "src": "ember",
+  "total": 0.59,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LBY": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.7257,
+    "twh": 25.78
+   },
+   "other_fossil": {
+    "share": 0.2477,
+    "twh": 8.8
+   },
+   "solar": {
+    "share": 0.0266,
+    "twh": 0.944
+   }
+  },
+  "src": "ember",
+  "total": 35.524,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LCA": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.9799,
+    "twh": 0.39
+   },
+   "solar": {
+    "share": 0.0201,
+    "twh": 0.008
+   }
+  },
+  "src": "ember",
+  "total": 0.398,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LKA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0097,
+    "twh": 0.171
+   },
+   "coal": {
+    "share": 0.3412,
+    "twh": 5.986
+   },
+   "hydro": {
+    "share": 0.3895,
+    "twh": 6.833
+   },
+   "other_fossil": {
+    "share": 0.1415,
+    "twh": 2.483
+   },
+   "other_renewables": {
+    "share": 0.0023,
+    "twh": 0.04
+   },
+   "solar": {
+    "share": 0.08,
+    "twh": 1.403
+   },
+   "wind": {
+    "share": 0.0357,
+    "twh": 0.626
+   }
+  },
+  "src": "ember",
+  "total": 17.542,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LSO": {
+  "flag": "other_year",
+  "skipped_years": [
+   2023,
+   2024
+  ],
+  "sources": {
+   "hydro": {
+    "share": 0.9979,
+    "twh": 0.48
+   },
+   "solar": {
+    "share": 0.0021,
+    "twh": 0.001
+   }
+  },
+  "src": "ember",
+  "total": 0.481,
+  "unit": "TWh",
+  "year": 2022
+ },
+ "LTU": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.1324,
+    "twh": 0.98
+   },
+   "gas": {
+    "share": 0.1135,
+    "twh": 0.84
+   },
+   "hydro": {
+    "share": 0.0595,
+    "twh": 0.44
+   },
+   "other_fossil": {
+    "share": 0.0432,
+    "twh": 0.32
+   },
+   "solar": {
+    "share": 0.1892,
+    "twh": 1.4
+   },
+   "wind": {
+    "share": 0.4622,
+    "twh": 3.421
+   }
+  },
+  "src": "ember",
+  "total": 7.401,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LUX": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.2792,
+    "twh": 0.44
+   },
+   "gas": {
+    "share": 0.0444,
+    "twh": 0.07
+   },
+   "hydro": {
+    "share": 0.0698,
+    "twh": 0.11
+   },
+   "other_fossil": {
+    "share": 0.0444,
+    "twh": 0.07
+   },
+   "solar": {
+    "share": 0.2589,
+    "twh": 0.408
+   },
+   "wind": {
+    "share": 0.3033,
+    "twh": 0.478
+   }
+  },
+  "src": "ember",
+  "total": 1.576,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "LVA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0978,
+    "twh": 0.62
+   },
+   "gas": {
+    "share": 0.2649,
+    "twh": 1.68
+   },
+   "hydro": {
+    "share": 0.5062,
+    "twh": 3.21
+   },
+   "solar": {
+    "share": 0.0852,
+    "twh": 0.54
+   },
+   "wind": {
+    "share": 0.0459,
+    "twh": 0.291
+   }
+  },
+  "src": "ember",
+  "total": 6.341,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MAR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0009,
+    "twh": 0.04
+   },
+   "coal": {
+    "share": 0.6005,
+    "twh": 26.18
+   },
+   "gas": {
+    "share": 0.0993,
+    "twh": 4.33
+   },
+   "hydro": {
+    "share": 0.0186,
+    "twh": 0.81
+   },
+   "other_fossil": {
+    "share": 0.0353,
+    "twh": 1.54
+   },
+   "solar": {
+    "share": 0.0828,
+    "twh": 3.609
+   },
+   "wind": {
+    "share": 0.1626,
+    "twh": 7.09
+   }
+  },
+  "src": "ember",
+  "total": 43.599,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MDA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0032,
+    "twh": 0.02
+   },
+   "gas": {
+    "share": 0.8212,
+    "twh": 5.2
+   },
+   "hydro": {
+    "share": 0.0505,
+    "twh": 0.32
+   },
+   "other_fossil": {
+    "share": 0.0347,
+    "twh": 0.22
+   },
+   "solar": {
+    "share": 0.0572,
+    "twh": 0.362
+   },
+   "wind": {
+    "share": 0.0332,
+    "twh": 0.21
+   }
+  },
+  "src": "ember",
+  "total": 6.332,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MDG": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0111,
+    "twh": 0.03
+   },
+   "coal": {
+    "share": 0.1845,
+    "twh": 0.5
+   },
+   "hydro": {
+    "share": 0.3321,
+    "twh": 0.9
+   },
+   "other_fossil": {
+    "share": 0.3321,
+    "twh": 0.9
+   },
+   "solar": {
+    "share": 0.1402,
+    "twh": 0.38
+   }
+  },
+  "src": "ember",
+  "total": 2.71,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MDV": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.8876,
+    "twh": 0.79
+   },
+   "solar": {
+    "share": 0.1124,
+    "twh": 0.1
+   }
+  },
+  "src": "ember",
+  "total": 0.89,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MEX": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0155,
+    "twh": 6.011
+   },
+   "coal": {
+    "share": 0.0361,
+    "twh": 14.012
+   },
+   "gas": {
+    "share": 0.71,
+    "twh": 275.509
+   },
+   "hydro": {
+    "share": 0.0619,
+    "twh": 24.033
+   },
+   "nuclear": {
+    "share": 0.0317,
+    "twh": 12.307
+   },
+   "other_fossil": {
+    "share": 0.025,
+    "twh": 9.711
+   },
+   "solar": {
+    "share": 0.0678,
+    "twh": 26.299
+   },
+   "wind": {
+    "share": 0.052,
+    "twh": 20.183
+   }
+  },
+  "src": "ember",
+  "total": 388.065,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MKD": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0093,
+    "twh": 0.06
+   },
+   "coal": {
+    "share": 0.3677,
+    "twh": 2.36
+   },
+   "gas": {
+    "share": 0.201,
+    "twh": 1.29
+   },
+   "hydro": {
+    "share": 0.2135,
+    "twh": 1.37
+   },
+   "other_fossil": {
+    "share": 0.0265,
+    "twh": 0.17
+   },
+   "solar": {
+    "share": 0.1558,
+    "twh": 1.0
+   },
+   "wind": {
+    "share": 0.0262,
+    "twh": 0.168
+   }
+  },
+  "src": "ember",
+  "total": 6.418,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MLI": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0117,
+    "twh": 0.07
+   },
+   "hydro": {
+    "share": 0.1531,
+    "twh": 0.92
+   },
+   "other_fossil": {
+    "share": 0.7989,
+    "twh": 4.8
+   },
+   "solar": {
+    "share": 0.0363,
+    "twh": 0.218
+   }
+  },
+  "src": "ember",
+  "total": 6.008,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MLT": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0046,
+    "twh": 0.01
+   },
+   "gas": {
+    "share": 0.8402,
+    "twh": 1.84
+   },
+   "other_fossil": {
+    "share": 0.0046,
+    "twh": 0.01
+   },
+   "solar": {
+    "share": 0.1507,
+    "twh": 0.33
+   }
+  },
+  "src": "ember",
+  "total": 2.19,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MMR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0118,
+    "twh": 0.27
+   },
+   "coal": {
+    "share": 0.0525,
+    "twh": 1.2
+   },
+   "gas": {
+    "share": 0.4378,
+    "twh": 10.0
+   },
+   "hydro": {
+    "share": 0.4378,
+    "twh": 10.0
+   },
+   "other_fossil": {
+    "share": 0.0053,
+    "twh": 0.12
+   },
+   "solar": {
+    "share": 0.0547,
+    "twh": 1.25
+   }
+  },
+  "src": "ember",
+  "total": 22.84,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MNE": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.4026,
+    "twh": 1.43
+   },
+   "hydro": {
+    "share": 0.4983,
+    "twh": 1.77
+   },
+   "solar": {
+    "share": 0.0169,
+    "twh": 0.06
+   },
+   "wind": {
+    "share": 0.0822,
+    "twh": 0.292
+   }
+  },
+  "src": "ember",
+  "total": 3.552,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MNG": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.8275,
+    "twh": 7.47
+   },
+   "hydro": {
+    "share": 0.0066,
+    "twh": 0.06
+   },
+   "other_fossil": {
+    "share": 0.0631,
+    "twh": 0.57
+   },
+   "solar": {
+    "share": 0.0462,
+    "twh": 0.417
+   },
+   "wind": {
+    "share": 0.0565,
+    "twh": 0.51
+   }
+  },
+  "src": "ember",
+  "total": 9.027,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MOZ": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0065,
+    "twh": 0.13
+   },
+   "gas": {
+    "share": 0.1555,
+    "twh": 3.13
+   },
+   "hydro": {
+    "share": 0.8096,
+    "twh": 16.3
+   },
+   "other_fossil": {
+    "share": 0.0075,
+    "twh": 0.15
+   },
+   "solar": {
+    "share": 0.0211,
+    "twh": 0.424
+   }
+  },
+  "src": "ember",
+  "total": 20.134,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MRT": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.0976,
+    "twh": 0.21
+   },
+   "other_fossil": {
+    "share": 0.7438,
+    "twh": 1.6
+   },
+   "solar": {
+    "share": 0.112,
+    "twh": 0.241
+   },
+   "wind": {
+    "share": 0.0465,
+    "twh": 0.1
+   }
+  },
+  "src": "ember",
+  "total": 2.151,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MUS": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0919,
+    "twh": 0.32
+   },
+   "coal": {
+    "share": 0.3848,
+    "twh": 1.34
+   },
+   "hydro": {
+    "share": 0.0316,
+    "twh": 0.11
+   },
+   "other_fossil": {
+    "share": 0.4193,
+    "twh": 1.46
+   },
+   "solar": {
+    "share": 0.0695,
+    "twh": 0.242
+   },
+   "wind": {
+    "share": 0.0029,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 3.482,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MWI": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0243,
+    "twh": 0.05
+   },
+   "hydro": {
+    "share": 0.8216,
+    "twh": 1.69
+   },
+   "other_fossil": {
+    "share": 0.0389,
+    "twh": 0.08
+   },
+   "solar": {
+    "share": 0.1152,
+    "twh": 0.237
+   }
+  },
+  "src": "ember",
+  "total": 2.057,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "MYS": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0081,
+    "twh": 1.706
+   },
+   "coal": {
+    "share": 0.4239,
+    "twh": 89.505
+   },
+   "gas": {
+    "share": 0.356,
+    "twh": 75.168
+   },
+   "hydro": {
+    "share": 0.1596,
+    "twh": 33.697
+   },
+   "other_fossil": {
+    "share": 0.0224,
+    "twh": 4.722
+   },
+   "solar": {
+    "share": 0.0302,
+    "twh": 6.369
+   }
+  },
+  "src": "ember",
+  "total": 211.167,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NAM": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.0202,
+    "twh": 0.04
+   },
+   "hydro": {
+    "share": 0.5056,
+    "twh": 1.0
+   },
+   "solar": {
+    "share": 0.4641,
+    "twh": 0.918
+   },
+   "wind": {
+    "share": 0.0101,
+    "twh": 0.02
+   }
+  },
+  "src": "ember",
+  "total": 1.978,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NER": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.1596,
+    "twh": 0.17
+   },
+   "gas": {
+    "share": 0.0469,
+    "twh": 0.05
+   },
+   "other_fossil": {
+    "share": 0.6573,
+    "twh": 0.7
+   },
+   "solar": {
+    "share": 0.1362,
+    "twh": 0.145
+   }
+  },
+  "src": "ember",
+  "total": 1.065,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NGA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0015,
+    "twh": 0.06
+   },
+   "gas": {
+    "share": 0.7167,
+    "twh": 28.17
+   },
+   "hydro": {
+    "share": 0.2341,
+    "twh": 9.2
+   },
+   "solar": {
+    "share": 0.0477,
+    "twh": 1.876
+   }
+  },
+  "src": "ember",
+  "total": 39.306,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NIC": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.1928,
+    "twh": 0.89
+   },
+   "hydro": {
+    "share": 0.1408,
+    "twh": 0.65
+   },
+   "other_fossil": {
+    "share": 0.3682,
+    "twh": 1.7
+   },
+   "other_renewables": {
+    "share": 0.1494,
+    "twh": 0.69
+   },
+   "solar": {
+    "share": 0.0275,
+    "twh": 0.127
+   },
+   "wind": {
+    "share": 0.1213,
+    "twh": 0.56
+   }
+  },
+  "src": "ember",
+  "total": 4.617,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NLD": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0546,
+    "twh": 6.68
+   },
+   "coal": {
+    "share": 0.0611,
+    "twh": 7.47
+   },
+   "gas": {
+    "share": 0.362,
+    "twh": 44.29
+   },
+   "hydro": {
+    "share": 0.0007,
+    "twh": 0.09
+   },
+   "nuclear": {
+    "share": 0.0292,
+    "twh": 3.57
+   },
+   "other_fossil": {
+    "share": 0.0403,
+    "twh": 4.93
+   },
+   "solar": {
+    "share": 0.1783,
+    "twh": 21.82
+   },
+   "wind": {
+    "share": 0.2738,
+    "twh": 33.494
+   }
+  },
+  "src": "ember",
+  "total": 122.344,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NOR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0015,
+    "twh": 0.24
+   },
+   "gas": {
+    "share": 0.0094,
+    "twh": 1.47
+   },
+   "hydro": {
+    "share": 0.8879,
+    "twh": 139.55
+   },
+   "other_fossil": {
+    "share": 0.0046,
+    "twh": 0.72
+   },
+   "solar": {
+    "share": 0.0038,
+    "twh": 0.594
+   },
+   "wind": {
+    "share": 0.0929,
+    "twh": 14.593
+   }
+  },
+  "src": "ember",
+  "total": 157.167,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NPL": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.9706,
+    "twh": 11.0
+   },
+   "solar": {
+    "share": 0.0285,
+    "twh": 0.323
+   },
+   "wind": {
+    "share": 0.0009,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 11.333,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NRU": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.7547,
+    "twh": 0.04
+   },
+   "solar": {
+    "share": 0.2453,
+    "twh": 0.013
+   }
+  },
+  "src": "ember",
+  "total": 0.053,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "NZL": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0177,
+    "twh": 0.78
+   },
+   "coal": {
+    "share": 0.0272,
+    "twh": 1.2
+   },
+   "gas": {
+    "share": 0.0976,
+    "twh": 4.31
+   },
+   "hydro": {
+    "share": 0.531,
+    "twh": 23.45
+   },
+   "other_fossil": {
+    "share": 0.0149,
+    "twh": 0.66
+   },
+   "other_renewables": {
+    "share": 0.2022,
+    "twh": 8.93
+   },
+   "solar": {
+    "share": 0.0117,
+    "twh": 0.518
+   },
+   "wind": {
+    "share": 0.0976,
+    "twh": 4.31
+   }
+  },
+  "src": "ember",
+  "total": 44.158,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "OMN": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.8853,
+    "twh": 44.8
+   },
+   "other_fossil": {
+    "share": 0.0375,
+    "twh": 1.9
+   },
+   "solar": {
+    "share": 0.0752,
+    "twh": 3.805
+   },
+   "wind": {
+    "share": 0.002,
+    "twh": 0.1
+   }
+  },
+  "src": "ember",
+  "total": 50.605,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PAK": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0049,
+    "twh": 0.74
+   },
+   "coal": {
+    "share": 0.1336,
+    "twh": 20.204
+   },
+   "gas": {
+    "share": 0.2795,
+    "twh": 42.274
+   },
+   "hydro": {
+    "share": 0.2533,
+    "twh": 38.319
+   },
+   "nuclear": {
+    "share": 0.153,
+    "twh": 23.148
+   },
+   "other_fossil": {
+    "share": 0.0216,
+    "twh": 3.27
+   },
+   "solar": {
+    "share": 0.1333,
+    "twh": 20.171
+   },
+   "wind": {
+    "share": 0.0208,
+    "twh": 3.145
+   }
+  },
+  "src": "ember",
+  "total": 151.271,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PAN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0036,
+    "twh": 0.05
+   },
+   "coal": {
+    "share": 0.0364,
+    "twh": 0.5
+   },
+   "gas": {
+    "share": 0.2039,
+    "twh": 2.8
+   },
+   "hydro": {
+    "share": 0.5191,
+    "twh": 7.13
+   },
+   "other_fossil": {
+    "share": 0.0728,
+    "twh": 1.0
+   },
+   "solar": {
+    "share": 0.0942,
+    "twh": 1.294
+   },
+   "wind": {
+    "share": 0.0699,
+    "twh": 0.96
+   }
+  },
+  "src": "ember",
+  "total": 13.734,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PER": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.01,
+    "twh": 0.6
+   },
+   "gas": {
+    "share": 0.3864,
+    "twh": 23.23
+   },
+   "hydro": {
+    "share": 0.5323,
+    "twh": 32.0
+   },
+   "other_fossil": {
+    "share": 0.007,
+    "twh": 0.42
+   },
+   "solar": {
+    "share": 0.0295,
+    "twh": 1.776
+   },
+   "wind": {
+    "share": 0.0348,
+    "twh": 2.09
+   }
+  },
+  "src": "ember",
+  "total": 60.116,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PHL": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0102,
+    "twh": 1.32
+   },
+   "coal": {
+    "share": 0.6146,
+    "twh": 79.36
+   },
+   "gas": {
+    "share": 0.1398,
+    "twh": 18.05
+   },
+   "hydro": {
+    "share": 0.0781,
+    "twh": 10.09
+   },
+   "other_fossil": {
+    "share": 0.0104,
+    "twh": 1.34
+   },
+   "other_renewables": {
+    "share": 0.0808,
+    "twh": 10.43
+   },
+   "solar": {
+    "share": 0.0545,
+    "twh": 7.037
+   },
+   "wind": {
+    "share": 0.0116,
+    "twh": 1.5
+   }
+  },
+  "src": "ember",
+  "total": 129.127,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PNG": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0021,
+    "twh": 0.01
+   },
+   "gas": {
+    "share": 0.1909,
+    "twh": 0.91
+   },
+   "hydro": {
+    "share": 0.2098,
+    "twh": 1.0
+   },
+   "other_fossil": {
+    "share": 0.5664,
+    "twh": 2.7
+   },
+   "other_renewables": {
+    "share": 0.021,
+    "twh": 0.1
+   },
+   "solar": {
+    "share": 0.0099,
+    "twh": 0.047
+   }
+  },
+  "src": "ember",
+  "total": 4.767,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "POL": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0462,
+    "twh": 7.95
+   },
+   "coal": {
+    "share": 0.5433,
+    "twh": 93.5
+   },
+   "gas": {
+    "share": 0.1189,
+    "twh": 20.46
+   },
+   "hydro": {
+    "share": 0.0123,
+    "twh": 2.11
+   },
+   "other_fossil": {
+    "share": 0.0264,
+    "twh": 4.55
+   },
+   "solar": {
+    "share": 0.1026,
+    "twh": 17.66
+   },
+   "wind": {
+    "share": 0.1503,
+    "twh": 25.864
+   }
+  },
+  "src": "ember",
+  "total": 172.094,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PRK": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.3406,
+    "twh": 9.23
+   },
+   "hydro": {
+    "share": 0.6273,
+    "twh": 17.0
+   },
+   "other_fossil": {
+    "share": 0.0258,
+    "twh": 0.7
+   },
+   "solar": {
+    "share": 0.0063,
+    "twh": 0.171
+   }
+  },
+  "src": "ember",
+  "total": 27.101,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PRT": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0793,
+    "twh": 3.75
+   },
+   "gas": {
+    "share": 0.119,
+    "twh": 5.63
+   },
+   "hydro": {
+    "share": 0.3148,
+    "twh": 14.89
+   },
+   "other_fossil": {
+    "share": 0.029,
+    "twh": 1.37
+   },
+   "other_renewables": {
+    "share": 0.0042,
+    "twh": 0.2
+   },
+   "solar": {
+    "share": 0.1499,
+    "twh": 7.09
+   },
+   "wind": {
+    "share": 0.3038,
+    "twh": 14.367
+   }
+  },
+  "src": "ember",
+  "total": 47.297,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PRY": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0057,
+    "twh": 0.24
+   },
+   "hydro": {
+    "share": 0.9936,
+    "twh": 42.17
+   },
+   "solar": {
+    "share": 0.0007,
+    "twh": 0.031
+   }
+  },
+  "src": "ember",
+  "total": 42.441,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "PSE": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.5703,
+    "twh": 0.6
+   },
+   "solar": {
+    "share": 0.4297,
+    "twh": 0.452
+   }
+  },
+  "src": "ember",
+  "total": 1.052,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "QAT": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0023,
+    "twh": 0.13
+   },
+   "gas": {
+    "share": 0.9598,
+    "twh": 54.4
+   },
+   "solar": {
+    "share": 0.0379,
+    "twh": 2.15
+   }
+  },
+  "src": "ember",
+  "total": 56.68,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ROU": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0091,
+    "twh": 0.48
+   },
+   "coal": {
+    "share": 0.151,
+    "twh": 7.96
+   },
+   "gas": {
+    "share": 0.1735,
+    "twh": 9.15
+   },
+   "hydro": {
+    "share": 0.2691,
+    "twh": 14.19
+   },
+   "nuclear": {
+    "share": 0.2069,
+    "twh": 10.91
+   },
+   "other_fossil": {
+    "share": 0.0034,
+    "twh": 0.18
+   },
+   "solar": {
+    "share": 0.0649,
+    "twh": 3.42
+   },
+   "wind": {
+    "share": 0.122,
+    "twh": 6.433
+   }
+  },
+  "src": "ember",
+  "total": 52.723,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "RUS": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0007,
+    "twh": 0.827
+   },
+   "coal": {
+    "share": 0.1711,
+    "twh": 206.981
+   },
+   "gas": {
+    "share": 0.4577,
+    "twh": 553.549
+   },
+   "hydro": {
+    "share": 0.1741,
+    "twh": 210.537
+   },
+   "nuclear": {
+    "share": 0.1784,
+    "twh": 215.715
+   },
+   "other_fossil": {
+    "share": 0.0118,
+    "twh": 14.22
+   },
+   "solar": {
+    "share": 0.0025,
+    "twh": 3.034
+   },
+   "wind": {
+    "share": 0.0038,
+    "twh": 4.567
+   }
+  },
+  "src": "ember",
+  "total": 1209.43,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "RWA": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.1504,
+    "twh": 0.17
+   },
+   "gas": {
+    "share": 0.2655,
+    "twh": 0.3
+   },
+   "hydro": {
+    "share": 0.4602,
+    "twh": 0.52
+   },
+   "other_fossil": {
+    "share": 0.0885,
+    "twh": 0.1
+   },
+   "solar": {
+    "share": 0.0354,
+    "twh": 0.04
+   }
+  },
+  "src": "ember",
+  "total": 1.13,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SAU": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.6144,
+    "twh": 282.094
+   },
+   "other_fossil": {
+    "share": 0.3599,
+    "twh": 165.252
+   },
+   "solar": {
+    "share": 0.0222,
+    "twh": 10.213
+   },
+   "wind": {
+    "share": 0.0035,
+    "twh": 1.592
+   }
+  },
+  "src": "ember",
+  "total": 459.151,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SDN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0073,
+    "twh": 0.11
+   },
+   "hydro": {
+    "share": 0.765,
+    "twh": 11.5
+   },
+   "other_fossil": {
+    "share": 0.1996,
+    "twh": 3.0
+   },
+   "solar": {
+    "share": 0.0281,
+    "twh": 0.423
+   }
+  },
+  "src": "ember",
+  "total": 15.033,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SEN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0134,
+    "twh": 0.11
+   },
+   "coal": {
+    "share": 0.0122,
+    "twh": 0.1
+   },
+   "gas": {
+    "share": 0.0024,
+    "twh": 0.02
+   },
+   "hydro": {
+    "share": 0.0379,
+    "twh": 0.31
+   },
+   "other_fossil": {
+    "share": 0.7334,
+    "twh": 6.0
+   },
+   "solar": {
+    "share": 0.1505,
+    "twh": 1.231
+   },
+   "wind": {
+    "share": 0.0501,
+    "twh": 0.41
+   }
+  },
+  "src": "ember",
+  "total": 8.181,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SGP": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0282,
+    "twh": 1.683
+   },
+   "coal": {
+    "share": 0.0096,
+    "twh": 0.57
+   },
+   "gas": {
+    "share": 0.9214,
+    "twh": 54.924
+   },
+   "other_fossil": {
+    "share": 0.0193,
+    "twh": 1.152
+   },
+   "solar": {
+    "share": 0.0214,
+    "twh": 1.278
+   }
+  },
+  "src": "ember",
+  "total": 59.607,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SLB": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.8696,
+    "twh": 0.1
+   },
+   "solar": {
+    "share": 0.1304,
+    "twh": 0.015
+   }
+  },
+  "src": "ember",
+  "total": 0.115,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SLE": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.6143,
+    "twh": 0.18
+   },
+   "other_fossil": {
+    "share": 0.0341,
+    "twh": 0.01
+   },
+   "solar": {
+    "share": 0.3515,
+    "twh": 0.103
+   }
+  },
+  "src": "ember",
+  "total": 0.293,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SLV": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.1192,
+    "twh": 0.802
+   },
+   "hydro": {
+    "share": 0.3168,
+    "twh": 2.131
+   },
+   "other_fossil": {
+    "share": 0.0788,
+    "twh": 0.53
+   },
+   "other_renewables": {
+    "share": 0.2361,
+    "twh": 1.588
+   },
+   "solar": {
+    "share": 0.2271,
+    "twh": 1.528
+   },
+   "wind": {
+    "share": 0.022,
+    "twh": 0.148
+   }
+  },
+  "src": "ember",
+  "total": 6.727,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SOM": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.6039,
+    "twh": 0.34
+   },
+   "solar": {
+    "share": 0.3783,
+    "twh": 0.213
+   },
+   "wind": {
+    "share": 0.0178,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 0.563,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SRB": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0092,
+    "twh": 0.34
+   },
+   "coal": {
+    "share": 0.627,
+    "twh": 23.26
+   },
+   "gas": {
+    "share": 0.0464,
+    "twh": 1.72
+   },
+   "hydro": {
+    "share": 0.2723,
+    "twh": 10.1
+   },
+   "other_fossil": {
+    "share": 0.0035,
+    "twh": 0.13
+   },
+   "solar": {
+    "share": 0.0085,
+    "twh": 0.315
+   },
+   "wind": {
+    "share": 0.0332,
+    "twh": 1.23
+   }
+  },
+  "src": "ember",
+  "total": 37.095,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SSD": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.9244,
+    "twh": 0.55
+   },
+   "solar": {
+    "share": 0.0756,
+    "twh": 0.045
+   }
+  },
+  "src": "ember",
+  "total": 0.595,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "STP": {
+  "flag": "other_year",
+  "sources": {
+   "hydro": {
+    "share": 0.1075,
+    "twh": 0.01
+   },
+   "other_fossil": {
+    "share": 0.8602,
+    "twh": 0.08
+   },
+   "solar": {
+    "share": 0.0323,
+    "twh": 0.003
+   }
+  },
+  "src": "ember",
+  "total": 0.093,
+  "unit": "TWh",
+  "year": 2023
+ },
+ "SUR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0057,
+    "twh": 0.01
+   },
+   "gas": {
+    "share": 0.0114,
+    "twh": 0.02
+   },
+   "hydro": {
+    "share": 0.514,
+    "twh": 0.9
+   },
+   "other_fossil": {
+    "share": 0.4569,
+    "twh": 0.8
+   },
+   "solar": {
+    "share": 0.012,
+    "twh": 0.021
+   }
+  },
+  "src": "ember",
+  "total": 1.751,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SVK": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0535,
+    "twh": 1.58
+   },
+   "coal": {
+    "share": 0.0176,
+    "twh": 0.52
+   },
+   "gas": {
+    "share": 0.0976,
+    "twh": 2.88
+   },
+   "hydro": {
+    "share": 0.1636,
+    "twh": 4.83
+   },
+   "nuclear": {
+    "share": 0.6175,
+    "twh": 18.23
+   },
+   "other_fossil": {
+    "share": 0.0268,
+    "twh": 0.79
+   },
+   "solar": {
+    "share": 0.0234,
+    "twh": 0.69
+   },
+   "wind": {
+    "share": 0.0,
+    "twh": 0.001
+   }
+  },
+  "src": "ember",
+  "total": 29.521,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SVN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.015,
+    "twh": 0.25
+   },
+   "coal": {
+    "share": 0.2094,
+    "twh": 3.5
+   },
+   "gas": {
+    "share": 0.0287,
+    "twh": 0.48
+   },
+   "hydro": {
+    "share": 0.3195,
+    "twh": 5.34
+   },
+   "nuclear": {
+    "share": 0.3494,
+    "twh": 5.84
+   },
+   "other_fossil": {
+    "share": 0.0012,
+    "twh": 0.02
+   },
+   "solar": {
+    "share": 0.076,
+    "twh": 1.27
+   },
+   "wind": {
+    "share": 0.0007,
+    "twh": 0.012
+   }
+  },
+  "src": "ember",
+  "total": 16.712,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SWE": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0591,
+    "twh": 10.18
+   },
+   "gas": {
+    "share": 0.0006,
+    "twh": 0.11
+   },
+   "hydro": {
+    "share": 0.3754,
+    "twh": 64.61
+   },
+   "nuclear": {
+    "share": 0.2944,
+    "twh": 50.67
+   },
+   "other_fossil": {
+    "share": 0.0114,
+    "twh": 1.97
+   },
+   "solar": {
+    "share": 0.0242,
+    "twh": 4.16
+   },
+   "wind": {
+    "share": 0.2348,
+    "twh": 40.422
+   }
+  },
+  "src": "ember",
+  "total": 172.122,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SWZ": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.3371,
+    "twh": 0.21
+   },
+   "coal": {
+    "share": 0.0321,
+    "twh": 0.02
+   },
+   "hydro": {
+    "share": 0.5618,
+    "twh": 0.35
+   },
+   "solar": {
+    "share": 0.069,
+    "twh": 0.043
+   }
+  },
+  "src": "ember",
+  "total": 0.623,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SYC": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.9331,
+    "twh": 0.53
+   },
+   "solar": {
+    "share": 0.0493,
+    "twh": 0.028
+   },
+   "wind": {
+    "share": 0.0176,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 0.568,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "SYR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0011,
+    "twh": 0.03
+   },
+   "gas": {
+    "share": 0.4835,
+    "twh": 13.0
+   },
+   "hydro": {
+    "share": 0.0279,
+    "twh": 0.75
+   },
+   "other_fossil": {
+    "share": 0.4091,
+    "twh": 11.0
+   },
+   "solar": {
+    "share": 0.0784,
+    "twh": 2.107
+   }
+  },
+  "src": "ember",
+  "total": 26.887,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TCD": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.023,
+    "twh": 0.01
+   },
+   "other_fossil": {
+    "share": 0.8046,
+    "twh": 0.35
+   },
+   "solar": {
+    "share": 0.1494,
+    "twh": 0.065
+   },
+   "wind": {
+    "share": 0.023,
+    "twh": 0.01
+   }
+  },
+  "src": "ember",
+  "total": 0.435,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TGO": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.5734,
+    "twh": 0.5
+   },
+   "hydro": {
+    "share": 0.0917,
+    "twh": 0.08
+   },
+   "solar": {
+    "share": 0.3349,
+    "twh": 0.292
+   }
+  },
+  "src": "ember",
+  "total": 0.872,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "THA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.1297,
+    "twh": 28.185
+   },
+   "coal": {
+    "share": 0.153,
+    "twh": 33.259
+   },
+   "gas": {
+    "share": 0.6276,
+    "twh": 136.373
+   },
+   "hydro": {
+    "share": 0.0304,
+    "twh": 6.609
+   },
+   "other_fossil": {
+    "share": 0.0013,
+    "twh": 0.276
+   },
+   "solar": {
+    "share": 0.0419,
+    "twh": 9.105
+   },
+   "wind": {
+    "share": 0.0161,
+    "twh": 3.503
+   }
+  },
+  "src": "ember",
+  "total": 217.31,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TJK": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.045,
+    "twh": 1.0
+   },
+   "gas": {
+    "share": 0.009,
+    "twh": 0.2
+   },
+   "hydro": {
+    "share": 0.9458,
+    "twh": 21.0
+   },
+   "solar": {
+    "share": 0.0002,
+    "twh": 0.004
+   }
+  },
+  "src": "ember",
+  "total": 22.204,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TKM": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.9993,
+    "twh": 33.0
+   },
+   "hydro": {
+    "share": 0.0003,
+    "twh": 0.01
+   },
+   "solar": {
+    "share": 0.0004,
+    "twh": 0.014
+   }
+  },
+  "src": "ember",
+  "total": 33.024,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TON": {
+  "flag": null,
+  "sources": {
+   "other_fossil": {
+    "share": 0.7317,
+    "twh": 0.06
+   },
+   "solar": {
+    "share": 0.2683,
+    "twh": 0.022
+   }
+  },
+  "src": "ember",
+  "total": 0.082,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TTO": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.9916,
+    "twh": 9.5
+   },
+   "other_fossil": {
+    "share": 0.0042,
+    "twh": 0.04
+   },
+   "solar": {
+    "share": 0.0042,
+    "twh": 0.04
+   }
+  },
+  "src": "ember",
+  "total": 9.58,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TUN": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.9266,
+    "twh": 20.2
+   },
+   "hydro": {
+    "share": 0.0005,
+    "twh": 0.01
+   },
+   "other_fossil": {
+    "share": 0.0106,
+    "twh": 0.23
+   },
+   "solar": {
+    "share": 0.0454,
+    "twh": 0.99
+   },
+   "wind": {
+    "share": 0.017,
+    "twh": 0.37
+   }
+  },
+  "src": "ember",
+  "total": 21.8,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TUR": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0254,
+    "twh": 8.68
+   },
+   "coal": {
+    "share": 0.3555,
+    "twh": 121.32
+   },
+   "gas": {
+    "share": 0.1854,
+    "twh": 63.28
+   },
+   "hydro": {
+    "share": 0.2185,
+    "twh": 74.57
+   },
+   "other_fossil": {
+    "share": 0.0029,
+    "twh": 0.98
+   },
+   "other_renewables": {
+    "share": 0.0299,
+    "twh": 10.2
+   },
+   "solar": {
+    "share": 0.0752,
+    "twh": 25.67
+   },
+   "wind": {
+    "share": 0.1071,
+    "twh": 36.53
+   }
+  },
+  "src": "ember",
+  "total": 341.23,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TWN": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0072,
+    "twh": 2.084
+   },
+   "coal": {
+    "share": 0.3999,
+    "twh": 115.626
+   },
+   "gas": {
+    "share": 0.4324,
+    "twh": 125.002
+   },
+   "hydro": {
+    "share": 0.0146,
+    "twh": 4.208
+   },
+   "nuclear": {
+    "share": 0.0421,
+    "twh": 12.18
+   },
+   "other_fossil": {
+    "share": 0.0148,
+    "twh": 4.273
+   },
+   "solar": {
+    "share": 0.0527,
+    "twh": 15.223
+   },
+   "wind": {
+    "share": 0.0364,
+    "twh": 10.51
+   }
+  },
+  "src": "ember",
+  "total": 289.106,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "TZA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0074,
+    "twh": 0.07
+   },
+   "gas": {
+    "share": 0.5906,
+    "twh": 5.55
+   },
+   "hydro": {
+    "share": 0.298,
+    "twh": 2.8
+   },
+   "other_fossil": {
+    "share": 0.0404,
+    "twh": 0.38
+   },
+   "solar": {
+    "share": 0.0635,
+    "twh": 0.597
+   }
+  },
+  "src": "ember",
+  "total": 9.397,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "UGA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0779,
+    "twh": 0.47
+   },
+   "hydro": {
+    "share": 0.8288,
+    "twh": 5.0
+   },
+   "other_fossil": {
+    "share": 0.0282,
+    "twh": 0.17
+   },
+   "solar": {
+    "share": 0.0651,
+    "twh": 0.393
+   }
+  },
+  "src": "ember",
+  "total": 6.033,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "UKR": {
+  "flag": "other_year",
+  "sources": {
+   "bioenergy": {
+    "share": 0.007,
+    "twh": 0.78
+   },
+   "coal": {
+    "share": 0.2091,
+    "twh": 23.32
+   },
+   "gas": {
+    "share": 0.0644,
+    "twh": 7.18
+   },
+   "hydro": {
+    "share": 0.0988,
+    "twh": 11.02
+   },
+   "nuclear": {
+    "share": 0.5576,
+    "twh": 62.18
+   },
+   "other_fossil": {
+    "share": 0.0048,
+    "twh": 0.53
+   },
+   "solar": {
+    "share": 0.0456,
+    "twh": 5.08
+   },
+   "wind": {
+    "share": 0.0127,
+    "twh": 1.42
+   }
+  },
+  "src": "ember",
+  "total": 111.51,
+  "unit": "TWh",
+  "year": 2022
+ },
+ "URY": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.2244,
+    "twh": 3.0
+   },
+   "hydro": {
+    "share": 0.3366,
+    "twh": 4.5
+   },
+   "other_fossil": {
+    "share": 0.0112,
+    "twh": 0.15
+   },
+   "solar": {
+    "share": 0.0419,
+    "twh": 0.56
+   },
+   "wind": {
+    "share": 0.3859,
+    "twh": 5.16
+   }
+  },
+  "src": "ember",
+  "total": 13.37,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "USA": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0106,
+    "twh": 46.42
+   },
+   "coal": {
+    "share": 0.1485,
+    "twh": 652.16
+   },
+   "gas": {
+    "share": 0.4258,
+    "twh": 1869.9
+   },
+   "hydro": {
+    "share": 0.054,
+    "twh": 237.04
+   },
+   "nuclear": {
+    "share": 0.1781,
+    "twh": 781.86
+   },
+   "other_fossil": {
+    "share": 0.0069,
+    "twh": 30.47
+   },
+   "other_renewables": {
+    "share": 0.004,
+    "twh": 17.52
+   },
+   "solar": {
+    "share": 0.0692,
+    "twh": 303.75
+   },
+   "wind": {
+    "share": 0.1029,
+    "twh": 451.9
+   }
+  },
+  "src": "ember",
+  "total": 4391.02,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "UZB": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.0698,
+    "twh": 5.7
+   },
+   "gas": {
+    "share": 0.7508,
+    "twh": 61.3
+   },
+   "hydro": {
+    "share": 0.1004,
+    "twh": 8.2
+   },
+   "other_fossil": {
+    "share": 0.0184,
+    "twh": 1.5
+   },
+   "solar": {
+    "share": 0.0373,
+    "twh": 3.044
+   },
+   "wind": {
+    "share": 0.0233,
+    "twh": 1.9
+   }
+  },
+  "src": "ember",
+  "total": 81.644,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "VCT": {
+  "flag": null,
+  "sources": {
+   "hydro": {
+    "share": 0.1235,
+    "twh": 0.02
+   },
+   "other_fossil": {
+    "share": 0.8025,
+    "twh": 0.13
+   },
+   "solar": {
+    "share": 0.0741,
+    "twh": 0.012
+   }
+  },
+  "src": "ember",
+  "total": 0.162,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "VEN": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.0449,
+    "twh": 3.6
+   },
+   "hydro": {
+    "share": 0.911,
+    "twh": 73.0
+   },
+   "other_fossil": {
+    "share": 0.0437,
+    "twh": 3.5
+   },
+   "solar": {
+    "share": 0.0001,
+    "twh": 0.012
+   },
+   "wind": {
+    "share": 0.0002,
+    "twh": 0.02
+   }
+  },
+  "src": "ember",
+  "total": 80.132,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "VNM": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0033,
+    "twh": 1.032
+   },
+   "coal": {
+    "share": 0.4918,
+    "twh": 152.775
+   },
+   "gas": {
+    "share": 0.0703,
+    "twh": 21.827
+   },
+   "hydro": {
+    "share": 0.2856,
+    "twh": 88.723
+   },
+   "other_fossil": {
+    "share": 0.002,
+    "twh": 0.621
+   },
+   "solar": {
+    "share": 0.1059,
+    "twh": 32.908
+   },
+   "wind": {
+    "share": 0.041,
+    "twh": 12.747
+   }
+  },
+  "src": "ember",
+  "total": 310.633,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "VUT": {
+  "flag": "other_year",
+  "sources": {
+   "hydro": {
+    "share": 0.1266,
+    "twh": 0.01
+   },
+   "other_fossil": {
+    "share": 0.7595,
+    "twh": 0.06
+   },
+   "solar": {
+    "share": 0.1139,
+    "twh": 0.009
+   }
+  },
+  "src": "ember",
+  "total": 0.079,
+  "unit": "TWh",
+  "year": 2023
+ },
+ "WSM": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0625,
+    "twh": 0.01
+   },
+   "hydro": {
+    "share": 0.1875,
+    "twh": 0.03
+   },
+   "other_fossil": {
+    "share": 0.5625,
+    "twh": 0.09
+   },
+   "solar": {
+    "share": 0.1875,
+    "twh": 0.03
+   }
+  },
+  "src": "ember",
+  "total": 0.16,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "XKX": {
+  "flag": null,
+  "sources": {
+   "coal": {
+    "share": 0.9106,
+    "twh": 6.16
+   },
+   "hydro": {
+    "share": 0.031,
+    "twh": 0.21
+   },
+   "other_fossil": {
+    "share": 0.0015,
+    "twh": 0.01
+   },
+   "solar": {
+    "share": 0.0035,
+    "twh": 0.024
+   },
+   "wind": {
+    "share": 0.0534,
+    "twh": 0.361
+   }
+  },
+  "src": "ember",
+  "total": 6.765,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "YEM": {
+  "flag": null,
+  "sources": {
+   "gas": {
+    "share": 0.0106,
+    "twh": 0.06
+   },
+   "other_fossil": {
+    "share": 0.8114,
+    "twh": 4.6
+   },
+   "solar": {
+    "share": 0.178,
+    "twh": 1.009
+   }
+  },
+  "src": "ember",
+  "total": 5.669,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ZAF": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0019,
+    "twh": 0.47
+   },
+   "coal": {
+    "share": 0.8352,
+    "twh": 206.81
+   },
+   "hydro": {
+    "share": 0.0044,
+    "twh": 1.1
+   },
+   "nuclear": {
+    "share": 0.0315,
+    "twh": 7.8
+   },
+   "other_fossil": {
+    "share": 0.0078,
+    "twh": 1.94
+   },
+   "solar": {
+    "share": 0.0743,
+    "twh": 18.394
+   },
+   "wind": {
+    "share": 0.0448,
+    "twh": 11.1
+   }
+  },
+  "src": "ember",
+  "total": 247.614,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ZMB": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.004,
+    "twh": 0.08
+   },
+   "coal": {
+    "share": 0.1073,
+    "twh": 2.13
+   },
+   "hydro": {
+    "share": 0.8567,
+    "twh": 17.0
+   },
+   "other_fossil": {
+    "share": 0.0171,
+    "twh": 0.34
+   },
+   "solar": {
+    "share": 0.0148,
+    "twh": 0.293
+   }
+  },
+  "src": "ember",
+  "total": 19.843,
+  "unit": "TWh",
+  "year": 2024
+ },
+ "ZWE": {
+  "flag": null,
+  "sources": {
+   "bioenergy": {
+    "share": 0.0112,
+    "twh": 0.12
+   },
+   "coal": {
+    "share": 0.4125,
+    "twh": 4.4
+   },
+   "hydro": {
+    "share": 0.5344,
+    "twh": 5.7
+   },
+   "solar": {
+    "share": 0.0419,
+    "twh": 0.447
+   }
+  },
+  "src": "ember",
+  "total": 10.667,
+  "unit": "TWh",
+  "year": 2024
+ }
+}

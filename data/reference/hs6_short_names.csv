@@ -1,0 +1,3016 @@
+hs6,short_name
+010221,Breeding cattle
+010229,Other live cattle
+010290,Other live bovines
+010310,Breeding pigs
+010391,Pigs under 50 kg
+010392,Pigs of 50 kg or more
+010410,Live sheep
+010420,Live goats
+010511,Chicks
+010512,Turkey poults
+010599,"Adult ducks, geese and turkeys"
+010611,Primates
+010613,Camels and llamas
+010619,Other mammals
+010620,Reptiles
+010632,Parrots
+010639,"Ostriches, emus and other birds"
+010649,Insects
+010690,Other live animals
+020110,"Beef carcasses, fresh"
+020120,"Beef cuts with bone, fresh"
+020130,"Boneless beef, fresh"
+020220,"Beef cuts with bone, frozen"
+020230,"Boneless beef, frozen"
+020311,"Pork carcasses, fresh"
+020312,"Pork hams and shoulders with bone, fresh"
+020319,"Other pork, fresh"
+020321,"Pork carcasses, frozen"
+020322,"Pork hams and shoulders with bone, frozen"
+020329,"Other pork, frozen"
+020410,"Lamb carcasses, fresh"
+020421,"Sheep carcasses, fresh"
+020422,"Sheep cuts with bone, fresh"
+020423,"Boneless sheep meat, fresh"
+020430,"Lamb carcasses, frozen"
+020441,"Sheep carcasses, frozen"
+020442,"Sheep cuts with bone, frozen"
+020443,"Boneless sheep meat, frozen"
+020450,Goat meat
+020500,Horse meat
+020610,"Beef offal, fresh"
+020621,"Beef tongues, frozen"
+020622,"Beef livers, frozen"
+020629,"Other beef offal, frozen"
+020690,"Sheep, goat and horse offal"
+020711,"Whole chicken, fresh"
+020712,"Whole chicken, frozen"
+020713,"Chicken cuts and offal, fresh"
+020714,"Chicken cuts and offal, frozen"
+020726,"Turkey cuts and offal, fresh"
+020727,"Turkey cuts and offal, frozen"
+020745,"Duck cuts and offal, frozen"
+021011,Salted pork hams and shoulders
+021012,Salted pork bellies
+021019,Other cured pork
+021020,Cured beef
+021099,Other cured and smoked meat
+030111,Ornamental freshwater fish
+030119,Other ornamental fish
+030192,Live eels
+030194,Live bluefin tuna
+030199,Other live fish
+030211,"Trout, fresh"
+030213,"Pacific salmon, fresh"
+030214,"Atlantic salmon, fresh"
+030219,"Other salmonids, fresh"
+030222,"Plaice, fresh"
+030223,"Sole, fresh"
+030229,"Other flatfish, fresh"
+030231,"Albacore tuna, fresh"
+030232,"Yellowfin tuna, fresh"
+030234,"Bigeye tuna, fresh"
+030235,"Bluefin tuna, fresh"
+030239,"Other tuna, fresh"
+030243,"Sardines, fresh"
+030244,"Mackerel, fresh"
+030245,"Horse mackerel, fresh"
+030246,"Cobia, fresh"
+030247,"Swordfish, fresh"
+030249,"Other pelagic fish, fresh"
+030251,"Cod, fresh"
+030252,"Haddock, fresh"
+030253,"Coalfish, fresh"
+030254,"Hake, fresh"
+030259,"Other whitefish, fresh"
+030274,"Eels, fresh"
+030279,"Nile perch, fresh"
+030284,"Sea bass, fresh"
+030285,"Sea bream, fresh"
+030289,"Other fish, fresh"
+030292,"Shark fins, fresh"
+030312,"Pacific salmon, frozen"
+030313,"Atlantic salmon, frozen"
+030314,"Trout, frozen"
+030319,"Other salmonids, frozen"
+030323,"Tilapia, frozen"
+030324,"Catfish, frozen"
+030325,"Carp, frozen"
+030331,"Halibut, frozen"
+030333,"Sole, frozen"
+030339,"Other flatfish, frozen"
+030341,"Albacore tuna, frozen"
+030342,"Yellowfin tuna, frozen"
+030343,"Skipjack tuna, frozen"
+030344,"Bigeye tuna, frozen"
+030345,"Bluefin tuna, frozen"
+030349,"Other tuna, frozen"
+030351,"Herring, frozen"
+030353,"Sardines, frozen"
+030354,"Mackerel, frozen"
+030355,"Horse mackerel, frozen"
+030357,"Swordfish, frozen"
+030359,"Other pelagic fish, frozen"
+030363,"Cod, frozen"
+030364,"Haddock, frozen"
+030366,"Hake, frozen"
+030367,"Alaska pollock, frozen"
+030368,"Blue whiting, frozen"
+030369,"Other whitefish, frozen"
+030381,"Sharks, frozen"
+030383,"Toothfish, frozen"
+030384,"Sea bass, frozen"
+030389,"Other fish, frozen"
+030391,"Fish livers and roes, frozen"
+030399,"Fish fins, heads and tails, frozen"
+030431,"Tilapia fillets, fresh"
+030433,"Nile perch fillets, fresh"
+030439,"Carp and eel fillets, fresh"
+030441,"Salmon fillets, fresh"
+030442,"Trout fillets, fresh"
+030443,"Flatfish fillets, fresh"
+030444,"Cod-family fillets, fresh"
+030445,"Swordfish fillets, fresh"
+030449,"Other fish fillets, fresh"
+030453,"Cod-family fish meat, fresh"
+030459,"Other fish meat, fresh"
+030462,"Catfish fillets, frozen"
+030463,"Nile perch fillets, frozen"
+030469,"Carp and eel fillets, frozen"
+030471,"Cod fillets, frozen"
+030472,"Haddock fillets, frozen"
+030473,"Coalfish fillets, frozen"
+030474,"Hake fillets, frozen"
+030475,"Alaska pollock fillets, frozen"
+030479,"Other whitefish fillets, frozen"
+030481,"Salmon fillets, frozen"
+030482,"Trout fillets, frozen"
+030483,"Flatfish fillets, frozen"
+030484,"Swordfish fillets, frozen"
+030486,"Herring fillets, frozen"
+030487,"Tuna fillets, frozen"
+030489,"Other fish fillets, frozen"
+030494,"Alaska pollock meat, frozen"
+030495,"Cod-family meat, frozen"
+030499,"Other fish meat, frozen"
+030520,"Fish livers and roes, dried"
+030531,"Tilapia, salted or dried"
+030532,"Cod-family fish, salted"
+030539,"Other fish, salted or dried"
+030541,Smoked salmon
+030542,Smoked herring
+030543,Smoked trout
+030544,"Smoked tilapia, catfish and carp"
+030549,Other smoked fish
+030551,Dried cod
+030553,Dried cod-family fish
+030554,"Dried herring, anchovies and sardines"
+030559,Other dried fish
+030562,Salted cod
+030563,Salted anchovies
+030569,Other salted fish
+030571,Shark fins
+030572,"Fish heads, tails and maws"
+030579,Other edible fish offal
+030611,"Rock lobsters, frozen"
+030612,"Lobsters, frozen"
+030614,"Crabs, frozen"
+030615,"Norway lobsters, frozen"
+030616,"Cold-water shrimps, frozen"
+030617,"Other shrimps and prawns, frozen"
+030619,"Other crustaceans, frozen"
+030631,"Rock lobsters, live or fresh"
+030632,"Lobsters, live or fresh"
+030633,"Crabs, live or fresh"
+030636,"Shrimps and prawns, live or fresh"
+030639,"Other crustaceans, live or fresh"
+030693,"Crabs, smoked or cooked"
+030695,"Shrimps and prawns, smoked or cooked"
+030722,"Scallops, frozen"
+030731,"Mussels, live or fresh"
+030732,"Mussels, frozen"
+030739,"Mussels, dried or salted"
+030742,"Squid, live or fresh"
+030743,"Squid, frozen"
+030749,"Squid, dried or salted"
+030751,"Octopus, live or fresh"
+030752,"Octopus, frozen"
+030759,"Octopus, dried or salted"
+030760,Snails
+030771,"Clams and cockles, live or fresh"
+030781,"Abalone, live or fresh"
+030784,Conch
+030787,"Abalone, dried or salted"
+030791,"Other molluscs, live or fresh"
+030792,"Other molluscs, frozen"
+030799,"Other molluscs, dried or salted"
+030812,"Sea cucumbers, frozen"
+030819,"Sea cucumbers, dried"
+030890,Sea urchins and other invertebrates
+040110,"Milk, 1% fat or less"
+040120,"Milk, 1–6% fat"
+040140,"Milk, 6–10% fat"
+040150,"Cream, over 10% fat"
+040210,"Skimmed milk powder, 1.5% fat or less"
+040221,"Whole milk powder, sweetened"
+040229,Whole milk powder
+040291,Condensed milk
+040299,Sweetened condensed milk
+040320,Yoghurt
+040390,"Buttermilk, kefir and similar"
+040410,Whey
+040490,Other milk products
+040510,Butter
+040520,Dairy spreads
+040590,Butter oil and milk fats
+040610,Fresh cheese and curd
+040620,Grated or powdered cheese
+040630,Processed cheese
+040640,Blue cheese
+040690,Other cheese
+040711,Hatching chicken eggs
+040719,Other hatching eggs
+040729,"Other eggs, fresh"
+040790,Preserved or cooked eggs
+040900,Natural honey
+050400,"Animal guts, bladders and stomachs"
+050790,"Tortoiseshell, whalebone and horns"
+050800,Coral and shells
+051191,Fish and crustacean products
+051199,Other animal products
+060210,Unrooted cuttings
+060220,Fruit and nut trees
+060240,Roses
+060290,Other live plants
+060311,Fresh cut roses
+060312,Fresh cut carnations
+060314,Fresh cut chrysanthemums
+060315,Fresh cut lilies
+060319,Other fresh cut flowers
+060390,Dried or dyed cut flowers
+060420,Fresh foliage
+060490,Dried or dyed foliage
+070110,Seed potatoes
+070190,Potatoes
+070200,Fresh tomatoes
+070310,Onions and shallots
+070320,Garlic
+070390,Leeks and other alliums
+070490,Other brassicas
+070700,Cucumbers and gherkins
+070810,Fresh peas
+070820,Fresh beans
+070890,Other fresh legumes
+070920,Asparagus
+070930,Aubergines
+070951,Button mushrooms
+070953,Chanterelles
+070955,Matsutake mushrooms
+070956,Truffles
+070959,Other mushrooms
+070960,Peppers and chillies
+070970,Spinach
+070991,Globe artichokes
+070992,Olives
+070993,Pumpkins and squash
+070999,Other fresh vegetables
+071010,Frozen potatoes
+071021,Frozen peas
+071022,Frozen beans
+071029,Other frozen legumes
+071030,Frozen spinach
+071040,Frozen sweetcorn
+071080,Other frozen vegetables
+071090,Frozen vegetable mixes
+071120,Olives in brine
+071190,Other vegetables in brine
+071290,Other dried vegetables
+071310,Dried peas
+071320,Dried chickpeas
+071331,Dried mung and urd beans
+071332,Dried adzuki beans
+071333,Dried kidney beans
+071335,Dried cowpeas
+071339,Other dried beans
+071340,Dried lentils
+071350,Dried broad beans
+071360,Dried pigeon peas
+071390,Other dried pulses
+071410,Cassava
+071420,Sweet potatoes
+071430,Yams
+071440,Taro
+071450,Yautia
+071490,Arrowroot and other roots
+080111,Desiccated coconut
+080112,Coconuts in inner shell
+080119,Other coconuts
+080122,"Brazil nuts, shelled"
+080131,Cashews in shell
+080132,Shelled cashews
+080211,Almonds in shell
+080212,Shelled almonds
+080221,Hazelnuts in shell
+080222,Shelled hazelnuts
+080231,Walnuts in shell
+080232,Shelled walnuts
+080241,Chestnuts in shell
+080251,Pistachios in shell
+080252,Shelled pistachios
+080261,Macadamias in shell
+080262,Shelled macadamias
+080270,Kola nuts
+080280,Areca nuts
+080291,Pine nuts in shell
+080292,Shelled pine nuts
+080299,Other nuts
+080310,Plantains
+080390,Bananas
+080410,Dates
+080420,Figs
+080430,Pineapples
+080440,Avocados
+080450,Guavas and mangoes
+080510,Oranges
+080521,Mandarins
+080522,Clementines
+080529,Other mandarin hybrids
+080540,Grapefruit and pomelos
+080550,Lemons and limes
+080590,Other citrus fruit
+080610,Fresh grapes
+080620,Raisins and dried grapes
+080711,Watermelons
+080719,Other melons
+080720,Papayas
+080810,Apples
+080830,Pears
+080840,Quinces
+080910,Apricots
+080921,Sour cherries
+080929,Other cherries
+080930,Peaches and nectarines
+080940,Plums and sloes
+081010,Strawberries
+081020,Raspberries and blackberries
+081040,Cranberries and blueberries
+081050,Kiwifruit
+081060,Durians
+081070,Persimmons
+081090,Other fresh fruit
+081110,Frozen strawberries
+081120,Frozen berries
+081190,Other frozen fruit
+081310,Dried apricots
+081320,Prunes
+081330,Dried apples
+081340,Other dried fruit
+081350,Mixed nuts and dried fruit
+090111,Green coffee
+090112,Green decaffeinated coffee
+090121,Roasted coffee
+090122,Roasted decaffeinated coffee
+090190,Coffee husks and skins
+090210,"Green tea, small packs"
+090220,"Green tea, bulk"
+090230,"Black tea, small packs"
+090240,"Black tea, bulk"
+090300,Mate
+090411,Whole pepper
+090412,Ground pepper
+090421,Dried chillies
+090422,Ground chillies
+090510,Whole vanilla
+090520,Ground vanilla
+090611,Cinnamon sticks
+090619,Other cinnamon
+090620,Ground cinnamon
+090710,Whole cloves
+090720,Ground cloves
+090811,Whole nutmeg
+090812,Ground nutmeg
+090821,Mace
+090831,Cardamom
+090832,Ground cardamom
+090921,Coriander seeds
+090922,Ground coriander
+090931,Cumin seeds
+090932,Ground cumin
+090961,"Anise, fennel and caraway seeds"
+091011,Whole ginger
+091012,Ground ginger
+091020,Saffron
+091030,Turmeric
+091091,Spice mixes
+091099,Other spices
+100111,Durum wheat seed
+100119,Durum wheat
+100191,Wheat seed
+100199,Wheat and meslin
+100310,Barley seed
+100390,Barley
+100510,Maize seed
+100590,Maize
+100610,Paddy rice
+100620,Brown rice
+100630,Milled rice
+100640,Broken rice
+100821,Millet seed
+100829,Millet
+100830,Canary seed
+100840,Fonio
+100850,Quinoa
+100890,Other cereals
+110100,Wheat flour
+110220,Maize flour
+110290,Rye and other flours
+110313,Maize groats and meal
+110319,Other cereal groats and meal
+110429,Pearled and worked grains
+110620,Sago and cassava flour
+110630,Fruit flour
+110710,Unroasted malt
+110812,Maize starch
+110814,Cassava starch
+110819,Other starch
+110820,Inulin
+120110,Soybean seed
+120190,Soybeans
+120230,Groundnut seed
+120241,Groundnuts in shell
+120242,Shelled groundnuts
+120300,Copra
+120400,Linseed
+120510,Low-erucic rapeseed
+120590,Rapeseed
+120600,Sunflower seeds
+120710,Palm nuts and kernels
+120721,Cotton seed for sowing
+120729,Cotton seed
+120730,Castor beans
+120740,Sesame seeds
+120760,Safflower seeds
+120770,Melon seeds
+120799,Other oil seeds
+120810,Soybean flour
+120890,Other oilseed flour
+120921,Lucerne seed
+120922,Clover seed
+120923,Fescue seed
+120925,Ryegrass seed
+120929,Other forage seed
+120930,Flower seed
+120991,Vegetable seed
+120999,Other seed for sowing
+121120,Ginseng roots
+121190,Other medicinal plants
+121221,Edible seaweed
+121229,Inedible seaweed
+121291,Sugar beet
+121292,Locust beans
+121293,Sugar cane
+121299,Other plant products for food
+121410,Lucerne meal and pellets
+121490,Other forage crops
+130120,Gum arabic
+130190,Other natural gums and resins
+130212,Liquorice extract
+130219,Other plant saps and extracts
+130232,Locust bean gum
+140120,Rattan
+140190,Other plaiting materials
+140420,Cotton linters
+140490,Other plant products
+150210,Beef tallow
+150290,Other bovine fats
+150410,Fish-liver oil
+150420,Fish oil
+150710,Crude soybean oil
+150790,Refined soybean oil
+150810,Crude groundnut oil
+150920,Extra virgin olive oil
+150930,Virgin olive oil
+150940,Refined olive oil
+150990,Other olive oil
+151110,Crude palm oil
+151190,Refined palm oil
+151211,Crude sunflower oil
+151219,Refined sunflower oil
+151221,Crude cottonseed oil
+151229,Refined cottonseed oil
+151311,Crude coconut oil
+151319,Refined coconut oil
+151321,Crude palm kernel oil
+151329,Refined palm kernel oil
+151411,Crude low-erucic rapeseed oil
+151419,Refined low-erucic rapeseed oil
+151491,Crude rapeseed oil
+151499,Refined rapeseed oil
+151519,Linseed oil
+151529,Maize oil
+151530,Castor oil
+151550,Sesame oil
+151590,Other vegetable oils
+151610,Hydrogenated animal fats
+151620,Hydrogenated vegetable fats
+151710,Margarine
+151790,Edible fat mixtures
+151800,Processed oils and fats
+152190,Other waxes
+160100,Sausages
+160210,Homogenised meat preparations
+160231,Prepared turkey meat
+160232,Prepared chicken meat
+160239,Other prepared poultry
+160241,Prepared ham
+160242,Prepared pork shoulder
+160249,Other prepared pork
+160250,Prepared beef
+160290,Other prepared meat
+160411,Prepared salmon
+160412,Prepared herring
+160413,Prepared sardines
+160414,Prepared tuna
+160415,Prepared mackerel
+160416,Prepared anchovies
+160419,Other prepared fish
+160420,Fish preparations
+160431,Caviar
+160432,Caviar substitutes
+160510,Prepared crab
+160521,"Prepared shrimp, not canned"
+160529,"Prepared shrimp, canned"
+160540,Other prepared crustaceans
+160553,Prepared mussels
+160554,Prepared squid
+160555,Prepared octopus
+160556,Prepared clams
+160559,Other prepared molluscs
+160561,Prepared sea cucumbers
+160563,Prepared jellyfish
+170112,Raw beet sugar
+170113,"Raw cane sugar, special"
+170114,Raw cane sugar
+170191,Flavoured or coloured sugar
+170199,Refined white sugar
+170211,Lactose
+170290,Fructose and other sugars
+170310,Cane molasses
+170390,Beet molasses
+170410,Chewing gum
+170490,Other sweets
+180100,Cocoa beans
+180200,Cocoa shells and waste
+180310,Cocoa paste
+180320,Defatted cocoa paste
+180400,Cocoa butter
+180500,Cocoa powder
+180610,Sweetened cocoa powder
+180620,Chocolate in large blocks
+180631,Filled chocolate
+180632,Unfilled chocolate
+180690,Other chocolate products
+190110,Infant food
+190120,Bread and cake mixes
+190190,Other flour-based preparations
+190211,Dry pasta with egg
+190219,Dry pasta
+190220,Stuffed pasta
+190230,Cooked pasta
+190240,Couscous
+190410,Puffed cereals
+190420,Muesli and cereal flakes
+190490,Other cereal products
+190510,Crispbread
+190520,Gingerbread
+190531,Sweet biscuits
+190532,Waffles and wafers
+190540,Rusks and toast
+190590,Other bakery products
+200110,Pickled cucumbers
+200190,Other pickled vegetables
+200210,Whole canned tomatoes
+200290,Other prepared tomatoes
+200410,Frozen prepared potatoes
+200490,Other frozen prepared vegetables
+200520,Prepared potato products
+200551,Prepared shelled beans
+200559,Prepared beans
+200560,Prepared asparagus
+200570,Prepared olives
+200591,Prepared bamboo shoots
+200599,Other prepared vegetables
+200791,Citrus jams
+200799,Other jams and purées
+200811,Roasted peanuts
+200819,Other prepared nuts
+200820,Prepared pineapple
+200830,Prepared citrus fruit
+200850,Prepared apricots
+200870,Prepared peaches
+200891,Palm hearts
+200897,Mixed prepared fruit
+200899,Other prepared fruit
+200911,Frozen orange juice
+200912,Orange juice
+200919,Concentrated orange juice
+200921,Grapefruit juice
+200929,Concentrated grapefruit juice
+200931,Citrus juice
+200939,Concentrated citrus juice
+200941,Pineapple juice
+200949,Concentrated pineapple juice
+200961,Grape juice
+200969,Concentrated grape juice
+200971,Apple juice
+200979,Concentrated apple juice
+200989,Other fruit juice
+200990,Mixed juices
+210111,Coffee extracts
+210112,Coffee-based preparations
+210120,Tea extracts
+210310,Soy sauce
+210320,Ketchup and tomato sauces
+210330,Mustard
+210390,Condiments and seasonings
+210410,Soups and broths
+210420,Homogenised food preparations
+210500,Ice cream
+210610,Protein concentrates
+210690,Other food preparations
+220110,Mineral and sparkling water
+220190,Ice and snow
+220210,Flavoured and sweetened water
+220291,Non-alcoholic beer
+220299,Other soft drinks
+220300,Beer
+220410,Sparkling wine
+220421,Wine in containers up to 2 litres
+220422,Wine in containers of 2–10 litres
+220429,Bulk wine
+220430,Grape must
+220510,"Vermouth, bottled"
+220590,"Vermouth, bulk"
+220600,Cider and fermented drinks
+220710,Undenatured ethanol
+220720,Denatured ethanol
+220820,Brandy
+220830,Whisky
+220840,Rum
+220850,Gin
+220860,Vodka
+220870,Liqueurs
+220890,Other spirits
+230110,Meat meal
+230120,Fishmeal
+230210,Maize bran
+230230,Wheat bran
+230240,Other cereal bran
+230250,Pulse bran
+230310,Starch residues
+230330,Brewing and distilling waste
+230400,Soybean meal
+230500,Groundnut cake
+230610,Cottonseed cake
+230620,Linseed cake
+230630,Sunflower cake
+230641,Low-erucic rapeseed cake
+230649,Rapeseed cake
+230650,Coconut cake
+230660,Palm kernel cake
+230690,Other oilseed cake
+230800,Plant waste for feed
+230910,"Pet food, retail"
+230990,Other animal feed
+240110,Unstemmed tobacco
+240120,Stemmed tobacco
+240130,Tobacco waste
+240210,Cigars and cheroots
+240220,Cigarettes
+240290,Cigarette tobacco substitutes
+240311,Water-pipe tobacco
+240319,Smoking tobacco
+240391,Reconstituted tobacco
+240399,Other manufactured tobacco
+240411,Tobacco-containing vapes
+240412,Nicotine products
+240419,Other tobacco substitutes
+250100,Salt and sea water
+250300,Sulphur
+250410,Graphite powder and flakes
+250490,Other graphite
+250510,Silica sand
+250590,Other sand
+250610,Quartz
+250620,Quartzite
+250810,Bentonite
+251010,Unground phosphate rock
+251020,Ground phosphate rock
+251110,Natural barytes
+251511,Raw marble
+251512,Cut marble
+251520,Ecaussine and monumental stone
+251611,Raw granite
+251612,Cut granite
+251690,Other building stone
+251710,Pebbles and gravel
+251741,Marble chippings
+251749,Other crushed stone
+251810,Raw dolomite
+251990,Magnesium oxide
+252010,Gypsum and anhydrite
+252020,Plaster
+252100,Limestone flux
+252210,Quicklime
+252220,Slaked lime
+252230,Hydraulic lime
+252310,Cement clinker
+252321,White cement
+252329,Portland cement
+252330,Aluminous cement
+252390,Other cement
+252510,Raw mica
+252530,Mica waste
+252610,Raw talc
+252620,Crushed talc
+252800,Natural borates
+252921,"Fluorspar, under 97% CaF2"
+252922,"Fluorspar, 97% or more CaF2"
+253090,Other minerals
+260111,"Iron ore, unagglomerated"
+260112,"Iron ore, agglomerated"
+260120,Roasted iron pyrites
+260200,Manganese ore
+260300,Copper ore
+260400,Nickel ore
+260500,Cobalt ore
+260600,Aluminium ore
+260700,Lead ore
+260800,Zinc ore
+260900,Tin ore
+261000,Chromium ore
+261100,Tungsten ore
+261210,Uranium ore
+261220,Thorium ore
+261310,Roasted molybdenum ore
+261390,Other molybdenum ore
+261400,Titanium ore
+261510,Zirconium ore
+261590,"Niobium, tantalum and vanadium ore"
+261610,Silver ore
+261690,Gold and other precious metal ores
+261710,Antimony ore
+261790,Other ores
+261800,Granulated iron and steel slag
+262019,Other zinc slag and ash
+262099,Other metal-bearing slag and ash
+262190,Other slag and ash
+270111,Anthracite
+270112,Bituminous coal
+270119,Other coal
+270210,Raw lignite
+270300,Peat
+270400,Coke and semi-coke
+270710,Benzol
+270720,Toluol
+270730,Xylol
+270740,Naphthalene
+270750,Aromatic hydrocarbon mixtures
+270791,Creosote oils
+270799,Other coal tar oils
+270900,Crude oil
+271000,Refined petroleum products
+271111,Liquefied natural gas
+271112,Propane
+271113,Butane
+271114,"Ethylene, propylene and butadiene gas"
+271119,Other liquefied gases
+271121,"Natural gas, gaseous"
+271129,Other petroleum gases
+271220,Synthetic paraffin wax
+271290,Other paraffin wax
+271311,Raw petroleum coke
+271312,Calcined petroleum coke
+271320,Petroleum bitumen
+271390,Other petroleum residues
+271490,Asphaltite and asphaltic rock
+271500,Bituminous mixtures
+271600,Electricity
+280110,Chlorine
+280120,Iodine
+280130,Fluorine and bromine
+280200,"Sulphur, sublimed or precipitated"
+280300,Carbon black
+280421,Argon
+280429,Other rare gases
+280430,Nitrogen
+280440,Oxygen
+280450,Boron and tellurium
+280469,Silicon
+280470,Phosphorus
+280540,Mercury
+280700,Oleum
+280920,Phosphoric acids
+281119,Other inorganic acids
+281121,Carbon dioxide
+281122,Silicon dioxide
+281410,Anhydrous ammonia
+281420,Ammonia solution
+281511,Solid caustic soda
+281512,Caustic soda solution
+281700,Zinc oxide
+281810,Artificial corundum
+281820,Aluminium oxide
+281830,Aluminium hydroxide
+281910,Chromium trioxide
+281990,Other chromium oxides
+282090,Other manganese oxides
+282200,Cobalt oxides
+282520,Lithium oxide and hydroxide
+282540,Nickel oxides
+282570,Molybdenum oxides
+282580,Antimony oxides
+282590,Other inorganic bases
+282739,Other metal chlorides
+282751,Sodium and potassium bromides
+282759,Other bromides
+282990,Perchlorates and bromates
+283210,Sodium sulphites
+283421,Potassium nitrate
+283620,Soda ash
+283630,Baking soda
+283650,Calcium carbonate
+283691,Lithium carbonate
+283699,Other carbonates
+283711,Sodium cyanide
+284190,Other metallic acid salts
+284410,Natural uranium
+284420,Enriched uranium and plutonium
+284443,Other radioactive alloys
+284590,Isotope compounds
+284690,Rare-earth compounds
+284920,Silicon carbide
+290110,Saturated hydrocarbons
+290121,Ethylene
+290122,Propylene
+290123,Butene
+290124,Butadiene and isoprene
+290129,Other unsaturated hydrocarbons
+290211,Cyclohexane
+290220,Benzene
+290230,Toluene
+290241,O-xylene
+290243,P-xylene
+290250,Styrene
+290270,Cumene
+290290,Other cyclic hydrocarbons
+290315,Ethylene dichloride
+290321,Vinyl chloride
+290499,Other nitrated hydrocarbons
+290511,Methanol
+290512,Propanol
+290513,Butanol
+290514,Other butyl alcohols
+290516,Octanol
+290517,Dodecanol
+290519,Other saturated alcohols
+290531,Ethylene glycol
+290532,Propylene glycol
+290545,Glycerol
+290611,Menthol and similar alcohols
+290819,Other halogenated phenols
+290919,Other acyclic ethers
+290941,Diethylene glycol
+290943,Butyl glycol ethers
+290949,Other ether-alcohols
+290950,Ether-phenols
+291450,Ketone-phenols
+291590,Other fatty acids
+291611,Acrylic acid
+291612,Acrylate esters
+291614,Methacrylate esters
+291631,Benzoic acid
+291735,Phthalic anhydride
+291811,Lactic acid
+291814,Citric acid
+291815,Citrates
+291816,Gluconic acid
+291829,Other carboxylic acids
+292090,Other inorganic acid esters
+292241,Lysine
+292242,Glutamic acid
+292249,Glutamates
+292250,Amino-alcohol-phenols
+292419,Other acyclic amides
+292421,Ureines
+292429,Other cyclic amides
+292610,Acrylonitrile
+293090,Other organo-sulphur compounds
+293214,Sucralose
+293219,Other oxygen heterocycles
+293319,Other pyrazole compounds
+293329,Other imidazole compounds
+293339,Pyridine compounds
+293359,Other pyrimidine compounds
+293361,Melamine
+293369,Other triazine compounds
+293371,Caprolactam
+293379,Other lactams
+293399,Other nitrogen heterocycles
+293410,Thiazole compounds
+293499,Nucleic acids and other heterocycles
+293590,Sulphonamides
+293711,Somatropin
+293712,Insulin
+293719,Other peptide hormones
+293722,Halogenated corticosteroids
+293729,Other steroid hormones
+293790,Other hormones
+293979,Cocaine-type alkaloids
+300212,Antisera and blood fractions
+300213,Unmixed immunological products
+300214,Mixed immunological products
+300215,Retail immunological products
+300241,Human vaccines
+300242,Veterinary vaccines
+300249,Other toxins
+300259,Cell cultures
+300290,Toxins and cultures
+300339,Bulk hormone medicines
+300349,Bulk alkaloid medicines
+300390,Other bulk medicines
+300410,Penicillin medicines
+300420,Antibiotic medicines
+300431,Insulin medicines
+300432,Corticosteroid medicines
+300439,Other hormone medicines
+300442,Alkaloid medicines
+300449,Other alkaloid medicines
+300450,Vitamin medicines
+300460,Antimalarial medicines
+300490,Other packaged medicines
+300510,Adhesive dressings
+300590,Wadding and gauze
+300610,Surgical sutures
+300630,X-ray contrast agents
+300640,Dental cements and fillings
+300660,Hormonal contraceptives
+300670,Medical gels
+300691,Ostomy appliances
+300693,Placebos and trial kits
+310100,Organic fertilisers
+310210,Urea
+310221,Ammonium sulphate
+310229,Other ammonium salts
+310230,Ammonium nitrate
+310240,Ammonium nitrate and limestone
+310260,Calcium nitrate mixtures
+310280,Urea and ammonium nitrate solutions
+310290,Other nitrogen fertilisers
+310311,"Superphosphates, 35% or more P2O5"
+310319,Other superphosphates
+310390,Other phosphate fertilisers
+310420,Potassium chloride
+310430,Potassium sulphate
+310490,Other potash fertilisers
+310520,NPK fertilisers
+310530,Diammonium phosphate
+310540,Monoammonium phosphate
+310551,Nitrate and phosphate fertilisers
+310559,Other nitrogen-phosphorus fertilisers
+310560,Phosphorus-potassium fertilisers
+310590,Other mixed fertilisers
+320210,Synthetic tanning agents
+320412,Acid dyes
+320414,Direct dyes
+320416,Reactive dyes
+320417,Pigment dyes
+320419,Other synthetic dyes
+320611,"Titanium dioxide pigment, 80% or more"
+320619,Other titanium dioxide pigment
+320649,Other pigments
+320810,Polyester paints
+320820,Acrylic and vinyl paints
+320890,Other solvent-based paints
+320910,Acrylic and vinyl paints
+320990,Other water-based paints
+321000,Other paints and varnishes
+321410,Mastics and fillers
+321490,Other mastics
+330112,Orange oil
+330119,Other citrus oils
+330129,Other essential oils
+330130,Resinoids
+330190,Other essential oil products
+330210,Fragrance mixtures for food and drink
+330290,Industrial fragrance mixtures
+330300,Perfumes
+330410,Lip make-up
+330420,Eye make-up
+330430,Manicure products
+330491,Face powders
+330499,Skin care
+330510,Shampoo
+330530,Hairspray
+330590,Other hair products
+330720,Deodorants
+330790,Other toiletries
+340111,Toilet soap
+340119,Other soap bars
+340120,Soap flakes and liquid soap
+340130,Surface-cleaning products
+340231,Linear alkylbenzene sulphonates
+340239,Other anionic surfactants
+340241,Cationic surfactants
+340242,Non-ionic surfactants
+340249,Other surfactants
+340250,Retail cleaning products
+340290,Other cleaning products
+340490,Prepared waxes
+350110,Casein
+350190,Casein glues
+350220,Milk albumin
+350290,Other albumins
+350300,Gelatin
+350510,Dextrins
+350691,Rubber and plastic adhesives
+350710,Rennet
+350790,Other enzymes
+360200,Explosives
+360310,Safety fuses
+360320,Detonating cords
+360330,Percussion caps
+360340,Detonating caps
+360350,Igniters
+360360,Electric detonators
+360490,Flares and signal rockets
+370710,Photographic emulsions
+370790,Photographic chemicals
+380210,Activated carbon
+380290,Other activated minerals
+380610,Rosin and resin acids
+380859,Other insecticides
+380862,Retail insecticides
+380869,Other retail insecticides
+380891,Insecticides
+380892,Fungicides
+380893,Herbicides
+380894,Disinfectants
+380899,Rodenticides and other pesticides
+381121,Lubricant additives with oil
+381129,Other lubricant additives
+381190,Other fuel and oil additives
+381210,Rubber vulcanisation accelerators
+381511,Nickel catalysts
+381512,Precious metal catalysts
+381519,Other supported catalysts
+381590,Other catalysts
+381600,Refractory cements and mortars
+381700,Alkylbenzene mixtures
+381800,Doped silicon wafers
+382211,Malaria test kits
+382212,Zika test kits
+382213,Blood-typing reagents
+382219,Other diagnostic reagents
+382290,Laboratory reagents
+382311,Stearic acid
+382312,Oleic acid
+382313,Tall oil fatty acids
+382319,Other fatty acid products
+382370,Fatty alcohols
+382440,Cement additives
+382450,Non-refractory mortars
+382489,Regulated chemical mixtures
+382491,Phosphonate mixtures
+382499,Other chemical products
+382590,Other chemical waste
+382600,Biodiesel
+390110,Low-density polyethylene
+390120,High-density polyethylene
+390130,Ethylene-vinyl acetate
+390140,Ethylene-alpha-olefin copolymers
+390190,Other ethylene polymers
+390210,Polypropylene
+390220,Polyisobutylene
+390230,Propylene copolymers
+390290,Other propylene polymers
+390311,Expandable polystyrene
+390319,Other polystyrene
+390320,Styrene-acrylonitrile
+390330,ABS plastic
+390390,Other styrene polymers
+390410,Unplasticised PVC
+390422,Plasticised PVC
+390430,Vinyl chloride copolymers
+390469,Fluoropolymers
+390610,Acrylic polymers
+390690,Other acrylic polymers
+390710,Polyacetals
+390729,Polyether polyols
+390730,Epoxy resins
+390740,Polycarbonates
+390750,Alkyd resins
+390761,"PET, high viscosity"
+390769,"PET, low viscosity"
+390791,Unsaturated polyesters
+390799,Other polyesters
+390810,"Nylon-6 and nylon-6,6"
+390910,Urea resins
+390920,Melamine resins
+390931,Polymeric MDI
+390939,Other amino-resins
+390940,Phenolic resins
+390950,Polyurethanes
+391190,Polysulphides and other resins
+391510,Polyethylene scrap
+391590,Other plastic scrap
+391620,PVC rods and profiles
+391690,Other plastic rods and profiles
+391710,Sausage casings
+391721,Rigid polyethylene pipes
+391722,Rigid polypropylene pipes
+391723,Rigid PVC pipes
+391729,Other rigid plastic pipes
+391731,Flexible plastic pipes
+391732,Plastic pipes without fittings
+391733,Plastic pipes with fittings
+391739,Other plastic pipes
+391740,Plastic pipe fittings
+391810,PVC flooring
+391890,Other plastic flooring
+391910,"Self-adhesive rolls, up to 20 cm"
+391990,Other self-adhesive plastic
+392010,Polyethylene film
+392020,Polypropylene film
+392030,Polystyrene sheet
+392043,Flexible PVC sheet
+392049,Rigid PVC sheet
+392051,Acrylic sheet
+392061,Polycarbonate sheet
+392062,PET film
+392063,Polyester sheet
+392069,Other polyester film
+392073,Cellulose acetate film
+392091,Polyvinyl butyral film
+392092,Polyamide film
+392094,Phenolic resin sheet
+392099,Other plastic film
+392112,Cellular PVC sheet
+392114,Cellulose film
+392119,Other cellular plastic sheet
+392190,Other plastic sheet
+392310,Plastic boxes and crates
+392321,Polyethylene bags
+392329,Other plastic bags
+392330,Plastic bottles and carboys
+392340,Plastic spools and reels
+392350,Plastic caps and closures
+392390,Other plastic packaging
+392410,Plastic tableware
+392490,Plastic household items
+392510,Plastic tanks
+392520,Plastic doors and windows
+392530,Plastic shutters
+392590,Other plastic building parts
+392610,Plastic office supplies
+392620,Plastic clothing and gloves
+392630,Plastic furniture fittings
+392640,Plastic figurines
+392690,Other plastic articles
+400110,Natural rubber latex
+400121,Smoked rubber sheets
+400122,Technically specified rubber
+400129,Other natural rubber
+400211,Styrene-butadiene latex
+400219,Styrene-butadiene rubber
+400220,Butadiene rubber
+400231,Butyl rubber
+400239,Halobutyl rubber
+400251,Nitrile latex
+400259,Nitrile rubber
+400260,Isoprene rubber
+400270,EPDM rubber
+400280,Rubber mixtures
+400510,Carbon-black rubber compounds
+400599,Other compounded rubber
+400912,Rubber hoses with fittings
+400922,Metal-reinforced rubber hoses
+400931,Textile-reinforced rubber hoses
+400932,Textile-reinforced hoses with fittings
+400942,Other reinforced rubber hoses
+401110,Car tyres
+401120,Bus and lorry tyres
+401130,Aircraft tyres
+401140,Motorcycle tyres
+401150,Bicycle tyres
+401170,Agricultural tyres
+401180,Construction tyres
+401190,Other new tyres
+401290,Solid and cushion tyres
+401512,Medical rubber gloves
+401519,Other rubber gloves
+401590,Rubber clothing
+401610,Cellular rubber articles
+401691,Rubber floor mats
+401693,Rubber seals and gaskets
+401699,Other rubber articles
+410120,"Whole raw hides, fresh"
+410150,"Whole raw hides, large"
+410190,"Butts, bends and bellies"
+410210,Raw sheepskins with wool
+410221,Pickled sheepskins
+410320,Raw reptile skins
+410390,Other raw skins
+410411,"Wet-blue cattle hides, whole"
+410419,Other wet cattle hides
+410441,"Dry cattle hides, full grain"
+410449,Other dry cattle hides
+410510,Tanned sheepskins
+410621,Tanned goatskins
+410640,Tanned reptile skins
+410799,Finished cattle leather
+411200,Finished sheep leather
+411330,Finished reptile leather
+411390,Other finished leather
+420211,Leather suitcases
+420212,Plastic suitcases
+420221,Leather handbags
+420222,Plastic handbags
+420229,Other handbags
+420231,Leather wallets and purses
+420232,Plastic wallets and purses
+420291,Leather bags and cases
+420292,Plastic bags and cases
+420310,Leather clothing
+420321,Leather sports gloves
+420329,Other leather gloves
+420330,Leather belts
+430211,Tanned mink skins
+430219,Other tanned furskins
+440111,Coniferous firewood
+440112,Non-coniferous firewood
+440121,Coniferous wood chips
+440122,Non-coniferous wood chips
+440131,Wood pellets
+440132,Wood briquettes
+440139,Sawdust and wood waste
+440210,Bamboo charcoal
+440220,Shell and nut charcoal
+440290,Wood charcoal
+440311,"Coniferous logs, treated"
+440312,"Non-coniferous logs, treated"
+440321,Pine logs
+440322,"Pine logs, small"
+440323,Fir and spruce logs
+440324,"Fir and spruce logs, small"
+440325,Other coniferous logs
+440326,"Other coniferous logs, small"
+440342,Teak logs
+440349,Other tropical logs
+440391,Oak logs
+440395,Birch logs
+440396,Small birch logs
+440398,Eucalyptus logs
+440399,Other logs
+440612,Unimpregnated sleepers
+440692,Impregnated sleepers
+440711,Pine timber
+440712,Fir and spruce timber
+440713,Spruce-pine-fir timber
+440714,Hem-fir timber
+440719,Other coniferous timber
+440721,Mahogany timber
+440722,Virola and balsa timber
+440723,Teak timber
+440725,Meranti timber
+440727,Sapelli timber
+440728,Iroko timber
+440729,Other tropical timber
+440791,Oak timber
+440792,Beech timber
+440793,Maple timber
+440795,Ash timber
+440796,Birch timber
+440799,Other timber
+440810,Coniferous veneer
+440831,"Tropical veneer, sheets"
+440839,Other tropical veneer
+440890,Other veneer
+440910,Coniferous flooring
+440922,Tropical flooring
+440929,Hardwood flooring
+441011,Particle board
+441012,Oriented strand board
+441019,Other wood board
+441112,Thin MDF
+441113,Medium MDF
+441114,Thick MDF
+441192,Dense fibreboard
+441194,Light fibreboard
+441210,Bamboo plywood
+441231,Tropical plywood
+441233,Alder and birch plywood
+441234,Other hardwood plywood
+441239,Coniferous plywood
+441249,Laminated veneer lumber
+441251,Tropical blockboard
+441252,Other hardwood blockboard
+441259,Coniferous blockboard
+441292,"Other plywood, hardwood"
+441299,"Other plywood, coniferous"
+441410,Tropical wood frames
+441490,Other wood frames
+441510,Wooden boxes and crates
+441520,Wooden pallets
+441811,Tropical wood windows
+441819,Other wooden windows
+441821,Tropical wood doors
+441829,Other wooden doors
+441830,Wooden flooring panels
+441840,Concrete shuttering
+441850,Wooden shingles
+441875,Multilayer flooring panels
+441879,Other flooring panels
+441881,Glue-laminated timber
+441882,Cross-laminated timber
+441889,Other engineered timber
+441899,Other builders' joinery
+441920,Tropical wood kitchenware
+441990,Other wooden kitchenware
+442011,Tropical wood ornaments
+442019,Other wooden ornaments
+442090,Inlaid wood
+442199,Other wooden articles
+450310,Natural cork stoppers
+450390,Other natural cork articles
+450410,Agglomerated cork blocks and sheets
+450490,Agglomerated cork articles
+460199,Other plaiting products
+460211,Bamboo basketwork
+460219,Other plant basketwork
+460290,Other basketwork
+470200,Dissolving wood pulp
+470311,Unbleached softwood pulp
+470321,Bleached softwood pulp
+470329,Bleached hardwood pulp
+470710,Recovered kraft paper
+470720,Recovered bleached paper
+470730,Recovered newspaper
+470790,Other recovered paper
+480254,Light uncoated paper
+480255,"Uncoated paper, rolls"
+480256,"Uncoated paper, sheets"
+480257,Other uncoated paper
+480258,Heavy uncoated paper
+480261,"Mechanical paper, rolls"
+480262,"Mechanical paper, sheets"
+480269,Other mechanical paper
+480300,Tissue paper
+480411,Unbleached kraftliner
+480419,Bleached kraftliner
+480421,Unbleached sack kraft
+480431,Light unbleached kraft
+480439,Light bleached kraft
+480441,"Unbleached kraft, medium"
+480449,Medium kraft paper
+480459,Heavy kraft paper
+480519,Fluting paper
+480524,Light testliner
+480525,Heavy testliner
+480591,Light uncoated paper
+480592,Medium uncoated paper
+481013,"Coated printing paper, rolls"
+481019,Other coated printing paper
+481022,Light coated paper
+481029,Other coated paper
+481039,Coated kraft paper
+481092,Multi-ply coated paper
+481141,Self-adhesive paper
+481151,Bleached plastic-coated paper
+481159,Plastic-coated paper
+481160,Wax-coated paper
+481190,Other coated paper
+481310,Cigarette paper booklets
+481810,Toilet paper
+481820,Tissues and towels
+481830,Paper tablecloths and napkins
+481890,Other paper hygiene products
+481910,Corrugated cartons
+481920,Folding cartons
+481930,Large paper sacks
+481940,Other paper sacks
+481950,Other paper packaging
+481960,Box files
+482010,Registers and account books
+482020,Exercise books
+482090,Other stationery
+482110,Printed paper labels
+482190,Plain paper labels
+482320,Filter paper
+490110,Printed sheets
+490199,Books and brochures
+490600,Architectural plans
+490700,Unused stamps and banknotes
+491110,Advertising material
+491191,Printed pictures
+491199,Other printed matter
+500200,Raw silk
+500300,Silk waste
+500710,Noil silk fabric
+500720,Silk fabric
+510111,Greasy shorn wool
+510119,Other greasy wool
+510121,Degreased shorn wool
+510129,Other degreased wool
+510130,Carbonised wool
+510211,Kashmir goat hair
+510219,Other fine animal hair
+510220,Coarse animal hair
+510510,Carded wool
+510521,Wool tops in fragments
+510529,Wool tops
+510531,Kashmir goat tops
+510539,Other combed fine animal hair
+510540,Combed coarse animal hair
+510610,"Carded wool yarn, 85% or more"
+510620,"Carded wool yarn, under 85%"
+511111,Light carded wool fabric
+511119,Heavy carded wool fabric
+511130,"Carded wool fabric, mixed fibres"
+511211,Light combed wool fabric
+511219,Heavy combed wool fabric
+511230,"Combed wool fabric, mixed fibres"
+511290,Other combed wool fabric
+520100,Raw cotton
+520210,Cotton yarn waste
+520299,Other cotton waste
+520511,Coarse single cotton yarn
+520512,Medium single cotton yarn
+520513,Fine single cotton yarn
+520514,Very fine single cotton yarn
+520522,"Combed single yarn, medium"
+520523,"Combed single yarn, fine"
+520524,"Combed single yarn, very fine"
+520528,"Combed single yarn, ultra-fine"
+520531,"Multiple cotton yarn, coarse"
+520532,"Multiple cotton yarn, medium"
+520542,Multiple combed cotton yarn
+520622,"Blended combed yarn, medium"
+520623,"Blended combed yarn, fine"
+520624,"Blended combed yarn, very fine"
+520710,"Cotton yarn, retail packs"
+520790,"Blended yarn, retail packs"
+520812,Unbleached plain-weave cotton
+520819,Other unbleached cotton fabric
+520821,"Bleached plain cotton, up to 100 g/m²"
+520822,"Bleached plain cotton, 100–200 g/m²"
+520829,Other bleached cotton fabric
+520831,"Dyed plain cotton, up to 100 g/m²"
+520832,"Dyed plain cotton, 100–200 g/m²"
+520839,Other dyed cotton fabric
+520852,Printed plain-weave cotton
+520859,Other printed cotton fabric
+520911,Unbleached plain-weave cotton
+520912,Unbleached twill cotton
+520919,Other unbleached cotton fabric
+520932,Dyed twill cotton
+520939,Other dyed cotton fabric
+520942,Denim
+520949,Other yarn-dyed cotton fabric
+521011,"Unbleached cotton blend, plain"
+521019,Other unbleached cotton blend
+521021,"Bleached cotton blend, plain"
+521029,Other bleached cotton blend
+521031,"Dyed cotton blend, plain"
+521112,"Unbleached cotton blend, twill"
+521119,Other unbleached cotton blend
+521132,"Dyed cotton blend, twill"
+521139,Other dyed cotton blend
+521142,Yarn-dyed cotton blend
+521213,Dyed cotton fabric
+530121,Broken or scutched flax
+530129,Hackled flax
+530130,Flax tow and waste
+530310,Raw or retted jute
+530390,Processed jute and waste
+530500,"Coir, abaca and sisal"
+530610,Single flax yarn
+530710,Single jute yarn
+530720,Multiple jute yarn
+530911,Unbleached or bleached linen fabric
+530919,Dyed or printed linen fabric
+530921,Unbleached or bleached linen blend
+530929,Dyed or printed linen blend
+531010,Unbleached jute fabric
+540110,Synthetic sewing thread
+540219,Other nylon yarn
+540232,Textured nylon yarn
+540233,Textured polyester yarn
+540239,Other textured yarn
+540244,Elastomeric yarn
+540245,Nylon filament yarn
+540249,Other synthetic filament yarn
+540252,Polyester filament yarn
+540720,Woven strip fabric
+540752,Dyed polyester fabric
+540754,Printed polyester fabric
+540761,Polyester filament fabric
+540769,Other polyester filament fabric
+540793,Synthetic filament fabric
+540822,Dyed viscose filament fabric
+540823,Yarn-dyed viscose filament fabric
+540832,Dyed viscose blend fabric
+540833,Yarn-dyed viscose blend fabric
+550210,Cellulose acetate tow
+550320,Polyester staple fibre
+550340,Polypropylene staple fibre
+550610,Nylon staple fibre
+550690,Carded synthetic staple fibre
+550921,Single polyester yarn
+550922,Multiple polyester yarn
+550931,Single acrylic yarn
+550932,Multiple acrylic yarn
+550951,Polyester-cotton yarn
+551011,Single viscose yarn
+551012,Multiple viscose yarn
+551090,Other viscose yarn
+551311,Plain polyester-cotton fabric
+551313,Other polyester-cotton fabric
+551319,Other synthetic-cotton fabric
+551321,Dyed polyester-cotton fabric
+551341,Printed polyester-cotton fabric
+551429,Dyed synthetic-cotton fabric
+560210,Needle felt
+560221,Wool felt
+560229,Other felt
+560290,Coated felt
+560312,"Coated filament nonwoven, up to 25 g/m²"
+560313,"Coated filament nonwoven, 25–70 g/m²"
+560314,"Coated filament nonwoven, over 70 g/m²"
+560392,"Coated nonwoven, up to 25 g/m²"
+560394,"Coated nonwoven, over 70 g/m²"
+560749,Polyethylene and polypropylene rope
+560811,Made-up fishing nets
+570110,Knotted wool carpets
+570190,Other knotted carpets
+570210,Hand-woven rugs
+570231,Woollen pile carpets
+570232,Synthetic pile carpets
+570241,Made-up woollen pile carpets
+570242,Made-up synthetic pile carpets
+570249,Other made-up pile carpets
+570250,"Woven carpets, not pile"
+570291,Made-up woollen carpets
+570292,Made-up synthetic carpets
+580210,Terry towelling
+580610,Pile and chenille ribbon
+580632,Man-made narrow fabric
+580710,Woven labels
+580810,Braid
+590190,Gum-coated fabric
+590210,Nylon tyre cord
+590220,Polyester tyre cord
+590290,Viscose tyre cord
+590390,Plastic-coated fabric
+591190,Other technical textiles
+600240,Narrow elastic knit
+600290,Other narrow knit
+600410,Wide elastic knit
+600490,Other elastic knit
+600536,Undyed synthetic warp knit
+600537,Dyed synthetic warp knit
+600538,Other synthetic warp knit
+600621,Undyed cotton knit
+600622,Dyed cotton knit
+600623,Yarn-dyed cotton knit
+600624,Printed cotton knit
+600631,Undyed synthetic knit
+600632,Dyed synthetic knit
+600633,Yarn-dyed synthetic knit
+600690,Other knitted fabric
+610120,"Men's cotton coats, knit"
+610130,"Men's synthetic coats, knit"
+610190,"Men's other coats, knit"
+610220,"Women's cotton coats, knit"
+610230,"Women's synthetic coats, knit"
+610290,"Women's other coats, knit"
+610322,"Men's cotton ensembles, knit"
+610323,"Men's synthetic ensembles, knit"
+610332,"Men's cotton jackets, knit"
+610333,"Men's synthetic jackets, knit"
+610339,"Men's other jackets, knit"
+610342,"Men's cotton trousers, knit"
+610343,"Men's synthetic trousers, knit"
+610349,"Men's other trousers, knit"
+610419,"Women's other suits, knit"
+610422,"Women's cotton ensembles, knit"
+610432,"Women's cotton jackets, knit"
+610433,"Women's synthetic jackets, knit"
+610439,"Women's other jackets, knit"
+610442,"Women's cotton dresses, knit"
+610443,"Women's synthetic dresses, knit"
+610444,"Women's artificial-fibre dresses, knit"
+610449,"Women's other dresses, knit"
+610452,"Women's cotton skirts, knit"
+610453,"Women's synthetic skirts, knit"
+610462,"Women's cotton trousers, knit"
+610463,"Women's synthetic trousers, knit"
+610469,"Women's other trousers, knit"
+610510,"Men's cotton shirts, knit"
+610520,"Men's synthetic shirts, knit"
+610590,"Men's other shirts, knit"
+610610,"Women's cotton blouses, knit"
+610620,"Women's synthetic blouses, knit"
+610690,"Women's other blouses, knit"
+610711,"Men's cotton underpants, knit"
+610712,"Men's synthetic underpants, knit"
+610721,"Men's cotton pyjamas, knit"
+610722,"Men's synthetic pyjamas, knit"
+610729,"Men's other pyjamas, knit"
+610791,"Men's cotton bathrobes, knit"
+610799,"Men's other bathrobes, knit"
+610821,"Women's cotton briefs, knit"
+610822,"Women's synthetic briefs, knit"
+610829,"Women's other briefs, knit"
+610831,"Women's cotton nightdresses, knit"
+610832,"Women's synthetic nightdresses, knit"
+610839,"Women's other nightdresses, knit"
+610891,"Women's cotton negligees, knit"
+610892,"Women's synthetic negligees, knit"
+610910,"Cotton T-shirts, knit"
+610990,"Other T-shirts, knit"
+611011,"Wool jumpers, knit"
+611012,"Kashmir jumpers, knit"
+611019,"Other fine-hair jumpers, knit"
+611020,"Cotton jumpers, knit"
+611030,"Synthetic jumpers, knit"
+611090,"Other jumpers, knit"
+611120,"Cotton babywear, knit"
+611130,"Synthetic babywear, knit"
+611190,"Other babywear, knit"
+611211,"Cotton tracksuits, knit"
+611212,"Synthetic tracksuits, knit"
+611219,"Other tracksuits, knit"
+611220,"Ski suits, knit"
+611231,"Men's synthetic swimwear, knit"
+611239,"Men's other swimwear, knit"
+611241,"Women's synthetic swimwear, knit"
+611249,"Women's other swimwear, knit"
+611300,Rubberised knit garments
+611420,"Cotton garments, knit"
+611430,"Synthetic garments, knit"
+611490,"Other garments, knit"
+611510,Compression hosiery
+611521,Light synthetic tights
+611522,Heavy synthetic tights
+611529,Other tights
+611530,Women's long stockings
+611595,Cotton socks
+611596,Synthetic socks
+611599,Other socks
+611610,Coated knitted gloves
+611692,Cotton knitted gloves
+611693,Synthetic knitted gloves
+611699,Other knitted gloves
+611710,Knitted shawls and scarves
+611780,Other knitted accessories
+620120,Men's wool coats
+620130,Men's cotton coats
+620140,Men's synthetic coats
+620190,Men's other coats
+620220,Women's wool coats
+620230,Women's cotton coats
+620240,Women's synthetic coats
+620290,Women's other coats
+620311,Men's wool suits
+620312,Men's synthetic suits
+620319,Men's other suits
+620322,Men's cotton ensembles
+620323,Men's synthetic ensembles
+620329,Men's other ensembles
+620331,Men's wool jackets
+620332,Men's cotton jackets
+620333,Men's synthetic jackets
+620339,Men's other jackets
+620341,Men's wool trousers
+620342,Men's cotton trousers
+620343,Men's synthetic trousers
+620349,Men's other trousers
+620419,Women's other suits
+620421,Women's wool ensembles
+620422,Women's cotton ensembles
+620423,Women's synthetic ensembles
+620431,Women's wool jackets
+620432,Women's cotton jackets
+620433,Women's synthetic jackets
+620439,Women's other jackets
+620442,Women's cotton dresses
+620443,Women's synthetic dresses
+620444,Women's artificial-fibre dresses
+620449,Women's other dresses
+620452,Women's cotton skirts
+620453,Women's synthetic skirts
+620459,Women's other skirts
+620461,Women's wool trousers
+620462,Women's cotton trousers
+620463,Women's synthetic trousers
+620469,Women's other trousers
+620520,Men's cotton shirts
+620530,Men's synthetic shirts
+620590,Men's other shirts
+620610,Women's silk blouses
+620620,Women's wool blouses
+620630,Women's cotton blouses
+620640,Women's synthetic blouses
+620690,Women's other blouses
+620711,Men's cotton underpants
+620719,Men's other underpants
+620721,Men's cotton nightshirts
+620722,Men's synthetic nightshirts
+620791,Men's cotton vests
+620799,Men's other vests
+620821,Women's cotton nightdresses
+620822,Women's synthetic nightdresses
+620829,Women's other nightdresses
+620891,Women's cotton vests
+620892,Women's synthetic vests
+620920,Cotton babywear
+620930,Synthetic babywear
+620990,Other babywear
+621010,Felt and nonwoven protective garments
+621020,Men's protective coats
+621030,Women's protective coats
+621040,Other men's protective garments
+621050,Other women's protective garments
+621111,Men's swimwear
+621112,Women's swimwear
+621120,Ski suits
+621132,Men's cotton tracksuits
+621133,Men's synthetic tracksuits
+621139,Men's other tracksuits
+621142,Women's cotton tracksuits
+621143,Women's synthetic tracksuits
+621149,Women's other tracksuits
+621210,Brassieres
+621220,Girdles
+621230,Corselettes
+621290,Braces and suspenders
+621410,Silk scarves
+621420,Wool scarves
+621490,Other scarves and shawls
+621710,Other clothing accessories
+621790,Clothing parts
+630120,Wool blankets
+630140,Synthetic blankets
+630210,Knitted bed linen
+630221,Cotton printed bed linen
+630222,Synthetic printed bed linen
+630231,Cotton bed linen
+630232,Synthetic bed linen
+630239,Other bed linen
+630251,Cotton table linen
+630260,Terry towels
+630291,Cotton kitchen linen
+630299,Other kitchen linen
+630391,Cotton curtains
+630392,Synthetic curtains
+630411,Knitted bedspreads
+630419,Other bedspreads
+630491,Knitted furnishings
+630492,Cotton furnishings
+630493,Synthetic furnishings
+630499,Other furnishings
+630510,Jute sacks
+630520,Cotton sacks
+630532,Flexible bulk containers
+630533,Polyethylene and polypropylene sacks
+630590,Other sacks and bags
+630612,Synthetic tarpaulins
+630619,Other tarpaulins
+630622,Synthetic tents
+630629,Other tents
+630630,Sails
+630690,Other camping goods
+630710,Cleaning cloths
+630720,Life jackets and belts
+630790,Other textile articles
+630900,Second-hand clothing
+631010,Sorted used rags
+631090,Other used rags
+640192,Waterproof ankle boots
+640212,Ski boots
+640219,Other sports footwear
+640220,Strap sandals
+640291,Rubber and plastic ankle boots
+640299,Other rubber and plastic footwear
+640319,Leather sports shoes
+640320,Leather-soled shoes
+640340,Steel-toe-cap shoes
+640351,"Leather ankle boots, leather sole"
+640359,"Leather shoes, leather sole"
+640391,"Leather ankle boots, rubber sole"
+640399,"Leather shoes, rubber sole"
+640411,Sports shoes
+640419,Other textile footwear
+640420,"Textile shoes, leather sole"
+640610,Shoe uppers
+640620,Rubber and plastic soles
+640690,Other footwear parts
+650100,Felt hat forms
+650500,Knitted and textile hats
+650610,Safety helmets
+670210,Plastic artificial flowers
+670290,Other artificial flowers
+670411,Synthetic wigs
+670419,Synthetic beards and eyebrows
+670420,Human hair wigs
+670490,Animal hair wigs
+680210,Tiles and mosaic cubes
+680221,Cut marble
+680223,Cut granite
+680229,Other cut stone
+680291,Worked marble
+680292,Worked limestone
+680293,Worked granite
+680299,Other worked stone
+680421,Diamond millstones
+680423,Natural stone millstones
+680610,Mineral wool
+680690,Heat-insulating mixtures
+680710,Asphalt rolls
+681011,Concrete blocks and bricks
+681019,Concrete tiles and flagstones
+681182,Fibre-cement panels
+681381,Mineral brake linings
+681599,Other stone articles
+690490,Ceramic flooring blocks
+690721,Low-absorption floor tiles
+690722,Medium-absorption floor tiles
+690723,High-absorption floor tiles
+690730,Ceramic mosaics
+690740,Finishing ceramics
+690919,Technical ceramics
+691010,Porcelain sinks and toilets
+691090,Other ceramic sinks and toilets
+691200,Ceramic tableware
+700319,Cast glass sheets
+700510,Float glass
+700521,Coloured float glass
+700529,Clear float glass
+700711,Vehicle toughened glass
+700719,Other toughened glass
+700721,Vehicle laminated glass
+700729,Other laminated glass
+701010,Glass ampoules
+701090,Glass bottles and jars
+701337,Drinking glasses
+701349,Other table glassware
+701911,Chopped glass fibre
+701912,Glass rovings
+701913,Glass yarns
+701914,Bonded glass mats
+701915,Chemically bonded glass mats
+701919,Other glass threads
+701961,Bonded glass fabrics
+701962,Nonwoven glass fabrics
+701966,Open woven glass fabrics
+701969,Other glass fibres
+701980,Glass wool
+701990,Other glass fibre products
+710110,Loose pearls
+710210,Unsorted diamonds
+710221,"Industrial diamonds, rough"
+710231,Rough gem diamonds
+710239,Cut gem diamonds
+710310,Rough precious stones
+710391,"Cut rubies, sapphires and emeralds"
+710399,Other cut gemstones
+710421,Synthetic rough diamonds
+710491,Cut synthetic diamonds
+710499,Other cut synthetic stones
+710610,Silver powder
+710691,Unwrought silver
+710692,Semi-manufactured silver
+710811,Gold powder
+710812,Unwrought gold
+710813,Semi-manufactured gold
+711011,Unwrought platinum
+711019,Semi-manufactured platinum
+711021,Unwrought palladium
+711029,Semi-manufactured palladium
+711031,Unwrought rhodium
+711041,"Iridium, osmium and ruthenium"
+711230,Precious metal ash
+711291,Gold scrap
+711292,Platinum scrap
+711299,Other precious metal scrap
+711311,Silver jewellery
+711319,Other precious jewellery
+711320,Gold-plated jewellery
+711590,Other precious metal articles
+711620,Gemstone articles
+711711,Base metal cufflinks
+711719,"Imitation jewellery, base metal"
+711790,"Imitation jewellery, other"
+711810,Non-legal-tender coins
+720110,Low-phosphorus pig iron
+720120,High-phosphorus pig iron
+720150,Alloy pig iron
+720211,High-carbon ferromanganese
+720219,Low-carbon ferromanganese
+720221,High-silicon ferrosilicon
+720229,Other ferrosilicon
+720230,Ferrosilicomanganese
+720241,High-carbon ferrochromium
+720249,Low-carbon ferrochromium
+720250,Ferrosilicochromium
+720260,Ferronickel
+720270,Ferromolybdenum
+720291,Ferrotitanium
+720292,Ferrovanadium
+720293,Ferroniobium
+720299,Other ferroalloys
+720310,Direct-reduced iron
+720390,Other spongy iron
+720410,Cast iron scrap
+720421,Stainless steel scrap
+720429,Alloy steel scrap
+720430,Tinned scrap
+720441,Turnings and shavings
+720449,Other steel scrap
+720450,Scrap ingots
+720610,Iron ingots
+720690,Other primary iron
+720711,Rectangular steel billets
+720712,Other rectangular steel billets
+720719,Other steel billets
+720720,High-carbon steel billets
+720810,Patterned hot-rolled coil
+720826,"Pickled hot-rolled coil, thin"
+720827,"Pickled hot-rolled coil, thinnest"
+720836,"Hot-rolled coil, over 10 mm"
+720837,"Hot-rolled coil, 4.75–10 mm"
+720838,"Hot-rolled coil, 3–4.75 mm"
+720839,"Hot-rolled coil, under 3 mm"
+720840,Patterned hot-rolled sheet
+720851,"Hot-rolled sheet, over 10 mm"
+720852,"Hot-rolled sheet, 4.75–10 mm"
+720853,"Hot-rolled sheet, 3–4.75 mm"
+720854,"Hot-rolled sheet, under 3 mm"
+720890,Other hot-rolled steel
+720915,"Cold-rolled coil, 3 mm or more"
+720916,"Cold-rolled coil, 1–3 mm"
+720917,"Cold-rolled coil, 0.5–1 mm"
+720918,"Cold-rolled coil, under 0.5 mm"
+720925,"Cold-rolled sheet, 3 mm or more"
+720926,"Cold-rolled sheet, 1–3 mm"
+720928,"Cold-rolled sheet, under 0.5 mm"
+721011,"Tinplate, 0.5 mm or more"
+721012,"Tinplate, under 0.5 mm"
+721030,Electro-galvanised steel
+721041,Corrugated galvanised steel
+721049,Other galvanised steel
+721050,Chromium-coated steel
+721061,Aluminium-zinc coated steel
+721069,Aluminium-coated steel
+721070,Painted or plastic-coated steel
+721090,Other coated steel
+721113,Hot-rolled steel strip
+721119,Other hot-rolled strip
+721123,Cold-rolled steel strip
+721310,Ribbed wire rod
+721320,Free-cutting wire rod
+721391,"Wire rod, under 14 mm"
+721399,Other wire rod
+721410,Forged steel bars
+721420,Ribbed steel bars
+721430,Free-cutting steel bars
+721491,Rectangular steel bars
+721499,Other hot-rolled steel bars
+721590,Other steel bars
+721610,"U, I and H sections, under 80 mm"
+721621,"L sections, under 80 mm"
+721631,"U sections, 80 mm or more"
+721632,"I sections, 80 mm or more"
+721633,"H sections, 80 mm or more"
+721640,L and T sections
+721650,Other steel sections
+721891,Rectangular stainless billets
+721899,Other stainless billets
+721912,"Hot-rolled stainless coil, thick"
+721913,"Hot-rolled stainless coil, medium"
+721914,"Hot-rolled stainless coil, thin"
+721921,"Hot-rolled stainless sheet, thick"
+721922,"Hot-rolled stainless sheet, medium"
+721932,"Cold-rolled stainless, 3–4.75 mm"
+721933,"Cold-rolled stainless, 1–3 mm"
+721934,"Cold-rolled stainless, 0.5–1 mm"
+721935,"Cold-rolled stainless, under 0.5 mm"
+721990,Other stainless sheet
+722511,Grain-oriented electrical steel
+722519,Other electrical steel
+722530,Hot-rolled alloy steel coil
+722540,Hot-rolled alloy steel sheet
+722550,Cold-rolled alloy steel
+722591,Electro-galvanised alloy steel
+722592,Galvanised alloy steel
+722599,Other alloy steel sheet
+722810,High-speed steel bars
+722830,Hot-rolled alloy steel bars
+730110,Steel sheet piling
+730120,Welded steel sections
+730210,Steel rails
+730230,Switch blades and crossing frogs
+730290,Other track material
+730411,Stainless line pipe
+730419,Seamless line pipe
+730422,"Seamless drill pipe, stainless"
+730423,Seamless drill pipe
+730424,Stainless casing and tubing
+730429,Seamless casing and tubing
+730431,Cold-drawn seamless tubes
+730439,Other seamless tubes
+730441,Cold-drawn stainless tubes
+730449,Other stainless tubes
+730451,Cold-drawn alloy tubes
+730459,Other alloy tubes
+730490,Other seamless pipes
+730511,"Longitudinally welded line pipe, large"
+730512,Other large welded line pipe
+730519,Other large line pipe
+730520,Large welded casing
+730539,Other large welded pipes
+730590,Other large pipes
+730619,Welded line pipe
+730629,Welded casing and tubing
+730630,Welded circular tubes
+730640,Welded stainless tubes
+730650,Welded alloy tubes
+730661,Welded square tubes
+730690,Other steel pipes
+730721,Stainless steel flanges
+730729,Other stainless pipe fittings
+730791,Steel flanges
+730792,Threaded steel elbows
+730799,Other steel pipe fittings
+730810,Steel bridges
+730820,Steel towers and masts
+730830,Steel doors and windows
+730840,Scaffolding
+730890,Other steel structures
+730900,Steel tanks and reservoirs
+731010,Large steel containers
+731021,Steel cans
+731029,Other steel drums and tanks
+731100,Gas cylinders
+731210,Steel wire rope
+731290,Steel slings and bands
+731419,Woven steel wire cloth
+731420,Welded wire mesh
+731431,Galvanised welded mesh
+731441,Galvanised wire fencing
+731442,Plastic-coated wire fencing
+731449,Other wire fencing
+731450,Expanded metal
+731582,Welded steel chain
+731589,Other steel chain
+731590,Chain parts
+731700,Nails and tacks
+731812,Wood screws
+731813,Screw hooks
+731814,Self-tapping screws
+731815,Other screws and bolts
+731816,Nuts
+731819,Other threaded fasteners
+731821,Spring washers
+731822,Washers
+731824,Cotter pins
+731829,Other non-threaded fasteners
+732020,Coil springs
+732090,Other steel springs
+732111,Gas cookers
+732393,Stainless steel kitchenware
+732394,Enamelled steel kitchenware
+732410,Stainless steel sinks
+732599,Other cast articles
+732611,Grinding balls
+732619,Forged steel articles
+732620,Steel wire articles
+732690,Other steel articles
+740100,Copper matte
+740200,Unrefined copper
+740311,Copper cathodes
+740312,Copper wire-bars
+740313,Copper billets
+740319,Other refined copper
+740321,"Brass, unwrought"
+740322,"Bronze, unwrought"
+740329,"Other copper alloys, unwrought"
+740400,Copper scrap
+740500,Copper master alloys
+740620,Copper flake powder
+740710,Refined copper bars
+740729,Copper alloy bars
+740811,Thick refined copper wire
+740819,Thin refined copper wire
+740821,Brass wire
+740829,Other copper alloy wire
+740911,Refined copper strip
+740919,Refined copper sheet
+740921,Brass strip
+740929,Brass sheet
+740931,Bronze strip
+740990,Other copper alloy sheet
+741011,Refined copper foil
+741012,Copper alloy foil
+741021,Backed refined copper foil
+741022,Backed copper alloy foil
+741110,Refined copper pipes
+741121,Brass pipes
+741129,Other copper alloy pipes
+741220,Copper alloy pipe fittings
+741300,Stranded copper wire
+741533,Copper screws and bolts
+741980,Other copper articles
+750110,Nickel matte
+750120,Nickel oxide sinters
+750210,Unalloyed nickel
+750220,Nickel alloys
+750300,Nickel scrap
+750512,Nickel alloy bars
+760110,Unalloyed aluminium
+760120,Aluminium alloys
+760200,Aluminium scrap
+760320,Aluminium flake powder
+760410,Aluminium bars
+760421,Hollow aluminium profiles
+760429,Aluminium alloy bars
+760511,Thick aluminium wire
+760519,Thin aluminium wire
+760521,Thick aluminium alloy wire
+760611,Unalloyed rectangular sheet
+760612,Alloyed rectangular sheet
+760691,Unalloyed aluminium sheet
+760692,Alloyed aluminium sheet
+760711,Rolled aluminium foil
+760719,Unrolled aluminium foil
+760720,Backed aluminium foil
+761010,Aluminium doors and windows
+761090,Other aluminium structures
+761290,Aluminium drums and cans
+761300,Aluminium gas cylinders
+761410,Steel-cored aluminium cable
+761490,Aluminium cable
+761510,Aluminium kitchenware
+761699,Other aluminium articles
+780110,Refined lead
+780191,"Antimonial lead, unrefined"
+780199,Other unrefined lead
+780200,Lead scrap
+780419,Lead sheet and foil
+790111,"Zinc, 99.99% or more"
+790112,"Zinc, under 99.99%"
+790120,Zinc alloys
+790200,Zinc scrap
+790310,Zinc dust
+800110,Unalloyed tin
+800120,Tin alloys
+810197,Tungsten scrap
+810199,Other tungsten articles
+810520,Cobalt matte
+810820,Unwrought titanium
+810890,Other titanium articles
+811010,Unwrought antimony
+811090,Other antimony articles
+811292,Unwrought minor metals
+820220,Band saw blades
+820291,Straight metal-cutting saw blades
+820299,Other saw blades
+820411,Fixed spanners
+820412,Adjustable spanners
+820420,Spanner sockets
+820559,Other hand tools
+820590,Portable forges
+820713,"Rock drill bits, cermet"
+820719,Other rock drill bits
+820730,Pressing and stamping tools
+820750,Drilling tools
+820770,Milling tools
+820790,Other interchangeable tools
+820900,Carbide tool tips
+830140,Other locks
+830160,Lock parts
+830210,Hinges
+830230,Vehicle fittings
+830241,Building fittings
+830242,Furniture fittings
+830249,Other mountings
+830260,Automatic door closers
+830610,Non-electric bells
+830621,Plated ornaments
+830629,Other metal ornaments
+830630,Metal photo frames
+830710,Flexible steel tubing
+830990,Bottle caps and lids
+831120,Cored welding wire
+840110,Nuclear reactors
+840130,Unirradiated nuclear fuel
+840140,Nuclear reactor parts
+840310,Central heating boilers
+840390,Boiler parts
+840710,Aircraft petrol engines
+840721,Outboard motors
+840729,Other marine petrol engines
+840733,Small piston engines
+840734,Large piston engines
+840790,Rotary engines
+840810,Marine diesel engines
+840820,Vehicle diesel engines
+840890,Other diesel engines
+840910,Aircraft engine parts
+840991,Petrol engine parts
+840999,Diesel engine parts
+841111,Small turbojets
+841112,Large turbojets
+841121,Small turboprops
+841122,Large turboprops
+841181,Small gas turbines
+841182,Large gas turbines
+841191,Turbojet parts
+841199,Gas turbine parts
+841210,Rocket and jet engines
+841221,Linear hydraulic motors
+841229,Other hydraulic motors
+841231,Linear pneumatic motors
+841239,Other pneumatic motors
+841280,Other engines and motors
+841290,Engine parts
+841319,Liquid pumps with meters
+841330,Fuel and coolant pumps
+841340,Concrete pumps
+841350,Reciprocating pumps
+841360,Rotary pumps
+841370,Centrifugal pumps
+841381,Other pumps
+841382,Liquid elevators
+841391,Pump parts
+841410,Vacuum pumps
+841420,Hand-operated air pumps
+841430,Refrigeration compressors
+841440,Towed air compressors
+841451,Desk and wall fans
+841459,Other fans
+841460,Extractor hoods
+841480,Other air and gas compressors
+841490,Pump and compressor parts
+841510,Window and wall air conditioners
+841520,Vehicle air conditioners
+841581,Reversible air conditioners
+841582,Other air conditioners
+841583,Air conditioners without cooling unit
+841590,Air conditioner parts
+841790,Industrial furnace parts
+841810,Fridge-freezers
+841821,Household compression fridges
+841830,Chest freezers
+841840,Upright freezers
+841850,Display refrigeration
+841861,Heat pumps
+841869,Other refrigeration equipment
+841899,Refrigeration parts
+841911,Instant gas water heaters
+841919,Other water heaters
+841939,Industrial dryers
+841940,Distilling plant
+841950,Heat exchangers
+841981,Hot drink and food heaters
+841989,Other heat-treatment machinery
+841990,Heat-treatment parts
+842119,Other centrifuges
+842121,Water filters
+842123,Oil and fuel filters
+842129,Other liquid filters
+842131,Engine air filters
+842132,Catalytic converters
+842139,Other gas filters
+842191,Centrifuge parts
+842199,Filter parts
+842211,Household dishwashers
+842219,Commercial dishwashers
+842220,Bottle-washing machines
+842230,Filling and sealing machines
+842240,Packing machines
+842290,Dishwasher and packing parts
+842320,Conveyor scales
+842330,Batching scales
+842381,Light weighing machines
+842382,Medium weighing machines
+842390,Weights and scale parts
+842410,Fire extinguishers
+842420,Spray guns
+842430,Steam and sand blasters
+842482,Agricultural sprayers
+842489,Other sprayers
+842490,Sprayer parts
+842519,Non-electric hoists
+842531,Electric capstans
+842539,Other capstans
+842542,Hydraulic jacks
+842549,Other jacks
+842611,Overhead travelling cranes
+842619,Gantry and bridge cranes
+842620,Tower cranes
+842641,Wheeled mobile cranes
+842649,Other mobile cranes
+842691,Truck-mounted cranes
+842699,Other cranes
+842710,Electric forklifts
+842720,Other self-propelled forklifts
+842790,Other handling trucks
+842810,Lifts and skip hoists
+842820,Pneumatic elevators
+842833,Belt conveyors
+842839,Other conveyors
+842840,Escalators
+842860,Cable cars and ski lifts
+842870,Industrial robots
+842890,Other lifting machinery
+842911,Tracked bulldozers
+842919,Other bulldozers
+842920,Graders
+842930,Scrapers
+842940,Road rollers
+842951,Front-end loaders
+842952,Excavators
+842959,Other shovels
+843010,Pile drivers
+843031,Self-propelled coal cutters
+843041,Self-propelled boring machines
+843049,Other boring machines
+843050,Other earth-moving machinery
+843061,Compacting machines
+843069,Other earth-moving machines
+843110,Hoist parts
+843120,Forklift parts
+843131,Lift and escalator parts
+843139,Other lifting parts
+843141,Buckets and grabs
+843143,Boring machine parts
+843149,Earth-moving parts
+843229,Harrows and cultivators
+843231,Direct seeders
+843290,Soil machinery parts
+843320,Mowers
+843330,Hay machinery
+843359,Other harvesters
+843360,Egg-sorting machines
+843390,Harvester parts
+843510,Wine and cider presses
+843680,Other farm machinery
+843699,Farm machinery parts
+843780,Milling machinery
+843790,Milling machinery parts
+843810,Bakery machinery
+843820,Confectionery machinery
+843840,Brewery machinery
+843850,Meat-processing machinery
+843880,Other food machinery
+843890,Food machinery parts
+843910,Pulp-making machinery
+843920,Paper-making machinery
+843930,Paper-finishing machinery
+843991,Pulp machinery parts
+843999,Paper machinery parts
+844010,Book-binding machinery
+844313,Offset printing presses
+844316,Flexographic presses
+844319,Other printing machinery
+844331,Multifunction printers
+844332,Printers and copiers
+844339,Other printers
+844391,Printing machinery parts
+844399,Printer parts
+844400,Fibre-spinning machines
+844849,Weaving machine parts
+844851,Knitting needles and sinkers
+845011,Automatic washing machines
+845020,Large washing machines
+845090,Washing machine parts
+845130,Ironing presses
+845150,Fabric handling machinery
+845180,Other laundry machinery
+845190,Laundry machinery parts
+845210,Household sewing machines
+845221,Automatic sewing units
+845229,Other sewing machines
+845290,Sewing machine parts
+845380,Leather machinery
+845710,Metalworking machining centres
+846410,Stone-sawing machines
+846420,Stone-grinding machines
+846490,Other stone-working machines
+846510,Multi-function woodworking machines
+846591,Wood-sawing machines
+846592,Wood-planing machines
+846594,Wood-bending machines
+846599,Other woodworking machines
+846610,Tool holders
+846620,Work holders
+846691,Machine tool parts
+846693,Metalworking machine parts
+846694,Other machine tool parts
+846711,Pneumatic rotary tools
+846729,Electric hand tools
+846781,Chainsaws
+846789,Other power tools
+846799,Power tool parts
+847050,Cash registers
+847130,Laptops and tablets
+847141,Desktop computers
+847149,Computer systems
+847150,Processing units
+847160,Keyboards and mice
+847170,Data storage units
+847180,Other computer units
+847190,Scanners and readers
+847321,Calculator parts
+847329,Other calculator parts
+847330,Computer parts
+847340,Parts for other office machines
+847350,Mixed machine parts
+847410,Sorting and washing machines
+847420,Crushing machines
+847431,Concrete mixers
+847432,Asphalt mixers
+847439,Other mixing machines
+847480,Agglomerating machines
+847490,Mineral machinery parts
+847590,Glass machinery parts
+847710,Injection moulding machines
+847720,Plastic extruders
+847751,Tyre-moulding machines
+847759,Other moulding machines
+847780,Other plastics machinery
+847790,Plastics machinery parts
+847810,Tobacco machinery
+847910,Construction machinery
+847920,Oil-pressing machinery
+847930,Board-pressing machinery
+847940,Rope-making machinery
+847950,Industrial robots
+847979,Boarding bridges
+847981,Metal-treating machinery
+847982,Mixing and crushing machinery
+847989,Other machines
+847990,Machine parts
+848030,Mould bases
+848041,Metal injection moulds
+848050,Glass moulds
+848071,Rubber and plastic injection moulds
+848079,Other rubber and plastic moulds
+848110,Pressure-reducing valves
+848120,Hydraulic valves
+848130,Check valves
+848140,Safety valves
+848180,Taps and valves
+848190,Valve parts
+848210,Ball bearings
+848220,Tapered roller bearings
+848230,Spherical roller bearings
+848240,Needle bearings
+848250,Cylindrical roller bearings
+848280,Other bearings
+848291,Bearing balls and rollers
+848299,Bearing parts
+848310,Transmission shafts
+848320,Bearing housings with bearings
+848330,Plain bearing housings
+848340,Ball screws
+848350,Pulleys and flywheels
+848360,Clutches and couplings
+848390,Gears and gearing
+848410,Metal-clad gaskets
+848420,Mechanical seals
+848490,Gasket sets
+848520,Plastic 3D printers
+848590,3D printer parts
+848610,Wafer-making machines
+848620,Chip-making machines
+848630,Display-making machines
+848640,Chip repair machines
+848690,Semiconductor machine parts
+848710,Ship propellers
+848790,Other machine parts
+850110,Small motors
+850120,Universal motors
+850131,Small DC motors
+850132,Medium DC motors
+850134,Large DC motors
+850140,Single-phase AC motors
+850151,Small AC motors
+850152,Medium AC motors
+850153,Large AC motors
+850164,Large AC generators
+850211,Small diesel generators
+850212,Medium diesel generators
+850213,Large diesel generators
+850220,Petrol generators
+850231,Wind turbine generators
+850239,Other generating sets
+850300,Motor and generator parts
+850410,Lamp ballasts
+850421,Small liquid transformers
+850422,Medium liquid transformers
+850423,Large liquid transformers
+850431,Small transformers
+850432,Medium transformers
+850433,Large transformers
+850434,Very large transformers
+850440,Static converters
+850450,Inductors
+850490,Transformer parts
+850710,Starter batteries
+850720,Lead-acid batteries
+850730,Nickel-cadmium batteries
+850750,Nickel-hydride batteries
+850760,Lithium-ion batteries
+850780,Other batteries
+850790,Battery parts
+850811,Small vacuum cleaners
+850819,Other vacuum cleaners
+850870,Vacuum cleaner parts
+850980,Kitchen appliances
+851110,Spark plugs
+851130,Ignition coils
+851140,Starter motors
+851150,Alternators
+851180,Other ignition equipment
+851190,Ignition parts
+851210,Bicycle lighting
+851220,Vehicle lighting
+851230,Horns and sirens
+851240,Cycle lights and wipers
+851290,Wiper and defroster parts
+851521,Resistance welding machines
+851610,Electric water heaters
+851629,Space and soil heaters
+851631,Hair dryers
+851632,Other hair appliances
+851640,Electric irons
+851650,Microwave ovens
+851660,Other ovens
+851671,Coffee makers
+851679,Other heating appliances
+851680,Heating elements
+851690,Heating appliance parts
+851711,Cordless telephones
+851713,Smartphones
+851714,Other mobile phones
+851718,Other telephones
+851761,Base stations
+851762,Network equipment
+851769,Other communication equipment
+851771,Aerials
+851779,Communication parts
+851810,Microphones
+851821,Single speakers
+851822,Multiple speakers
+851829,Other speakers
+851830,Headphones
+851840,Audio amplifiers
+851890,Audio parts
+852190,Video players
+852321,Magnetic stripe cards
+852329,Other magnetic media
+852341,Blank optical discs
+852349,Recorded discs
+852351,Flash storage
+852352,Smart cards
+852359,Other storage media
+852380,Other media
+852411,LCD modules
+852412,OLED modules
+852491,LCD panels
+852492,OLED panels
+852499,Other flat panel displays
+852550,Broadcast transmitters
+852560,Transceivers
+852581,High-speed cameras
+852583,Night-vision cameras
+852589,Other TV cameras
+852610,Radar
+852691,Radio navigation aids
+852692,Radio remote controls
+852721,Car radios with recorders
+852729,Other radios
+852849,CRT monitors
+852852,Computer monitors
+852859,Other monitors
+852862,Computer projectors
+852869,Other projectors
+852871,Set-top boxes
+852872,Colour televisions
+852910,Aerials
+852990,Broadcast equipment parts
+853110,Burglar and fire alarms
+853180,Other signalling equipment
+853190,Alarm parts
+853221,Tantalum capacitors
+853222,Aluminium capacitors
+853223,Single-layer ceramic capacitors
+853224,Ceramic capacitors
+853225,Plastic-film capacitors
+853229,Other fixed capacitors
+853290,Capacitor parts
+853321,Fixed resistors
+853340,Variable resistors
+853390,Resistor parts
+853400,Printed circuit boards
+853521,"Circuit breakers, high voltage"
+853530,High-voltage isolators
+853540,Surge arresters
+853590,Other high-voltage switchgear
+853610,Fuses
+853620,Circuit breakers
+853630,Surge protectors
+853641,Low-voltage relays
+853649,High-voltage relays
+853650,Switches
+853669,Plugs and sockets
+853670,Fibre-optic connectors
+853690,Other connectors
+853710,Low-voltage control panels
+853720,High-voltage control panels
+853810,Switchgear parts
+853890,Other switchgear parts
+854110,Diodes
+854121,Small transistors
+854129,Power transistors
+854130,Thyristors
+854141,LEDs
+854142,Solar cells
+854143,Solar modules
+854149,Other photosensitive devices
+854159,Other semiconductor devices
+854160,Mounted crystals
+854190,Semiconductor parts
+854231,Processors and controllers
+854232,Memory chips
+854233,Amplifier chips
+854239,Other integrated circuits
+854290,Chip parts
+854320,Signal generators
+854330,Electroplating machines
+854340,E-cigarettes
+854370,Other electrical machines
+854390,Electrical machine parts
+854411,Copper winding wire
+854419,Other winding wire
+854420,Coaxial cable
+854430,Vehicle wiring sets
+854442,Cable with connectors
+854449,Cable without connectors
+854460,High-voltage cable
+854470,Fibre-optic cable
+854519,Carbon electrodes
+854590,Other carbon articles
+854620,Ceramic insulators
+854790,Other insulating fittings
+854800,Other electrical parts
+854911,Spent lead-acid batteries
+854912,Cadmium and mercury battery waste
+854919,Other battery waste
+854921,Mercury switch waste
+854929,Other electronic waste
+854939,Circuit board waste
+854999,Other electronic scrap
+860290,Other locomotives
+860310,Electric railcars
+860390,Other railcars
+860500,Passenger rail coaches
+860610,Tank wagons
+860630,Self-discharging wagons
+860691,Covered wagons
+860692,Open wagons
+860699,Other freight wagons
+860719,Axles and wheels
+860721,Air brakes
+860729,Other railway brakes
+860791,Locomotive parts
+860799,Other railway parts
+860900,Shipping containers
+870110,Single-axle tractors
+870121,Diesel road tractors
+870124,Electric road tractors
+870129,Other road tractors
+870130,Track-laying tractors
+870191,Tractors up to 18 kW
+870192,Tractors 18–37 kW
+870193,Tractors 37–75 kW
+870194,Tractors 75–130 kW
+870195,Tractors over 130 kW
+870210,Diesel buses
+870220,"Diesel-hybrid buses, large"
+870230,Diesel-hybrid buses
+870240,Electric buses
+870290,Other buses
+870310,Snow vehicles
+870321,"Petrol cars, up to 1.0 litre"
+870322,"Petrol cars, 1.0–1.5 litres"
+870323,"Petrol cars, 1.5–3.0 litres"
+870324,"Petrol cars, over 3.0 litres"
+870331,"Diesel cars, up to 1.5 litres"
+870332,"Diesel cars, 1.5–2.5 litres"
+870333,"Diesel cars, over 2.5 litres"
+870340,Petrol hybrid cars
+870350,Diesel hybrid cars
+870360,Plug-in petrol hybrids
+870380,Electric cars
+870390,Other cars
+870410,Off-highway dump trucks
+870421,"Diesel trucks, up to 5 tonnes"
+870422,"Diesel trucks, 5–20 tonnes"
+870423,"Diesel trucks, over 20 tonnes"
+870431,"Petrol trucks, up to 5 tonnes"
+870432,"Petrol trucks, over 5 tonnes"
+870441,"Diesel hybrid trucks, up to 5 tonnes"
+870442,"Diesel hybrid trucks, 5–20 tonnes"
+870451,"Petrol hybrid trucks, up to 5 tonnes"
+870460,Electric trucks
+870490,Other trucks
+870510,Crane lorries
+870520,Mobile drilling rigs
+870540,Concrete mixer lorries
+870590,Other special vehicles
+870710,Car bodies
+870790,Truck and bus bodies
+870810,Bumpers
+870821,Seat belts
+870822,Windscreens
+870829,Other body parts
+870830,Brakes
+870840,Gearboxes
+870850,Drive axles
+870870,Road wheels
+870880,Suspension
+870891,Radiators
+870892,Exhausts
+870893,Clutches
+870894,Steering
+870895,Airbags
+870899,Other car parts
+871000,Military vehicles
+871110,"Mopeds, up to 50 cc"
+871120,"Motorcycles, 50–250 cc"
+871130,"Motorcycles, 250–500 cc"
+871140,"Motorcycles, 500–800 cc"
+871150,"Motorcycles, over 800 cc"
+871160,Electric motorcycles
+871190,Other motorcycles
+871200,Bicycles
+871390,Motorised wheelchairs
+871410,Motorcycle parts
+871491,Bicycle frames and forks
+871492,Wheel rims and spokes
+871494,Bicycle brakes
+871496,Pedals and cranks
+871499,Other cycle parts
+871610,Caravans
+871620,Self-loading trailers
+871631,Tanker trailers
+871639,Other semi-trailers
+871640,Other trailers
+871680,Hand carts and other vehicles
+871690,Trailer parts
+880211,Small helicopters
+880212,Large helicopters
+880220,Light aeroplanes
+880230,Medium aeroplanes
+880240,Large aeroplanes
+880260,Spacecraft and launchers
+880510,Aircraft launching gear
+880710,Propellers and rotors
+880720,Landing gear
+880730,Aeroplane parts
+880790,Other aircraft parts
+890110,Cruise ships and ferries
+890120,Tankers
+890130,Refrigerated cargo ships
+890190,Other cargo ships
+890200,Fish-processing ships
+890319,Inflatable boats
+890321,Small sailboats
+890322,Medium sailboats
+890323,Large sailboats
+890331,Small motorboats
+890332,Medium motorboats
+890333,Large motorboats
+890393,Small pleasure craft
+890399,Large pleasure craft
+890400,Tugs and pushers
+890510,Dredgers
+890520,Offshore platforms
+890590,Floating cranes and fire boats
+890690,Other vessels
+890790,Buoys and floating tanks
+890800,Ships for breaking up
+900120,Polarising sheets
+900130,Contact lenses
+900150,Spectacle lenses
+900190,Prisms and mirrors
+900211,Camera lenses
+900219,Other mounted lenses
+900220,Mounted filters
+900290,Mounted prisms and mirrors
+900410,Sunglasses
+900490,Spectacles
+900710,Cine cameras
+900791,Camera parts
+901210,Electron microscopes
+901290,Microscope parts
+901310,Rifle sights
+901320,Lasers
+901380,Other optical devices
+901390,Optical parts
+901410,Compasses
+901420,Aerospace navigation instruments
+901480,Other navigation instruments
+901490,Navigation parts
+901510,Rangefinders
+901520,Theodolites
+901540,Photogrammetry instruments
+901580,Oceanographic instruments
+901590,Surveying parts
+901811,ECG machines
+901812,Ultrasound scanners
+901813,MRI scanners
+901819,Other diagnostic equipment
+901820,UV and infrared apparatus
+901831,Syringes
+901832,Medical needles
+901839,Catheters
+901841,Dental drills
+901849,Other dental instruments
+901850,Eye instruments
+901890,Other medical instruments
+901910,Massage apparatus
+901920,Oxygen and aerosol therapy
+902110,Fracture appliances
+902121,Artificial teeth
+902129,Other dental fittings
+902131,Artificial joints
+902139,Other prosthetics
+902140,Hearing aids
+902150,Pacemakers
+902190,Other implanted devices
+902212,CT scanners
+902214,Medical X-ray machines
+902219,Other X-ray machines
+902230,X-ray tubes
+902290,X-ray parts
+902300,Demonstration models
+902519,Other thermometers
+902590,Hydrometers and parts
+902610,Flow meters
+902620,Pressure gauges
+902680,Other fluid instruments
+902690,Gauge parts
+902710,Gas analysers
+902720,Chromatographs
+902730,Optical spectrometers
+902750,Other optical analysers
+902781,Mass spectrometers
+902789,Other lab instruments
+902790,Microtomes and parts
+902810,Gas meters
+902820,Liquid meters
+902830,Electricity meters
+902890,Meter parts
+902910,Revolution counters
+902920,Speedometers
+902990,Counter parts
+903020,Oscilloscopes
+903031,Multimeters
+903032,Recording multimeters
+903033,Other electrical testers
+903039,Recording electrical testers
+903040,Telecom test instruments
+903082,Wafer testing instruments
+903084,Other recording instruments
+903089,Other testing instruments
+903090,Testing instrument parts
+903120,Test benches
+903141,Wafer inspection instruments
+903149,Other optical measuring instruments
+903180,Other measuring instruments
+903190,Measuring instrument parts
+903210,Thermostats
+903220,Pressure controllers
+903281,Hydraulic controllers
+903289,Other automatic controllers
+903290,Controller parts
+910111,"Gold wristwatches, quartz"
+910121,Automatic gold watches
+910129,Other gold watches
+910211,"Quartz watches, analogue"
+910219,Other quartz watches
+910221,Automatic watches
+910229,Other mechanical watches
+910610,Time clocks
+910811,Quartz watch movements
+911320,Metal watch straps
+911390,Other watch straps
+911430,Watch dials
+911490,Other watch parts
+920590,Wind instruments
+920600,Percussion instruments
+930190,Other military weapons
+930200,Revolvers and pistols
+930400,Air guns
+930621,Shotgun cartridges
+930629,Cartridge parts
+930630,Other cartridges
+930690,Other ammunition
+940120,Vehicle seats
+940139,Swivel chairs
+940141,Wooden sofa beds
+940149,Other sofa beds
+940161,Upholstered wooden chairs
+940169,Wooden chairs
+940171,Upholstered metal chairs
+940179,Metal chairs
+940180,Other seats
+940191,Wooden seat parts
+940199,Other seat parts
+940290,Medical furniture
+940310,Metal office furniture
+940320,Other metal furniture
+940330,Wooden office furniture
+940340,Wooden kitchen furniture
+940350,Wooden bedroom furniture
+940360,Other wooden furniture
+940370,Plastic furniture
+940389,Cane and other furniture
+940391,Wooden furniture parts
+940399,Other furniture parts
+940410,Mattress supports
+940421,Foam mattresses
+940429,Other mattresses
+940430,Sleeping bags
+940440,Duvets and quilts
+940490,Other bedding
+940511,Ceiling and wall lights
+940519,Other ceiling lights
+940531,Christmas lights
+940539,Other string lights
+940541,Solar lamps
+940542,LED lamps
+940549,Other electric lamps
+940561,Illuminated signs
+940599,Lighting parts
+940610,Prefabricated wooden buildings
+940620,Modular steel buildings
+940690,Other prefabricated buildings
+950300,Toys
+950420,Billiard equipment
+950430,Coin-operated games
+950440,Playing cards
+950450,Video game consoles
+950490,Other games
+950510,Christmas decorations
+950590,Other festive articles
+950629,Water sports equipment
+950631,Golf clubs
+950632,Golf balls
+950639,Other golf equipment
+950659,Rackets
+950662,Inflatable balls
+950669,Other balls
+950670,Skates
+950691,Gym equipment
+950699,Other sports equipment
+950720,Fish hooks
+950790,Other fishing tackle
+960329,Shaving and nail brushes
+960330,Artists' brushes
+960350,Machine brushes
+960390,Brush heads and tufts
+960711,Metal zips
+960719,Other zips
+960720,Zip parts
+961900,Nappies and sanitary products
+970121,Antique paintings
+970129,Other antique artworks
+970191,Modern paintings
+970192,Modern mosaics
+970199,Other modern artworks
+970290,Original prints
+970310,Antique sculptures
+970390,Modern sculptures
+970510,Archaeological pieces
+970529,Natural history specimens
+970531,Antique coins
+970539,Other coins and medals
+970610,Antiques over 250 years old
+970690,Antiques 100–250 years old

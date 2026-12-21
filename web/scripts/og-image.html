@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- The link-preview image (web/public/og-image.png, 1200×630), drawn from the identity's fonts and colours.
+     Render it with `node scripts/build-og-image.mjs` (needs Playwright with Chromium). The treemap and the waffle
+     are decoration, not data. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face { font-family: 'Pathway'; src: url('../src/identity/fonts/pathway-extreme-latin-wdth-normal.woff2') format('woff2-variations'); font-weight: 100 900; font-stretch: 75% 100%; }
+  @font-face { font-family: 'Martian'; src: url('../src/identity/fonts/martian-mono-latin-wdth-normal.woff2') format('woff2-variations'); font-weight: 100 800; font-stretch: 75% 112.5%; }
+  html, body { margin: 0; }
+  body { width: 1200px; height: 630px; position: relative; overflow: hidden; background: #fff; color: #111; font-family: 'Pathway', sans-serif; }
+  .kicker { position: absolute; left: 73px; top: 73px; display: flex; align-items: center; gap: 12px; color: #d1381c; font-stretch: 87.5%; font-weight: 700; font-size: 23px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .title { position: absolute; left: 70px; top: 128px; margin: 0; font-stretch: 75%; font-weight: 800; font-size: 110px; line-height: 0.92; letter-spacing: 0.01em; text-transform: uppercase; }
+  .tag { position: absolute; left: 72px; top: 356px; width: 610px; margin: 0; font-size: 31px; line-height: 1.25; color: #2e2e2e; }
+  .foot { position: absolute; left: 72px; top: 540px; font-family: 'Martian', monospace; font-stretch: 87.5%; font-size: 21px; color: #2e2e2e; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #111; }
+  .tree { position: absolute; left: 728px; top: 70px; width: 400px; height: 250px; }
+  .tree div { position: absolute; }
+  .waffle { position: absolute; left: 728px; top: 340px; display: grid; grid-template-columns: repeat(20, 17px); gap: 3px; }
+  .waffle i { width: 17px; height: 17px; display: block; }
+</style>
+</head>
+<body>
+  <div class="kicker">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><ellipse cx="12" cy="12" rx="4" ry="9"/></svg>
+    A free educational game
+  </div>
+  <h1 class="title">Game of<br />Countries</h1>
+  <p class="tag">Can you guess the country from its exports or electricity mix?</p>
+  <div class="foot">Open and public data · No ads · No tracking</div>
+  <div class="tree">
+    <div style="left:0;top:0;width:196px;height:250px;background:#2e65d5"></div>
+    <div style="left:200px;top:0;width:118px;height:148px;background:#e25600"></div>
+    <div style="left:322px;top:0;width:78px;height:148px;background:#146954"></div>
+    <div style="left:200px;top:152px;width:118px;height:98px;background:#f8e04a"></div>
+    <div style="left:322px;top:152px;width:78px;height:98px;background:#78c892"></div>
+  </div>
+  <div class="waffle" id="w"></div>
+  <div class="bar"></div>
+  <script>
+    // 100 cells: coal, gas, nuclear, hydro, solar, wind, bioenergy (decoration only)
+    const runs = [['#0e0e0e', 15], ['#8c948e', 22], ['#58308e', 13], ['#4a71e0', 10], ['#f6d348', 10], ['#24c6cb', 23], ['#327500', 7]];
+    const w = document.getElementById('w');
+    for (const [c, n] of runs) for (let i = 0; i < n; i++) { const el = document.createElement('i'); el.style.background = c; w.appendChild(el); }
+  </script>
+</body>
+</html>

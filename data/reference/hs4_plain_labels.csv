@@ -1,0 +1,814 @@
+hs4,plain_label
+0102,Live cattle
+0103,Live pigs
+0104,Live sheep and goats
+0105,Live poultry
+0106,Other live animals
+0201,Beef (fresh)
+0202,Beef (frozen)
+0203,Pork
+0204,Sheep and goat meat
+0205,Horse meat
+0206,Edible offal
+0207,Poultry meat
+0210,Cured and smoked meat
+0301,Live fish
+0302,Fresh fish
+0303,Frozen fish
+0304,Fish fillets
+0305,"Dried, salted or smoked fish"
+0306,"Shrimp, crab and lobster"
+0307,Molluscs
+0308,Sea cucumbers and urchins
+0401,Milk and cream
+0402,Milk powder
+0403,Yogurt and fermented milk
+0404,Whey
+0405,Butter
+0406,Cheese
+0407,Eggs
+0409,Honey
+0504,Animal guts and casings
+0507,"Ivory, horn and bone"
+0508,Coral and shells
+0511,Other animal products
+0602,Live plants
+0603,Cut flowers
+0604,Cut foliage
+0701,Potatoes
+0702,Tomatoes
+0703,Onions and garlic
+0704,Cabbages and cauliflowers
+0707,Cucumbers
+0708,Peas and beans (fresh)
+0709,Other fresh vegetables
+0710,Frozen vegetables
+0711,Preserved vegetables (brine)
+0712,Dried vegetables
+0713,Dried pulses
+0714,Cassava and root crops
+0801,"Coconuts, cashews and Brazil nuts"
+0802,Other nuts
+0803,Bananas
+0804,"Dates, avocados and mangoes"
+0805,Citrus fruit
+0806,Grapes
+0807,Melons and papayas
+0808,Apples and pears
+0809,Stone fruit
+0810,Other fresh fruit
+0811,Frozen fruit
+0813,Dried fruit
+0901,Coffee
+0902,Tea
+0903,Mate
+0904,Pepper
+0905,Vanilla
+0906,Cinnamon
+0907,Cloves
+0908,Nutmeg and cardamom
+0909,Spice seeds
+0910,"Ginger, turmeric and spices"
+1001,Wheat
+1003,Barley
+1005,Maize (corn)
+1006,Rice
+1007,Sorghum
+1008,Millet and other cereals
+1101,Wheat flour
+1102,Other cereal flours
+1103,Cereal groats and meal
+1104,Processed cereal grains
+1106,Flour of pulses and roots
+1107,Malt
+1108,Starch
+1201,Soybeans
+1202,Groundnuts
+1203,Copra
+1204,Linseed
+1205,Rapeseed
+1206,Sunflower seeds
+1207,Other oil seeds
+1208,Oilseed flour
+1209,Seeds for sowing
+1211,Medicinal plants
+1212,Seaweed and sugar cane
+1214,Hay and fodder
+1301,Natural gums and resins
+1302,Plant extracts
+1401,Bamboo and rattan
+1404,Other plant products
+1502,Tallow
+1504,Fish oil
+1507,Soybean oil
+1508,Groundnut oil
+1509,Olive oil
+1511,Palm oil
+1512,Sunflower oil
+1513,Coconut and palm kernel oil
+1514,Rapeseed oil
+1515,Other vegetable oils
+1516,Hydrogenated fats
+1517,Margarine
+1518,Processed oils and fats
+1521,Waxes and beeswax
+1601,Sausages
+1602,Prepared meat
+1604,Prepared fish
+1605,Prepared seafood
+1701,Sugar
+1702,Other sugars and syrups
+1703,Molasses
+1704,Sweets
+1801,Cocoa beans
+1802,Cocoa shells and waste
+1803,Cocoa paste
+1804,Cocoa butter
+1805,Cocoa powder
+1806,Chocolate
+1901,Malt extract and food mixes
+1902,Pasta
+1904,Breakfast cereals
+1905,Bread and biscuits
+2001,Pickled vegetables
+2002,Prepared tomatoes
+2004,Frozen prepared vegetables
+2005,Prepared vegetables
+2007,Jams
+2008,Prepared fruit and nuts
+2009,Fruit juice
+2101,Coffee and tea extracts
+2103,Sauces and seasonings
+2104,Soups
+2105,Ice cream
+2106,Other food preparations
+2201,Mineral water
+2202,Soft drinks
+2203,Beer
+2204,Wine
+2205,Vermouth
+2206,Cider and other fermented drinks
+2207,Ethanol
+2208,Spirits
+2301,Fish and meat meal
+2302,Bran
+2303,Starch and sugar residues
+2304,Soybean meal
+2305,Groundnut oil-cake
+2306,Other oil-cake
+2308,Plant waste for feed
+2309,Animal feed
+2401,Raw tobacco
+2402,Cigarettes and cigars
+2403,Other manufactured tobacco
+2404,Vapes and nicotine products
+2501,Salt
+2503,Sulphur
+2504,Natural graphite
+2505,Sand
+2506,Quartz
+2508,Clays
+2510,Phosphate rock
+2511,Barytes
+2515,Marble
+2516,Granite and building stone
+2517,Gravel and crushed stone
+2518,Dolomite
+2519,Magnesite
+2520,Gypsum and plaster
+2521,Limestone
+2522,Lime
+2523,Cement
+2525,Mica
+2526,Talc
+2528,Natural borates
+2529,Feldspar and fluorspar
+2530,Other minerals
+2601,Iron ore
+2602,Manganese ore
+2603,Copper ore
+2604,Nickel ore
+2605,Cobalt ore
+2606,Aluminium ore
+2607,Lead ore
+2608,Zinc ore
+2609,Tin ore
+2610,Chromium ore
+2611,Tungsten ore
+2612,Uranium ore
+2613,Molybdenum ore
+2614,Titanium ore
+2615,"Niobium, tantalum and zirconium ore"
+2616,Precious metal ores
+2617,Other ores
+2618,Granulated slag
+2620,Metal-bearing ash and residues
+2621,Other slag and ash
+2701,Coal
+2702,Lignite
+2703,Peat
+2704,Coke
+2707,Coal tar oils
+2709,Crude oil
+2710,Refined petroleum
+2711,Petroleum gas (LNG and LPG)
+2712,Petroleum jelly and paraffin wax
+2713,Petroleum coke and bitumen
+2714,Natural bitumen and oil shale
+2715,Asphalt mixtures
+2716,Electricity
+2801,"Chlorine, iodine and halogens"
+2802,Refined sulphur
+2803,Carbon black
+2804,"Hydrogen, rare gases and other non-metals"
+2805,Alkali and rare-earth metals
+2807,Sulphuric acid
+2809,Phosphoric acid
+2811,Other inorganic acids
+2814,Ammonia
+2815,Caustic soda
+2817,Zinc oxide
+2818,Aluminium oxide
+2819,Chromium oxides
+2820,Manganese oxides
+2822,Cobalt oxides
+2825,Lithium oxide and other bases
+2827,Chlorides
+2829,Chlorates
+2832,Sulphites
+2834,Nitrates
+2836,Carbonates
+2837,Cyanides
+2841,Metallic acid salts
+2844,Radioactive elements
+2845,Stable isotopes
+2846,Rare-earth compounds
+2849,Carbides
+2901,Hydrocarbons
+2902,Cyclic hydrocarbons
+2903,Halogenated hydrocarbons
+2904,Sulphonated hydrocarbons
+2905,Alcohols
+2906,Cyclic alcohols
+2908,Phenol derivatives
+2909,Ethers
+2914,Ketones
+2915,Acetic acid and similar acids
+2916,Acrylic acids
+2917,Polycarboxylic acids
+2918,Carboxylic acids
+2920,Inorganic acid esters
+2922,Amino compounds
+2924,Amide compounds
+2926,Nitriles
+2930,Organo-sulphur compounds
+2932,Oxygen heterocyclic compounds
+2933,Nitrogen heterocyclic compounds
+2934,Nucleic acids
+2935,Sulphonamides
+2937,Hormones
+2939,Alkaloids
+3002,"Vaccines, blood and immunological products"
+3003,Bulk medicines
+3004,Packaged medicines
+3005,Bandages and dressings
+3006,Pharmaceutical goods
+3101,Organic fertilisers
+3102,Nitrogen fertilisers
+3103,Phosphate fertilisers
+3104,Potash fertilisers
+3105,Mixed fertilisers
+3202,Tanning agents
+3204,Synthetic dyes
+3206,Pigments
+3208,Solvent-based paints
+3209,Water-based paints
+3210,Other paints
+3214,Putty and sealants
+3301,Essential oils
+3302,Fragrance mixtures
+3303,Perfumes
+3304,Cosmetics
+3305,Hair products
+3307,Shaving and bath products
+3401,Soap
+3402,Detergents
+3404,Prepared waxes
+3501,Casein
+3502,Albumins
+3503,Gelatin
+3505,Modified starches
+3506,Glues and adhesives
+3507,Enzymes
+3602,Explosives
+3603,Detonators and fuses
+3604,Fireworks
+3707,Photographic chemicals
+3802,Activated carbon
+3806,Rosin
+3808,Pesticides
+3811,Fuel and oil additives
+3812,Rubber and plastic additives
+3815,Catalysts
+3816,Refractory cements
+3817,Alkylbenzenes
+3818,Silicon wafers for chips
+3822,Diagnostic reagents
+3823,Industrial fatty acids
+3824,Other chemical products
+3825,Chemical waste
+3826,Biodiesel
+3901,Polyethylene
+3902,Polypropylene
+3903,Polystyrene
+3904,PVC
+3906,Acrylic polymers
+3907,Polyesters and similar plastics
+3908,Nylon
+3909,Resins and polyurethanes
+3911,Petroleum resins
+3915,Plastic scrap
+3916,Plastic rods and profiles
+3917,Plastic pipes
+3918,Plastic flooring
+3919,Self-adhesive plastic film
+3920,Plastic film and sheet
+3921,Other plastic sheet
+3923,Plastic packaging
+3924,Plastic household goods
+3925,Plastic building parts
+3926,Other plastic articles
+4001,Natural rubber
+4002,Synthetic rubber
+4005,Compounded rubber
+4009,Rubber hoses
+4011,Tyres
+4012,Used and retreaded tyres
+4015,Rubber gloves
+4016,Other rubber articles
+4101,Raw cattle hides
+4102,Raw sheepskins
+4103,Other raw hides
+4104,Tanned cattle hides
+4105,Tanned sheepskins
+4106,Other tanned skins
+4107,Cattle leather
+4112,Sheep leather
+4113,Other leather
+4202,Handbags and luggage
+4203,Leather clothing
+4302,Furskins
+4401,Firewood and wood chips
+4402,Charcoal
+4403,Logs
+4406,Railway sleepers
+4407,Sawn wood
+4408,Veneer sheets
+4409,Moulded wood and flooring strips
+4410,Particle board
+4411,Fibreboard
+4412,Plywood
+4414,Wooden frames
+4415,Wooden pallets and crates
+4418,Wooden doors and windows
+4419,Wooden kitchenware
+4420,Wooden ornaments
+4421,Other wooden articles
+4503,Natural cork articles
+4504,Agglomerated cork
+4601,Plaited mats
+4602,Basketwork
+4702,Dissolving wood pulp
+4703,Wood pulp
+4707,Recovered paper
+4802,Printing paper
+4803,Tissue paper stock
+4804,Kraft paper
+4805,Other uncoated paper
+4810,Coated paper
+4811,Coated and impregnated paper
+4813,Cigarette paper
+4818,Toilet paper and tissues
+4819,Cartons and paper bags
+4820,Notebooks and diaries
+4821,Paper labels
+4823,Other paper articles
+4901,Books
+4906,Plans and drawings
+4907,Stamps and banknotes
+4911,Other printed matter
+5002,Raw silk
+5003,Silk waste
+5007,Silk fabrics
+5101,Raw wool
+5102,Animal hair
+5105,Combed wool
+5106,Wool yarn
+5111,Carded wool fabrics
+5112,Combed wool fabrics
+5201,Raw cotton
+5202,Cotton waste
+5205,Cotton yarn
+5206,Blended cotton yarn
+5207,Cotton yarn (retail)
+5208,Light cotton fabrics
+5209,Heavy cotton fabrics
+5210,Light blended cotton fabrics
+5211,Heavy blended cotton fabrics
+5212,Other cotton fabrics
+5301,Raw flax
+5303,Raw jute
+5305,"Coir, abaca and sisal fibre"
+5306,Flax yarn
+5307,Jute yarn
+5309,Linen fabrics
+5310,Jute fabrics
+5401,Synthetic sewing thread
+5402,Synthetic filament yarn
+5407,Synthetic filament fabrics
+5408,Viscose filament fabrics
+5502,Viscose filament tow
+5503,Synthetic staple fibres
+5506,Processed synthetic fibres
+5509,Synthetic fibre yarn
+5510,Viscose fibre yarn
+5513,Light synthetic-cotton fabrics
+5514,Heavy synthetic-cotton fabrics
+5516,Viscose fabrics
+5602,Felt
+5603,Nonwovens
+5607,Rope and twine
+5608,Nets and fishing nets
+5701,Knotted carpets
+5702,Woven carpets
+5802,Terry towelling fabric
+5806,Narrow fabrics and ribbons
+5807,Textile labels
+5808,Braids and trimmings
+5901,Bookbinding cloth
+5902,Tyre cord fabric
+5903,Plastic-coated fabrics
+5911,Technical textiles
+6002,Narrow knitted fabrics
+6003,Narrow knitted fabrics (other)
+6004,Stretch knitted fabrics
+6005,Warp knit fabrics
+6006,Other knitted fabrics
+6101,Men's coats (knit)
+6102,Women's coats (knit)
+6103,Men's suits and trousers (knit)
+6104,Women's suits and dresses (knit)
+6105,Men's shirts (knit)
+6106,Women's blouses (knit)
+6107,Men's underwear (knit)
+6108,Women's underwear (knit)
+6109,T-shirts
+6110,Sweaters
+6111,Babies' clothes (knit)
+6112,Tracksuits and swimwear (knit)
+6113,Coated garments (knit)
+6114,Other garments (knit)
+6115,Socks and tights
+6116,Knitted gloves
+6117,Knitted accessories
+6201,Men's coats
+6202,Women's coats
+6203,Men's suits and trousers
+6204,Women's suits and dresses
+6205,Men's shirts
+6206,Women's blouses
+6207,Men's underwear
+6208,Women's underwear
+6209,Babies' clothes
+6210,Protective garments
+6211,Tracksuits and swimwear
+6212,Bras and corsets
+6214,Scarves and shawls
+6217,Other clothing accessories
+6301,Blankets
+6302,Household linen
+6303,Curtains
+6304,Furnishing textiles
+6305,Packing sacks
+6306,Tents and tarpaulins
+6307,Other textile articles
+6309,Second-hand clothing
+6310,Rags
+6401,Waterproof footwear
+6402,Rubber and plastic footwear
+6403,Leather footwear
+6404,Textile footwear
+6406,Footwear parts
+6501,Hat forms
+6505,Hats
+6506,Other headgear
+6702,Artificial flowers
+6703,Worked human hair
+6704,Wigs and hair extensions
+6802,Worked stone
+6804,Grinding wheels
+6806,Mineral wool
+6807,Asphalt articles
+6810,Concrete articles
+6811,Fibre-cement
+6813,Brake linings
+6815,Carbon fibre and stone articles
+6904,Ceramic bricks
+6907,Ceramic tiles
+6909,Technical ceramics
+6910,Ceramic sinks and toilets
+6912,Ceramic tableware
+7003,Cast glass
+7005,Float glass
+7007,Safety glass
+7010,Glass bottles and jars
+7013,Glassware
+7019,Glass fibre
+7101,Pearls
+7102,Diamonds
+7103,Precious stones
+7104,Synthetic gemstones
+7106,Silver
+7108,Gold
+7110,Platinum
+7112,Precious metal scrap
+7113,Jewellery
+7115,Other precious metal articles
+7116,Pearl and gem articles
+7117,Imitation jewellery
+7118,Coins
+7201,Pig iron
+7202,Ferroalloys
+7203,Direct-reduced iron
+7204,Iron and steel scrap
+7206,Iron ingots
+7207,Semi-finished iron and steel
+7208,Hot-rolled steel
+7209,Cold-rolled steel
+7210,Coated steel sheet
+7211,Narrow steel strip
+7213,Steel wire rod
+7214,Steel bars
+7215,Other steel bars
+7216,Steel sections
+7218,Stainless steel ingots
+7219,Stainless steel sheet
+7225,Alloy steel sheet
+7228,Alloy steel bars
+7301,Steel sheet piling
+7302,Railway track material
+7304,Seamless steel pipes
+7305,Large welded steel pipes
+7306,Other steel pipes
+7307,Steel pipe fittings
+7308,Steel structures
+7309,Large tanks
+7310,Metal drums and cans
+7311,Gas cylinders
+7312,Steel wire rope
+7314,Wire mesh and fencing
+7315,Steel chains
+7317,Nails and staples
+7318,Screws and bolts
+7320,Steel springs
+7321,Stoves and cookers
+7323,Steel kitchenware
+7324,Steel sanitary ware
+7325,Cast iron articles
+7326,Other steel articles
+7401,Copper matte
+7402,Unrefined copper
+7403,Refined copper
+7404,Copper scrap
+7405,Copper master alloys
+7406,Copper powder
+7407,Copper bars
+7408,Copper wire
+7409,Copper sheet
+7410,Copper foil
+7411,Copper pipes
+7412,Copper pipe fittings
+7413,Copper cable (bare)
+7415,Copper fasteners
+7419,Other copper articles
+7501,Nickel matte
+7502,Raw nickel
+7503,Nickel scrap
+7505,Nickel bars and wire
+7601,Raw aluminium
+7602,Aluminium scrap
+7603,Aluminium powder
+7604,Aluminium bars and profiles
+7605,Aluminium wire
+7606,Aluminium sheet
+7607,Aluminium foil
+7610,Aluminium structures
+7612,Aluminium cans
+7613,Aluminium gas cylinders
+7614,Aluminium cable (bare)
+7615,Aluminium kitchenware
+7616,Other aluminium articles
+7801,Unwrought lead
+7802,Lead scrap
+7804,Lead sheet
+7901,Unwrought zinc
+7902,Zinc scrap
+7903,Zinc powder
+8001,Unwrought tin
+8101,Tungsten
+8105,Cobalt
+8108,Titanium
+8110,Antimony
+8112,"Gallium, germanium and minor metals"
+8202,Saws
+8204,Spanners
+8205,Other hand tools
+8207,Drill bits and tool parts
+8209,Carbide tool tips
+8301,Locks
+8302,Door and furniture fittings
+8306,Metal ornaments
+8307,Flexible metal tubing
+8309,Bottle caps
+8311,Welding electrodes
+8401,Nuclear reactors and fuel
+8403,Central heating boilers
+8407,Petrol engines
+8408,Diesel engines
+8409,Engine parts
+8411,Jet engines and gas turbines
+8412,"Other engines (hydraulic, jet)"
+8413,Pumps
+8414,Compressors and fans
+8415,Air conditioners
+8417,Industrial furnaces
+8418,Refrigerators and freezers
+8419,Heat-treatment machinery
+8421,Filters and centrifuges
+8422,Dishwashers and packing machines
+8423,Weighing machines
+8424,Sprayers and extinguishers
+8425,Hoists and winches
+8426,Cranes
+8427,Forklifts
+8428,Lifts and conveyors
+8429,Bulldozers and excavators
+8430,Drilling and mining machinery
+8431,Lifting and digging machine parts
+8432,Soil machinery
+8433,Harvesters
+8435,Fruit presses
+8436,Other farm machinery
+8437,Grain milling machinery
+8438,Food processing machinery
+8439,Papermaking machinery
+8440,Book-binding machinery
+8443,Printers
+8444,Synthetic fibre machinery
+8448,Textile machine parts
+8450,Washing machines
+8451,Laundry machinery
+8452,Sewing machines
+8453,Leather machinery
+8457,Machining centres
+8464,Stone-working machines
+8465,Woodworking machines
+8466,Machine-tool parts
+8467,Power tools
+8470,Calculators
+8471,Computers
+8473,Computer parts
+8474,Mineral-processing machinery
+8475,Glass and lamp machinery
+8477,Plastics machinery
+8478,Tobacco machinery
+8479,Other industrial machinery
+8480,Moulds
+8481,Valves and taps
+8482,Ball bearings
+8483,Gears and shafts
+8484,Gaskets
+8485,3D printers
+8486,Semiconductor manufacturing machines
+8487,Other machine parts
+8501,Electric motors
+8502,Generating sets
+8503,Motor and generator parts
+8504,Transformers
+8507,Batteries
+8508,Vacuum cleaners
+8509,Kitchen appliances
+8511,Ignition equipment
+8512,Vehicle lights and wipers
+8515,Welding machines
+8516,Water heaters and hair dryers
+8517,Phones and network equipment
+8518,Speakers and headphones
+8521,Video recorders
+8523,Data storage media
+8524,Flat panel displays
+8525,Cameras and transmitters
+8526,Radar
+8527,Radios
+8528,Monitors and televisions
+8529,Broadcasting equipment parts
+8531,Alarms and signalling equipment
+8532,Capacitors
+8533,Resistors
+8534,Printed circuits
+8535,High-voltage switchgear
+8536,Switches and connectors
+8537,Control panels
+8538,Switchgear parts
+8541,Semiconductor devices and solar cells
+8542,Microchips
+8543,Other electrical machines
+8544,Insulated wire and cable
+8545,Carbon electrodes
+8546,Electrical insulators
+8547,Insulating fittings
+8548,Other electrical parts
+8549,Electronic waste
+8602,Locomotives
+8603,Self-propelled railcars
+8605,Passenger rail coaches
+8606,Freight wagons
+8607,Railway parts
+8609,Shipping containers
+8701,Tractors
+8702,Buses
+8703,Cars
+8704,Trucks
+8705,Special vehicles
+8707,Vehicle bodies
+8708,Car parts
+8710,Tanks and armoured vehicles
+8711,Motorcycles
+8712,Bicycles
+8713,Wheelchairs
+8714,Bicycle and motorcycle parts
+8716,Trailers
+8802,"Aircraft, helicopters and spacecraft"
+8805,Flight simulators
+8806,Drones
+8807,Aircraft parts
+8901,Passenger and cargo ships
+8902,Fishing vessels
+8903,Yachts and boats
+8904,Tugs
+8905,Dredgers and floating rigs
+8906,Warships and other vessels
+8907,Floating structures
+8908,Ships for scrap
+9001,Optical fibres and lenses
+9002,Mounted lenses and optical parts
+9004,Glasses
+9007,Film cameras and projectors
+9012,Electron microscopes
+9013,Lasers and optical devices
+9014,Navigation instruments
+9015,Surveying instruments
+9018,Medical instruments
+9019,Therapy and breathing equipment
+9021,Orthopaedic and implant devices
+9022,X-ray equipment
+9023,Teaching models
+9025,Thermometers
+9026,Flow and pressure gauges
+9027,Lab analysis instruments
+9028,Utility meters
+9029,Counters and speedometers
+9030,Electrical testing instruments
+9031,Other measuring instruments
+9032,Thermostats and controllers
+9101,Precious-metal watches
+9102,Watches
+9106,Time recorders
+9108,Watch movements
+9113,Watch straps
+9114,Watch parts
+9205,Wind instruments
+9206,Percussion instruments
+9301,Military weapons
+9302,Pistols
+9304,Air guns
+9306,Munitions
+9401,Seats and chairs
+9402,Medical furniture
+9403,Other furniture
+9404,Mattresses and bedding
+9405,Lamps and lighting
+9406,Prefabricated buildings
+9503,Toys
+9504,Video game consoles
+9505,Party and festive articles
+9506,Sports equipment
+9507,Fishing tackle
+9603,Brooms and brushes
+9607,Zips
+9619,Nappies and sanitary products
+9701,Paintings
+9702,Original prints
+9703,Sculptures
+9705,Collectors' pieces
+9706,Antiques

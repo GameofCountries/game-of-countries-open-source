@@ -1,0 +1,16 @@
+# Cloudflare Workers static assets: response headers (not applied to /api/*, which the Worker answers).
+# Built files under /assets/ carry a content hash in their names, so a browser may keep them for a year.
+# The page itself and /data/*.json keep revalidating.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Only content-addressed copies can skip revalidation across game updates.
+/data/cache/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Simple protections on every static file. Browsers respect the declared file type and
+# other sites see only this site's address, not the page, when a link is followed. No frame-ancestors rule:
+# other sites may embed the game (a classroom mode may want it). The Worker sets nosniff on /api/* itself.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

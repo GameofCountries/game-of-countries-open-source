@@ -1,0 +1,81 @@
+{
+ "baci_archive": "BACI_HS22_V202601.zip",
+ "built_at": "2026-12-19T15:21:55Z",
+ "power_year": 2024,
+ "pyramid_src": "wpp2024",
+ "reference_year": 2024,
+ "sources": {
+  "baci": {
+   "credit": "CEPII BACI database (Gaulier and Zignago, 2010), version 202601 (January 2026)",
+   "licence": "Etalab Open Licence 2.0",
+   "name": "CEPII BACI",
+   "url": "https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html"
+  },
+  "dgbas": {
+   "credit": "Directorate-General of Budget, Accounting and Statistics (DGBAS), Taiwan, Principal Figures (2008 SNA), 27 November 2026. GDP converted from millions of US dollars. Average population used to calculate density and per-person energy use and emissions",
+   "licence": "Open Government Data License, version 1.0 (Taiwan)",
+   "name": "Taiwan, National Accounts: average population, GDP and GDP per person",
+   "url": "https://eng.stat.gov.tw/cp.aspx?n=2334"
+  },
+  "eia": {
+   "credit": "Source: U.S. Energy Information Administration (November 2026)",
+   "licence": "Public domain (U.S. government work)",
+   "name": "U.S. EIA International Energy Data, primary energy consumption and production (annual)",
+   "url": "https://www.eia.gov/international/data/"
+  },
+  "ember": {
+   "credit": "Ember, Yearly Electricity Data",
+   "licence": "CC BY 4.0",
+   "name": "Ember, Yearly Electricity Data",
+   "url": "https://ember-energy.org/data/yearly-electricity-data/"
+  },
+  "esmap_solargis": {
+   "credit": "World Bank (ESMAP) and Solargis, Global Photovoltaic Power Potential by Country, 2020",
+   "licence": "CC BY 4.0",
+   "name": "Global Photovoltaic Power Potential by Country (World Bank ESMAP, Solargis, 2020)",
+   "url": "https://datacatalog.worldbank.org/search/dataset/0038379"
+  },
+  "faostat_lc": {
+   "credit": "FAO. 2026. FAOSTAT: Land Cover. Accessed on 19 December 2026. https://www.fao.org/faostat/en/#data/LC Licence: CC-BY-4.0.",
+   "licence": "CC BY 4.0",
+   "name": "FAOSTAT Land Cover (LC)",
+   "url": "https://www.fao.org/faostat/en/#data/LC"
+  },
+  "gcb": {
+   "credit": "Andrew, R. M. and Peters, G. P., The Global Carbon Project's fossil CO2 emissions dataset, 2026v11",
+   "licence": "CC BY 4.0",
+   "name": "Global Carbon Project, fossil CO2 emissions dataset 2026v11",
+   "url": "https://zenodo.org/records/23667912"
+  },
+  "ilo_modelled": {
+   "credit": "ILO modelled estimates, ILOSTAT",
+   "licence": "CC BY 4.0",
+   "name": "ILO modelled estimates: employment by sex and economic activity (EMP_2EMP_SEX_ECO_NB_A)",
+   "url": "https://ilostat.ilo.org/databases/iloest/description/"
+  },
+  "natural_earth": {
+   "credit": "Made with Natural Earth",
+   "licence": "Public domain",
+   "name": "Natural Earth, Admin 0 countries (1:50m)",
+   "url": "https://www.naturalearthdata.com/"
+  },
+  "unsd_energy": {
+   "credit": "UNdata, United Nations Statistics Division. Shares calculated from final energy consumption.",
+   "licence": "Reuse with attribution to UNdata",
+   "name": "UNdata, Energy Balances",
+   "url": "https://unstats.un.org/unsd/energystats/dataPortal/"
+  },
+  "worldbank": {
+   "credit": "The World Bank: World Development Indicators, Human Capital Index and country metadata",
+   "licence": "CC BY 4.0",
+   "name": "World Bank, World Development Indicators",
+   "url": "https://data.worldbank.org/"
+  },
+  "wpp2024": {
+   "credit": "© 2024 United Nations, Department of Economic and Social Affairs, Population Division (2024). World Population Prospects 2024, Online Edition",
+   "licence": "CC BY 3.0 IGO",
+   "name": "UN World Population Prospects 2024, population by five-year age group and sex (medium)",
+   "url": "https://population.un.org/wpp/"
+  }
+ }
+}

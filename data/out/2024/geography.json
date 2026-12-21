@@ -1,0 +1,7852 @@
+{
+ "AFG": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 33.5,
+   "rank": 121,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1161.93557223737,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 652230.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 37.4,
+   "rank": 122,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 65.39,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 93.7,
+   "rank": 12,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.016,
+   "year": 2020
+  }
+ },
+ "AGO": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 62.1,
+   "rank": 69,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 4153.21676881475,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1246700.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 22.6,
+   "rank": 151,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 30.39,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 73.3,
+   "rank": 51,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.659,
+   "year": 2020
+  }
+ },
+ "ALB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 76.4,
+   "rank": 43,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 10972.2650507661,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 27400.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 49.2,
+   "rank": 99,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 86.76,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 36.6,
+   "rank": 121,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.043,
+   "year": 2020
+  }
+ },
+ "AND": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 61.0,
+   "rank": 71,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3959.60102879368,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 468.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 71.8,
+   "rank": 55,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 175.08,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 46.1,
+   "rank": 103,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.199,
+   "year": 2020
+  }
+ },
+ "ARE": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 1.6,
+   "rank": 179,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 14.8883714573244,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 71020.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 69.7,
+   "rank": 59,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 154.69,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 92.1,
+   "rank": 14,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.004,
+   "year": 2020
+  }
+ },
+ "ARG": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 67.0,
+   "rank": 60,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 6430.59851430271,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2736690.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 9.7,
+   "rank": 176,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 16.7,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 71.2,
+   "rank": 55,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.599,
+   "year": 2020
+  }
+ },
+ "ARM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 46.7,
+   "rank": 97,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2310.04984507611,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 28199.4,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 56.9,
+   "rank": 84,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 107.58,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 40.3,
+   "rank": 114,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.106,
+   "year": 2020
+  }
+ },
+ "ATG": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 16.5,
+   "rank": 152,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 560.103403705299,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 440.298,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 74.4,
+   "rank": 50,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 212.97,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 81.2,
+   "rank": 36,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.77,
+   "year": 2020
+  }
+ },
+ "AUS": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 82.4,
+   "rank": 32,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 18909.4613835938,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 7688287.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 0.5,
+   "rank": 194,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 3.54,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 77.0,
+   "rank": 44,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.707,
+   "year": 2020
+  }
+ },
+ "AUT": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 65.4,
+   "rank": 63,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 6082.82529760776,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 82520.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 58.5,
+   "rank": 81,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 111.22,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 8.4,
+   "rank": 175,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.257,
+   "year": 2020
+  }
+ },
+ "AZE": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 24.7,
+   "rank": 137,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 800.157290315405,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 82650.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 62.1,
+   "rank": 74,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 123.45,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 26.7,
+   "rank": 140,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.818,
+   "year": 2020
+  }
+ },
+ "BDI": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 22.0,
+   "rank": 142,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 755.193059550576,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 25680.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 92.3,
+   "rank": 15,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 547.03,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 44.0,
+   "rank": 107,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.172,
+   "year": 2020
+  }
+ },
+ "BEL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 31.9,
+   "rank": 124,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1027.3787885663,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 30494.22,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 88.7,
+   "rank": 22,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 388.61,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 4.7,
+   "rank": 182,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.916,
+   "year": 2020
+  }
+ },
+ "BEN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 21.4,
+   "rank": 143,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 748.573658303452,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 112760.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 63.1,
+   "rank": 72,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 128.26,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 45.5,
+   "rank": 104,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.198,
+   "year": 2020
+  }
+ },
+ "BFA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 15.9,
+   "rank": 153,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 555.332484666826,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 273600.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 48.7,
+   "rank": 100,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 86.07,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 69.6,
+   "rank": 57,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.57,
+   "year": 2020
+  }
+ },
+ "BGD": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 18.1,
+   "rank": 149,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 619.889977558035,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 130170.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 96.9,
+   "rank": 6,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 1333.35,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 27.7,
+   "rank": 137,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.881,
+   "year": 2020
+  }
+ },
+ "BGR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 57.1,
+   "rank": 78,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3248.21112506123,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 108560.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 34.4,
+   "rank": 128,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 59.34,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 21.5,
+   "rank": 150,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.703,
+   "year": 2020
+  }
+ },
+ "BHR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 0.5,
+   "rank": 181,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2.62347895609149,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 800.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 98.5,
+   "rank": 3,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 1985.84,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 86.9,
+   "rank": 25,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.869,
+   "year": 2020
+  }
+ },
+ "BHS": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 41.8,
+   "rank": 106,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1760.83795762921,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 10010.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 26.2,
+   "rank": 144,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 40.09,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 68.1,
+   "rank": 61,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.548,
+   "year": 2020
+  }
+ },
+ "BIH": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 77.5,
+   "rank": 41,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 11077.1273857168,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 51200.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 36.4,
+   "rank": 124,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 61.8,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 17.3,
+   "rank": 158,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.57,
+   "year": 2020
+  }
+ },
+ "BLR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 59.9,
+   "rank": 73,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3684.41031717246,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 202976.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 27.7,
+   "rank": 141,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 44.99,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 5.8,
+   "rank": 180,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.949,
+   "year": 2020
+  }
+ },
+ "BLZ": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 92.3,
+   "rank": 14,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 37891.1089977727,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 22810.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 11.3,
+   "rank": 173,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 18.28,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 44.5,
+   "rank": 106,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.177,
+   "year": 2020
+  }
+ },
+ "BOL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 85.7,
+   "rank": 26,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 25130.0927354243,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1087959.02,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 7.2,
+   "rank": 181,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 11.41,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 91.1,
+   "rank": 17,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.942,
+   "year": 2020
+  }
+ },
+ "BRA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 86.8,
+   "rank": 24,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 26917.8664854327,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 8358140.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 16.9,
+   "rank": 162,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 25.36,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 60.7,
+   "rank": 75,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.404,
+   "year": 2020
+  }
+ },
+ "BRB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 11.5,
+   "rank": 161,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 283.368400172855,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 431.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 95.4,
+   "rank": 9,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 655.38,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 78.0,
+   "rank": 42,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.715,
+   "year": 2020
+  }
+ },
+ "BRN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 81.9,
+   "rank": 33,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 18666.1396227244,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 5270.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 49.7,
+   "rank": 98,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 87.8,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 30.4,
+   "rank": 133,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.901,
+   "year": 2020
+  }
+ },
+ "BTN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 97.8,
+   "rank": 4,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 99882.9576624315,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 38140.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 15.4,
+   "rank": 165,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 20.75,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 30.9,
+   "rank": 131,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.916,
+   "year": 2020
+  }
+ },
+ "BWA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 29.7,
+   "rank": 128,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 983.650095987855,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 566730.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 3.6,
+   "rank": 188,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 4.45,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 94.8,
+   "rank": 10,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.107,
+   "year": 2020
+  }
+ },
+ "CAF": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 87.9,
+   "rank": 22,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 27657.6934778255,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 622980.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 5.6,
+   "rank": 184,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 8.56,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 65.4,
+   "rank": 66,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.467,
+   "year": 2020
+  }
+ },
+ "CAN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 96.7,
+   "rank": 6,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 73170.4837354595,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 8788700.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 4.1,
+   "rank": 187,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 4.69,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 25.1,
+   "rank": 142,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.816,
+   "year": 2020
+  }
+ },
+ "CHE": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 63.2,
+   "rank": 67,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 4602.89335141678,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 39509.63,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 75.4,
+   "rank": 48,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 227.96,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 10.5,
+   "rank": 171,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.364,
+   "year": 2020
+  }
+ },
+ "CHL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 93.4,
+   "rank": 12,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 45261.513352709,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 742031.98,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 17.9,
+   "rank": 160,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 26.64,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 99.0,
+   "rank": 2,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.365,
+   "year": 2020
+  }
+ },
+ "CHN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 42.3,
+   "rank": 105,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1991.89193973835,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 9388210.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 68.2,
+   "rank": 62,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 150.08,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 28.8,
+   "rank": 136,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.882,
+   "year": 2020
+  }
+ },
+ "CIV": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 50.0,
+   "rank": 91,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2528.04720986694,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 318000.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 53.8,
+   "rank": 90,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 100.42,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 34.6,
+   "rank": 125,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.0,
+   "year": 2020
+  }
+ },
+ "CMR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 75.3,
+   "rank": 45,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 9879.57378577776,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 472710.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 35.9,
+   "rank": 125,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 61.61,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 51.3,
+   "rank": 93,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.277,
+   "year": 2020
+  }
+ },
+ "COD": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 71.4,
+   "rank": 52,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 8789.32274635319,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2267050.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 29.7,
+   "rank": 137,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 48.2,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 48.2,
+   "rank": 99,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.256,
+   "year": 2020
+  }
+ },
+ "COG": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 91.2,
+   "rank": 16,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 36784.7844875581,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 341500.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 12.3,
+   "rank": 171,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 18.54,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 23.6,
+   "rank": 145,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.767,
+   "year": 2020
+  }
+ },
+ "COL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 92.9,
+   "rank": 13,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 41458.9338919227,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1109500.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 29.2,
+   "rank": 138,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 47.67,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 37.2,
+   "rank": 120,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.049,
+   "year": 2020
+  }
+ },
+ "COM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 38.5,
+   "rank": 112,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1438.52464911986,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1869.7,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 90.3,
+   "rank": 19,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 463.51,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 52.4,
+   "rank": 91,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.286,
+   "year": 2020
+  }
+ },
+ "CPV": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 17.0,
+   "rank": 151,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 577.21057218884,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 4030.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 64.1,
+   "rank": 70,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 130.24,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 75.4,
+   "rank": 47,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.682,
+   "year": 2020
+  }
+ },
+ "CRI": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 84.1,
+   "rank": 29,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 22236.3686632499,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 50560.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 54.4,
+   "rank": 89,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 101.46,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 39.3,
+   "rank": 116,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.093,
+   "year": 2020
+  }
+ },
+ "CUB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 58.2,
+   "rank": 76,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3446.71070596086,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 103800.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 55.9,
+   "rank": 86,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 105.78,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 67.5,
+   "rank": 62,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.541,
+   "year": 2020
+  }
+ },
+ "CYP": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 17.6,
+   "rank": 150,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 585.862682800424,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 9240.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 66.7,
+   "rank": 65,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 147.0,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 76.4,
+   "rank": 45,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.698,
+   "year": 2020
+  }
+ },
+ "CZE": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 34.1,
+   "rank": 120,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1232.18277758923,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 77155.54,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 65.6,
+   "rank": 67,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 141.34,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 7.3,
+   "rank": 177,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.048,
+   "year": 2020
+  }
+ },
+ "DEU": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 35.7,
+   "rank": 117,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1286.40073765825,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 349430.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 76.9,
+   "rank": 45,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 239.01,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 6.3,
+   "rank": 179,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.961,
+   "year": 2020
+  }
+ },
+ "DJI": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 11.0,
+   "rank": 162,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 263.829966862956,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 23180.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 30.3,
+   "rank": 136,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 50.42,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 81.7,
+   "rank": 35,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.797,
+   "year": 2020
+  }
+ },
+ "DMA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 53.8,
+   "rank": 84,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2992.84709544189,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 751.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 50.3,
+   "rank": 97,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 88.16,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 33.0,
+   "rank": 128,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.97,
+   "year": 2020
+  }
+ },
+ "DNK": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 31.3,
+   "rank": 125,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1016.42595159068,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 40000.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 67.2,
+   "rank": 64,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 149.42,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 2.6,
+   "rank": 186,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.843,
+   "year": 2020
+  }
+ },
+ "DOM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 42.9,
+   "rank": 104,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2092.47231748165,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 48198.02,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 76.4,
+   "rank": 46,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 237.1,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 69.6,
+   "rank": 57,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.57,
+   "year": 2020
+  }
+ },
+ "DZA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 10.4,
+   "rank": 163,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 247.309712525493,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2381740.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 13.8,
+   "rank": 168,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 19.66,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 89.0,
+   "rank": 20,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.917,
+   "year": 2020
+  }
+ },
+ "ECU": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 85.2,
+   "rank": 27,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 24820.6102178441,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 248360.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 41.0,
+   "rank": 115,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 73.02,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 11.5,
+   "rank": 169,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.401,
+   "year": 2020
+  }
+ },
+ "EGY": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 1.1,
+   "rank": 180,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 8.8795554894522,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 995450.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 59.5,
+   "rank": 79,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 117.07,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 97.9,
+   "rank": 4,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.247,
+   "year": 2020
+  }
+ },
+ "ERI": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 25.8,
+   "rank": 135,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 821.247551289109,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 120800.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 20.5,
+   "rank": 154,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 29.27,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 87.4,
+   "rank": 24,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.895,
+   "year": 2020
+  }
+ },
+ "ESP": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 47.8,
+   "rank": 95,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2327.03642577919,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 499685.509,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 52.8,
+   "rank": 92,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 97.81,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 61.3,
+   "rank": 74,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.413,
+   "year": 2020
+  }
+ },
+ "EST": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 73.6,
+   "rank": 48,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 9422.91153880371,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 42730.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 23.1,
+   "rank": 150,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 32.12,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 1.6,
+   "rank": 187,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.837,
+   "year": 2020
+  }
+ },
+ "ETH": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 28.6,
+   "rank": 130,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 973.008683296975,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1122134.8,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 60.0,
+   "rank": 78,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 117.69,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 75.9,
+   "rank": 46,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.695,
+   "year": 2020
+  }
+ },
+ "FIN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 83.0,
+   "rank": 31,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 19258.0919082537,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 304000.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 11.8,
+   "rank": 172,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 18.49,
+   "year": 2024
+  }
+ },
+ "FJI": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 90.1,
+   "rank": 18,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 31052.1175260109,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 18333.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 30.8,
+   "rank": 135,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 50.66,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 24.6,
+   "rank": 144,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.815,
+   "year": 2020
+  }
+ },
+ "FRA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 52.7,
+   "rank": 86,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2929.80825445057,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 538950.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 62.6,
+   "rank": 73,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 127.61,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 11.0,
+   "rank": 170,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.386,
+   "year": 2020
+  }
+ },
+ "FSM": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 701.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 70.3,
+   "rank": 58,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 161.43,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 29.8,
+   "rank": 134,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.888,
+   "year": 2020
+  }
+ },
+ "GAB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 95.6,
+   "rank": 8,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 67468.9714725556,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 257670.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 6.7,
+   "rank": 182,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 9.85,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 17.8,
+   "rank": 157,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.602,
+   "year": 2020
+  }
+ },
+ "GBR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 44.0,
+   "rank": 102,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2143.82873026199,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 241930.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 83.6,
+   "rank": 32,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 286.37,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 0.5,
+   "rank": 190,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.613,
+   "year": 2020
+  }
+ },
+ "GEO": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 78.6,
+   "rank": 39,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 15291.0829811535,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 69490.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 32.3,
+   "rank": 132,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 56.31,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 22.0,
+   "rank": 149,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.708,
+   "year": 2020
+  }
+ },
+ "GHA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 28.0,
+   "rank": 131,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 914.050531368042,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 227533.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 68.7,
+   "rank": 61,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 151.31,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 36.1,
+   "rank": 122,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.02,
+   "year": 2020
+  }
+ },
+ "GIN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 79.1,
+   "rank": 38,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 16079.5302102,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 245720.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 34.9,
+   "rank": 127,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 60.05,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 62.3,
+   "rank": 72,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.437,
+   "year": 2020
+  }
+ },
+ "GMB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 33.0,
+   "rank": 122,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1137.88512670351,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 10120.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 82.1,
+   "rank": 35,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 272.73,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 69.1,
+   "rank": 59,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.569,
+   "year": 2020
+  }
+ },
+ "GNB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 69.8,
+   "rank": 55,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 7599.04043116955,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 28120.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 44.1,
+   "rank": 109,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 78.28,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 64.4,
+   "rank": 68,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.458,
+   "year": 2020
+  }
+ },
+ "GNQ": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 78.0,
+   "rank": 40,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 14416.052829289,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 28051.5,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 38.5,
+   "rank": 120,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 67.47,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 18.8,
+   "rank": 155,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.667,
+   "year": 2020
+  }
+ },
+ "GRC": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 64.3,
+   "rank": 65,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 5559.95025953464,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 128900.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 46.2,
+   "rank": 105,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 80.48,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 43.5,
+   "rank": 108,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.143,
+   "year": 2020
+  }
+ },
+ "GRD": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 41.2,
+   "rank": 107,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1710.67374885599,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 344.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 86.7,
+   "rank": 26,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 340.72,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 63.4,
+   "rank": 70,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.452,
+   "year": 2020
+  }
+ },
+ "GTM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 65.9,
+   "rank": 62,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 6118.37475123792,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 107160.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 71.3,
+   "rank": 56,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 171.77,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 59.7,
+   "rank": 76,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.386,
+   "year": 2020
+  }
+ },
+ "GUY": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 98.9,
+   "rank": 2,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 293316.878378165,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 211140.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 2.1,
+   "rank": 191,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 3.94,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 45.0,
+   "rank": 105,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.196,
+   "year": 2020
+  }
+ },
+ "HND": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 70.9,
+   "rank": 53,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 8664.09680852365,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 111890.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 51.8,
+   "rank": 94,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 96.75,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 48.7,
+   "rank": 98,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.263,
+   "year": 2020
+  }
+ },
+ "HRV": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 74.7,
+   "rank": 46,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 9777.88129133392,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 55960.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 39.0,
+   "rank": 119,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 69.09,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 18.3,
+   "rank": 156,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.631,
+   "year": 2020
+  }
+ },
+ "HTI": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 32.4,
+   "rank": 123,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1130.68893353962,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 27560.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 89.2,
+   "rank": 21,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 427.16,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 74.3,
+   "rank": 49,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.677,
+   "year": 2020
+  }
+ },
+ "HUN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 19.2,
+   "rank": 147,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 622.120295876265,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 91260.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 54.9,
+   "rank": 88,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 104.78,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 12.6,
+   "rank": 167,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.44,
+   "year": 2020
+  }
+ },
+ "IDN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 69.2,
+   "rank": 56,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 7239.88154109194,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1892410.1,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 67.7,
+   "rank": 63,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 149.8,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 23.6,
+   "rank": 145,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.767,
+   "year": 2020
+  }
+ },
+ "IND": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 30.8,
+   "rank": 126,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1014.43556399726,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2973190.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 90.8,
+   "rank": 18,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 488.01,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 55.0,
+   "rank": 86,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.322,
+   "year": 2020
+  }
+ },
+ "IRL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 73.1,
+   "rank": 49,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 9399.87369639099,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 68890.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 44.6,
+   "rank": 108,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 78.33,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 0.0,
+   "rank": 191,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.513,
+   "year": 2020
+  }
+ },
+ "IRN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 37.9,
+   "rank": 113,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1435.365342256,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1622500.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 32.8,
+   "rank": 131,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 56.44,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 88.5,
+   "rank": 22,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.916,
+   "year": 2020
+  }
+ },
+ "IRQ": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 24.2,
+   "rank": 138,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 798.71930804768,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 434130.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 56.4,
+   "rank": 85,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 106.06,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 74.9,
+   "rank": 48,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.678,
+   "year": 2020
+  }
+ },
+ "ISL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 99.5,
+   "rank": 1,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 445022.683067934,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 100830.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 1.5,
+   "rank": 192,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 3.83,
+   "year": 2024
+  }
+ },
+ "ISR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 4.9,
+   "rank": 173,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 80.0307318010116,
+   "year": 2021
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 21640.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 89.7,
+   "rank": 20,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 462.21,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 94.2,
+   "rank": 11,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.076,
+   "year": 2020
+  }
+ },
+ "ITA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 54.9,
+   "rank": 82,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3092.50397878173,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 295720.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 72.8,
+   "rank": 53,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 199.37,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 33.5,
+   "rank": 127,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.993,
+   "year": 2020
+  }
+ },
+ "JAM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 60.4,
+   "rank": 72,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3812.06448140707,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 10830.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 80.0,
+   "rank": 39,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 262.16,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 59.7,
+   "rank": 76,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.386,
+   "year": 2020
+  }
+ },
+ "JOR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 3.8,
+   "rank": 175,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 60.5884919355562,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 88794.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 63.6,
+   "rank": 71,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 130.11,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 98.4,
+   "rank": 3,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.315,
+   "year": 2020
+  }
+ },
+ "JPN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 57.7,
+   "rank": 77,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3436.56373867893,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 364500.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 86.2,
+   "rank": 27,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 340.12,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 13.1,
+   "rank": 166,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.446,
+   "year": 2020
+  }
+ },
+ "KAZ": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 56.6,
+   "rank": 79,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3211.94189514754,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2699700.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 5.1,
+   "rank": 185,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 7.63,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 19.9,
+   "rank": 153,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.685,
+   "year": 2020
+  }
+ },
+ "KEN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 14.3,
+   "rank": 156,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 381.549511643352,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 580880.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 52.3,
+   "rank": 93,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 97.15,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 66.0,
+   "rank": 65,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.504,
+   "year": 2020
+  }
+ },
+ "KGZ": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 68.7,
+   "rank": 57,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 7014.83250707505,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 191800.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 25.1,
+   "rank": 146,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 37.65,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 41.4,
+   "rank": 112,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.115,
+   "year": 2020
+  }
+ },
+ "KHM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 68.1,
+   "rank": 58,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 7010.92518401063,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 176520.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 53.3,
+   "rank": 91,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 99.93,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 42.4,
+   "rank": 110,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.125,
+   "year": 2020
+  }
+ },
+ "KIR": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 811.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 70.8,
+   "rank": 57,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 165.87,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 82.7,
+   "rank": 33,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.823,
+   "year": 2020
+  }
+ },
+ "KNA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 15.4,
+   "rank": 154,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 513.819606499818,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 261.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 72.3,
+   "rank": 54,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 179.48,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 72.3,
+   "rank": 53,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.646,
+   "year": 2020
+  }
+ },
+ "KOR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 34.6,
+   "rank": 119,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1255.01791869493,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 97600.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 91.3,
+   "rank": 17,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 530.24,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 25.1,
+   "rank": 142,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.816,
+   "year": 2020
+  }
+ },
+ "KWT": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 0.0,
+   "rank": 182,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 0.0,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 17820.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 83.1,
+   "rank": 33,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 274.82,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 82.2,
+   "rank": 34,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.816,
+   "year": 2020
+  }
+ },
+ "LAO": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 86.3,
+   "rank": 25,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 25188.4936738384,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 230800.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 24.1,
+   "rank": 148,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 33.66,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 27.2,
+   "rank": 139,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.871,
+   "year": 2020
+  }
+ },
+ "LBN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 26.9,
+   "rank": 133,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 835.583460948398,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 10230.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 93.3,
+   "rank": 13,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 567.54,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 84.3,
+   "rank": 30,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.832,
+   "year": 2020
+  }
+ },
+ "LBR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 91.8,
+   "rank": 15,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 37221.1161347211,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 96320.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 33.8,
+   "rank": 129,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 58.27,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 29.3,
+   "rank": 135,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.883,
+   "year": 2020
+  }
+ },
+ "LBY": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 7.1,
+   "rank": 169,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 96.9018405120293,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1759540.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 3.1,
+   "rank": 189,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 4.19,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 95.3,
+   "rank": 9,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.124,
+   "year": 2020
+  }
+ },
+ "LCA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 40.7,
+   "rank": 108,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1678.03066321365,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 610.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 84.1,
+   "rank": 31,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 294.66,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 67.0,
+   "rank": 63,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.522,
+   "year": 2020
+  }
+ },
+ "LIE": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 160.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 78.5,
+   "rank": 42,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 252.82,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 7.9,
+   "rank": 176,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.245,
+   "year": 2020
+  }
+ },
+ "LKA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 48.9,
+   "rank": 93,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2380.41567106983,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 61860.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 87.2,
+   "rank": 25,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 354.28,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 46.6,
+   "rank": 102,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.212,
+   "year": 2020
+  }
+ },
+ "LSO": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 46.2,
+   "rank": 98,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2287.72893692779,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 30360.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 43.1,
+   "rank": 111,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 76.99,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 95.8,
+   "rank": 8,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.135,
+   "year": 2020
+  }
+ },
+ "LTU": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 63.7,
+   "rank": 66,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 5459.73551007032,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 62590.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 28.2,
+   "rank": 140,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 46.15,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 4.2,
+   "rank": 183,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.87,
+   "year": 2020
+  }
+ },
+ "LUX": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 40.1,
+   "rank": 109,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1531.15205411704,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2574.46,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 80.5,
+   "rank": 38,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 262.97,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 5.2,
+   "rank": 181,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.948,
+   "year": 2020
+  }
+ },
+ "LVA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 72.5,
+   "rank": 50,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 8991.8415227742,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 62230.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 21.5,
+   "rank": 153,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 30.04,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 3.1,
+   "rank": 185,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.853,
+   "year": 2020
+  }
+ },
+ "MAR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 23.1,
+   "rank": 140,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 776.874555440233,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 446300.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 48.2,
+   "rank": 101,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 85.33,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 93.2,
+   "rank": 13,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.006,
+   "year": 2020
+  }
+ },
+ "MCO": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2.084,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 99.5,
+   "rank": 1,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 18536.95,
+   "year": 2024
+  }
+ },
+ "MDA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 19.8,
+   "rank": 146,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 640.657045210614,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 32930.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 40.5,
+   "rank": 116,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 72.94,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 13.6,
+   "rank": 165,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.449,
+   "year": 2020
+  }
+ },
+ "MDG": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 76.9,
+   "rank": 42,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 11071.9555218848,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 581800.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 31.8,
+   "rank": 133,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 54.94,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 80.1,
+   "rank": 38,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.758,
+   "year": 2020
+  }
+ },
+ "MDV": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 3.3,
+   "rank": 176,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 57.2403292463738,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 298.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 97.4,
+   "rank": 5,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 1771.14,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 62.8,
+   "rank": 71,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.442,
+   "year": 2020
+  }
+ },
+ "MEX": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 56.0,
+   "rank": 80,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3180.07999137444,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1943950.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 37.9,
+   "rank": 121,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 67.32,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 90.1,
+   "rank": 19,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.924,
+   "year": 2020
+  }
+ },
+ "MHL": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 181.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 73.8,
+   "rank": 51,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 207.45,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 47.6,
+   "rank": 100,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.238,
+   "year": 2020
+  }
+ },
+ "MKD": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 53.3,
+   "rank": 85,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2948.06170402334,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 25220.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 40.0,
+   "rank": 117,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 72.34,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 27.7,
+   "rank": 137,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.881,
+   "year": 2020
+  }
+ },
+ "MLI": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 51.1,
+   "rank": 89,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2600.48264957976,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1220190.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 14.4,
+   "rank": 167,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 20.06,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 73.8,
+   "rank": 50,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.676,
+   "year": 2020
+  }
+ },
+ "MLT": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 6.6,
+   "rank": 170,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 95.0833438458483,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 315.15,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 97.9,
+   "rank": 4,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 1805.0,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 68.6,
+   "rank": 60,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.562,
+   "year": 2020
+  }
+ },
+ "MMR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 81.3,
+   "rank": 34,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 18654.3887007235,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 652670.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 47.7,
+   "rank": 102,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 83.5,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 42.9,
+   "rank": 109,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.141,
+   "year": 2020
+  }
+ },
+ "MNE": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 13450.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 28.7,
+   "rank": 139,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 46.36,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 26.2,
+   "rank": 141,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.817,
+   "year": 2020
+  }
+ },
+ "MNG": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 75.8,
+   "rank": 44,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 10106.1200688378,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1558500.846,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 0.0,
+   "rank": 195,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 2.27,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 79.6,
+   "rank": 39,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.757,
+   "year": 2020
+  }
+ },
+ "MOZ": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 54.4,
+   "rank": 83,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3071.3879360169,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 786380.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 27.2,
+   "rank": 142,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 44.04,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 61.8,
+   "rank": 73,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.435,
+   "year": 2020
+  }
+ },
+ "MRT": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 6.0,
+   "rank": 171,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 82.040562084503,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1030700.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 4.6,
+   "rank": 186,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 5.02,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 79.1,
+   "rank": 40,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.749,
+   "year": 2020
+  }
+ },
+ "MUS": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 45.1,
+   "rank": 100,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2178.97020489924,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2000.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 94.9,
+   "rank": 10,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 622.89,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 47.1,
+   "rank": 101,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.215,
+   "year": 2020
+  }
+ },
+ "MWI": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 23.6,
+   "rank": 139,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 784.686345212985,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 94280.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 75.9,
+   "rank": 47,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 229.69,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 71.7,
+   "rank": 54,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.601,
+   "year": 2020
+  }
+ },
+ "MYS": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 80.2,
+   "rank": 36,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 16716.8686722509,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 328550.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 57.4,
+   "rank": 83,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 108.23,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 22.5,
+   "rank": 148,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.74,
+   "year": 2020
+  }
+ },
+ "NAM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 43.4,
+   "rank": 103,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2131.73720663524,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 823290.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 1.0,
+   "rank": 193,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 3.68,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 99.5,
+   "rank": 1,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.379,
+   "year": 2020
+  }
+ },
+ "NER": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 8.2,
+   "rank": 167,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 138.274483778882,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1266700.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 15.9,
+   "rank": 164,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 21.34,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 84.8,
+   "rank": 28,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.837,
+   "year": 2020
+  }
+ },
+ "NGA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 30.2,
+   "rank": 127,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 990.36124865033,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 910770.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 79.0,
+   "rank": 41,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 255.48,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 52.9,
+   "rank": 90,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.298,
+   "year": 2020
+  }
+ },
+ "NIC": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 84.6,
+   "rank": 28,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 23208.7401907749,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 120340.0,
+   "year": 2023
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2023,
+   "of": 195,
+   "percentile": 33.3,
+   "rank": 130,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 57.47,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 40.8,
+   "rank": 113,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.109,
+   "year": 2020
+  }
+ },
+ "NLD": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 18.7,
+   "rank": 148,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 621.434449229992,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 33670.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 91.8,
+   "rank": 16,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 534.41,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 3.7,
+   "rank": 184,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.865,
+   "year": 2020
+  }
+ },
+ "NOR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 96.2,
+   "rank": 7,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 70000.2034037324,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 364270.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 7.7,
+   "rank": 180,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 15.3,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 1.0,
+   "rank": 189,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.761,
+   "year": 2020
+  }
+ },
+ "NPL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 67.6,
+   "rank": 59,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 6669.93410428169,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 143350.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 73.3,
+   "rank": 52,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 206.84,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 34.0,
+   "rank": 126,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.996,
+   "year": 2020
+  }
+ },
+ "NRU": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 27.5,
+   "rank": 132,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 847.385814761461,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 21.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 93.8,
+   "rank": 12,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 568.9,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 72.8,
+   "rank": 52,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.651,
+   "year": 2020
+  }
+ },
+ "NZL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 95.1,
+   "rank": 9,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 64348.5447783222,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 263310.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 14.9,
+   "rank": 166,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 20.09,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 19.4,
+   "rank": 154,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.677,
+   "year": 2020
+  }
+ },
+ "OMN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 12.1,
+   "rank": 160,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 295.968945247014,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 309500.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 10.3,
+   "rank": 175,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 17.06,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 96.9,
+   "rank": 6,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.168,
+   "year": 2020
+  }
+ },
+ "PAK": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 9.9,
+   "rank": 164,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 225.68670277788,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 770880.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 85.6,
+   "rank": 28,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 325.95,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 77.5,
+   "rank": 43,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.713,
+   "year": 2020
+  }
+ },
+ "PAN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 89.6,
+   "rank": 19,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 31040.0013815755,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 74180.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 35.4,
+   "rank": 126,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 60.87,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 32.5,
+   "rank": 129,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.966,
+   "year": 2020
+  }
+ },
+ "PER": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 94.0,
+   "rank": 11,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 49021.0165435326,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1280000.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 18.5,
+   "rank": 159,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 26.73,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 88.0,
+   "rank": 23,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.901,
+   "year": 2020
+  }
+ },
+ "PHL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 62.6,
+   "rank": 68,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 4203.06920924684,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 298170.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 88.2,
+   "rank": 23,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 388.52,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 31.9,
+   "rank": 130,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.932,
+   "year": 2020
+  }
+ },
+ "PLW": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 460.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 25.6,
+   "rank": 145,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 38.47,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 35.1,
+   "rank": 124,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.005,
+   "year": 2020
+  }
+ },
+ "PNG": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 97.3,
+   "rank": 5,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 78505.0213320979,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 452860.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 16.4,
+   "rank": 163,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 23.35,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 20.9,
+   "rank": 151,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.692,
+   "year": 2020
+  }
+ },
+ "POL": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 39.0,
+   "rank": 111,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1455.66143531096,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 306070.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 60.5,
+   "rank": 77,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 119.45,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 6.8,
+   "rank": 178,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.984,
+   "year": 2020
+  }
+ },
+ "PRK": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 50.5,
+   "rank": 90,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2544.73753026386,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 120410.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 74.9,
+   "rank": 49,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 220.07,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 30.9,
+   "rank": 131,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.916,
+   "year": 2020
+  }
+ },
+ "PRT": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 58.8,
+   "rank": 75,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3530.15134780714,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 91605.6,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 61.5,
+   "rank": 75,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 123.31,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 53.9,
+   "rank": 88,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.316,
+   "year": 2020
+  }
+ },
+ "PRY": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 80.8,
+   "rank": 35,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 17306.5044056148,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 396012.03,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 10.8,
+   "rank": 174,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 17.5,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 51.8,
+   "rank": 92,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.281,
+   "year": 2020
+  }
+ },
+ "PSE": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 8.8,
+   "rank": 166,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 164.948487115634,
+   "year": 2021
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 6025.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 96.4,
+   "rank": 7,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 877.87,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 90.6,
+   "rank": 18,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.935,
+   "year": 2020
+  }
+ },
+ "QAT": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 2.2,
+   "rank": 178,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 19.0980209334772,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 11490.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 82.6,
+   "rank": 34,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 273.58,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 89.0,
+   "rank": 20,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.917,
+   "year": 2020
+  }
+ },
+ "ROU": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 45.6,
+   "rank": 99,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2224.76966573282,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 230080.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 46.7,
+   "rank": 104,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 82.82,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 15.2,
+   "rank": 162,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.524,
+   "year": 2020
+  }
+ },
+ "RUS": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 89.0,
+   "rank": 20,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 29895.2557456279,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 16376870.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 6.2,
+   "rank": 183,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 8.77,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 9.9,
+   "rank": 172,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.355,
+   "year": 2020
+  }
+ },
+ "RWA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 20.3,
+   "rank": 145,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 695.918183463079,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 23762.988,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 94.4,
+   "rank": 11,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 599.95,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 39.8,
+   "rank": 115,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.102,
+   "year": 2020
+  }
+ },
+ "SAU": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 4.4,
+   "rank": 174,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 74.5915552911147,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2149690.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 9.2,
+   "rank": 177,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 16.42,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 96.3,
+   "rank": 7,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.159,
+   "year": 2020
+  }
+ },
+ "SDN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 5.5,
+   "rank": 172,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 80.9989667366808,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1868000.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 19.5,
+   "rank": 157,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 27.01,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 91.6,
+   "rank": 16,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.943,
+   "year": 2020
+  }
+ },
+ "SEN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 39.6,
+   "rank": 110,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1461.66503022502,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 192530.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 51.3,
+   "rank": 95,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 96.1,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 70.7,
+   "rank": 56,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.583,
+   "year": 2020
+  }
+ },
+ "SGP": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 7.7,
+   "rank": 168,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 106.439180120283,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 724.8,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 99.0,
+   "rank": 2,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 8329.0,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 16.2,
+   "rank": 160,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.551,
+   "year": 2020
+  }
+ },
+ "SLB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 94.5,
+   "rank": 10,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 57229.4786868203,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 27990.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 20.5,
+   "rank": 154,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 29.27,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 20.4,
+   "rank": 152,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.689,
+   "year": 2020
+  }
+ },
+ "SLE": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 83.5,
+   "rank": 30,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 19331.1261214621,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 72180.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 61.0,
+   "rank": 76,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 119.73,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 38.7,
+   "rank": 117,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.086,
+   "year": 2020
+  }
+ },
+ "SLV": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 49.5,
+   "rank": 92,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2488.72708535984,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 20720.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 84.6,
+   "rank": 30,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 305.9,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 83.2,
+   "rank": 32,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.827,
+   "year": 2020
+  }
+ },
+ "SMR": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 61.2,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 92.8,
+   "rank": 14,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 555.18,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 23.0,
+   "rank": 147,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.76,
+   "year": 2020
+  }
+ },
+ "SOM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 13.2,
+   "rank": 158,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 337.042732018953,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 627340.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 22.1,
+   "rank": 152,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 30.3,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 80.6,
+   "rank": 37,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.762,
+   "year": 2020
+  }
+ },
+ "SRB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 35.2,
+   "rank": 118,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1261.46962787171,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 87588.7,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 41.5,
+   "rank": 114,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 75.2,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 14.7,
+   "rank": 163,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.52,
+   "year": 2020
+  }
+ },
+ "SSD": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 48.4,
+   "rank": 94,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2359.09467745596,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 631930.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 12.8,
+   "rank": 170,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 18.9,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 63.9,
+   "rank": 69,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.457,
+   "year": 2020
+  }
+ },
+ "STP": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 74.2,
+   "rank": 47,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 9633.01738803827,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 960.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 77.4,
+   "rank": 44,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 245.35,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 14.1,
+   "rank": 164,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.468,
+   "year": 2020
+  }
+ },
+ "SUR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 98.4,
+   "rank": 3,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 158866.686779082,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 160507.61,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 2.6,
+   "rank": 190,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 3.95,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 49.7,
+   "rank": 95,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.269,
+   "year": 2020
+  }
+ },
+ "SVK": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 47.3,
+   "rank": 96,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2319.6935353455,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 48080.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 59.0,
+   "rank": 80,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 112.77,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 8.9,
+   "rank": 174,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.265,
+   "year": 2020
+  }
+ },
+ "SVN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 72.0,
+   "rank": 51,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 8839.64402796112,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 20134.5,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 55.4,
+   "rank": 87,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 105.66,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 12.0,
+   "rank": 168,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.434,
+   "year": 2020
+  }
+ },
+ "SWE": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 79.7,
+   "rank": 37,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 16305.9942837478,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 407270.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 17.4,
+   "rank": 161,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 25.95,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 1.6,
+   "rank": 187,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 2.837,
+   "year": 2020
+  }
+ },
+ "SWZ": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 44.5,
+   "rank": 101,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2165.85706820071,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 17200.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 39.5,
+   "rank": 118,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 72.26,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 54.5,
+   "rank": 87,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.319,
+   "year": 2020
+  }
+ },
+ "SYC": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 457.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 81.0,
+   "rank": 37,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 265.54,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 57.1,
+   "rank": 82,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.348,
+   "year": 2020
+  }
+ },
+ "SYR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 12.6,
+   "rank": 159,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 317.51157824312,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 183630.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 64.6,
+   "rank": 69,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 134.17,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 85.9,
+   "rank": 27,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.854,
+   "year": 2020
+  }
+ },
+ "TCD": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 25.3,
+   "rank": 136,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 812.773945458317,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1259200.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 8.7,
+   "rank": 178,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 16.12,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 84.8,
+   "rank": 28,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.837,
+   "year": 2020
+  }
+ },
+ "TGO": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 37.4,
+   "rank": 114,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1425.27541278455,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 54390.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 69.2,
+   "rank": 60,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 154.56,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 41.9,
+   "rank": 111,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.124,
+   "year": 2020
+  }
+ },
+ "THA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 55.5,
+   "rank": 81,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3129.69917514423,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 510890.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 65.1,
+   "rank": 68,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 140.28,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 38.2,
+   "rank": 118,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.065,
+   "year": 2020
+  }
+ },
+ "TJK": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 66.5,
+   "rank": 61,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 6232.43138874796,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 138790.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 42.1,
+   "rank": 113,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 76.31,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 56.5,
+   "rank": 83,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.341,
+   "year": 2020
+  }
+ },
+ "TKM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 9.3,
+   "rank": 165,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 194.323996607006,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 469930.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 8.2,
+   "rank": 179,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 15.95,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 59.2,
+   "rank": 78,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.368,
+   "year": 2020
+  }
+ },
+ "TLS": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 64.8,
+   "rank": 64,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 5999.43766682855,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 14870.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 50.8,
+   "rank": 96,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 94.19,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 56.0,
+   "rank": 84,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.339,
+   "year": 2020
+  }
+ },
+ "TON": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 720.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 66.2,
+   "rank": 66,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 144.69,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 35.6,
+   "rank": 123,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.008,
+   "year": 2020
+  }
+ },
+ "TTO": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 52.2,
+   "rank": 87,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2811.52873213965,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 5128.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 81.5,
+   "rank": 36,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 266.84,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 57.6,
+   "rank": 81,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.349,
+   "year": 2020
+  }
+ },
+ "TUN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 13.7,
+   "rank": 157,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 346.141132837828,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 155360.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 45.6,
+   "rank": 106,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 79.02,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 78.5,
+   "rank": 41,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.745,
+   "year": 2020
+  }
+ },
+ "TUR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 51.6,
+   "rank": 88,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 2671.21949159915,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 769630.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 57.9,
+   "rank": 82,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 111.12,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 55.5,
+   "rank": 85,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.323,
+   "year": 2020
+  }
+ },
+ "TUV": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 26.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 87.7,
+   "rank": 24,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 371.0,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 49.2,
+   "rank": 97,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.267,
+   "year": 2020
+  }
+ },
+ "TWN": {
+  "land_area": {
+   "flag": "fill_in",
+   "src": "faostat_lc",
+   "unit": "km2",
+   "value": 35617.0,
+   "year": 2022
+  },
+  "population_density": {
+   "flag": "fill_in",
+   "land_area_year": 2022,
+   "of": 195,
+   "percentile": 95.9,
+   "rank": 8,
+   "src": "dgbas_population/faostat_lc_land_area",
+   "unit": "people per km2 of land",
+   "value": 657.28,
+   "year": 2024
+  }
+ },
+ "TZA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 36.3,
+   "rank": 116,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1298.06268316881,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 884000.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 43.6,
+   "rank": 110,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 77.56,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 66.5,
+   "rank": 64,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.507,
+   "year": 2020
+  }
+ },
+ "UGA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 26.4,
+   "rank": 134,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 824.302657389021,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 200520.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 77.9,
+   "rank": 43,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 249.43,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 64.9,
+   "rank": 67,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.462,
+   "year": 2020
+  }
+ },
+ "UKR": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 36.8,
+   "rank": 115,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 1342.30588076631,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 579400.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 36.9,
+   "rank": 123,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 65.34,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 9.4,
+   "rank": 173,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.296,
+   "year": 2020
+  }
+ },
+ "URY": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 87.4,
+   "rank": 23,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 27190.3171800633,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 175016.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 13.3,
+   "rank": 169,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 19.35,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 53.4,
+   "rank": 89,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.304,
+   "year": 2020
+  }
+ },
+ "USA": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 70.3,
+   "rank": 54,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 8437.21911365822,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 9147420.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 24.6,
+   "rank": 147,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 37.17,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 58.6,
+   "rank": 79,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.358,
+   "year": 2020
+  }
+ },
+ "UZB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 14.8,
+   "rank": 155,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 467.672831084959,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 438510.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 47.2,
+   "rank": 103,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 82.92,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 49.7,
+   "rank": 95,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.269,
+   "year": 2020
+  }
+ },
+ "VCT": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 29.1,
+   "rank": 129,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 979.950218528899,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 389.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 79.5,
+   "rank": 40,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 258.65,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 50.8,
+   "rank": 94,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.273,
+   "year": 2020
+  }
+ },
+ "VEN": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 88.5,
+   "rank": 21,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 28532.9286123494,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 882050.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 23.6,
+   "rank": 149,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 32.2,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 58.1,
+   "rank": 80,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.354,
+   "year": 2020
+  }
+ },
+ "VNM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 59.3,
+   "rank": 74,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3605.71466951135,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 313429.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 85.1,
+   "rank": 29,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 322.2,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 16.8,
+   "rank": 159,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.554,
+   "year": 2020
+  }
+ },
+ "VUT": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 90.7,
+   "rank": 17,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 31944.1871162705,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 12189.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 19.0,
+   "rank": 158,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 26.89,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 15.7,
+   "rank": 161,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 3.53,
+   "year": 2020
+  }
+ },
+ "WSM": {
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 2780.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 45.1,
+   "rank": 107,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 78.42,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 37.7,
+   "rank": 119,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.053,
+   "year": 2020
+  }
+ },
+ "YEM": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 2.7,
+   "rank": 177,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 54.9409207198328,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 527968.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 42.6,
+   "rank": 112,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 76.87,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 97.4,
+   "rank": 5,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.214,
+   "year": 2020
+  }
+ },
+ "ZAF": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 20.9,
+   "rank": 144,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 718.197209579404,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 1213090.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 31.3,
+   "rank": 134,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 52.76,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 92.1,
+   "rank": 14,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 5.004,
+   "year": 2020
+  }
+ },
+ "ZMB": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 61.5,
+   "rank": 70,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 3979.56863659284,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 743390.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 20.0,
+   "rank": 156,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 28.67,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 83.8,
+   "rank": 31,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.828,
+   "year": 2020
+  }
+ },
+ "ZWE": {
+  "freshwater": {
+   "flag": "other_year",
+   "of": 182,
+   "percentile": 22.5,
+   "rank": 141,
+   "src": "worldbank",
+   "unit": "m3 per person per year (renewable internal resources)",
+   "value": 762.957077254569,
+   "year": 2022
+  },
+  "land_area": {
+   "flag": null,
+   "src": "worldbank",
+   "unit": "km2",
+   "value": 386850.0,
+   "year": 2024
+  },
+  "population_density": {
+   "flag": null,
+   "land_area_year": 2024,
+   "of": 195,
+   "percentile": 26.7,
+   "rank": 143,
+   "src": "worldbank_population/worldbank_land_area",
+   "unit": "people per km2 of land",
+   "value": 43.0,
+   "year": 2024
+  },
+  "pv_potential": {
+   "column": "Average practical potential \n(PVOUT Level 1, \nkWh/kWp/day), long-term",
+   "flag": null,
+   "of": 191,
+   "percentile": 86.4,
+   "rank": 26,
+   "src": "esmap_solargis",
+   "unit": "kWh/kWp/day",
+   "value": 4.861,
+   "year": 2020
+  }
+ },
+ "_ranges": {
+  "freshwater": {
+   "countries": 182,
+   "max": 445022.683067934,
+   "mean": 14187.567,
+   "median": 2508.387,
+   "min": 0.0,
+   "p5": 80.079,
+   "p95": 56819.056
+  },
+  "population_density": {
+   "countries": 195,
+   "max": 18536.95,
+   "mean": 311.681,
+   "median": 87.8,
+   "min": 2.27,
+   "p5": 6.847,
+   "p95": 606.832
+  },
+  "pv_potential": {
+   "countries": 191,
+   "max": 5.379,
+   "mean": 4.184,
+   "median": 4.269,
+   "min": 2.513,
+   "p5": 2.932,
+   "p95": 5.091
+  }
+ }
+}

@@ -1,0 +1,4946 @@
+[
+ {
+  "aliases": [
+   "Islamic State of Afghanistan"
+  ],
+  "capital": "Kabul",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/af.svg",
+  "iso2": "AF",
+  "iso3": "AFG",
+  "m49": "004",
+  "name": "Afghanistan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 34.1643,
+   "lon": 66.4966,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Albania"
+  ],
+  "capital": "Tirane",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/al.svg",
+  "iso2": "AL",
+  "iso3": "ALB",
+  "m49": "008",
+  "name": "Albania",
+  "pin": {
+   "kind": "label_point",
+   "lat": 40.6549,
+   "lon": 20.1138,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "People's Democratic Republic of Algeria"
+  ],
+  "capital": "Algiers",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/dz.svg",
+  "iso2": "DZ",
+  "iso3": "DZA",
+  "m49": "012",
+  "name": "Algeria",
+  "pin": {
+   "kind": "label_point",
+   "lat": 27.3974,
+   "lon": 2.8082,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Principality of Andorra"
+  ],
+  "capital": "Andorra la Vella",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/ad.svg",
+  "iso2": "AD",
+  "iso3": "AND",
+  "m49": "020",
+  "name": "Andorra",
+  "pin": {
+   "kind": "label_point",
+   "lat": 42.5476,
+   "lon": 1.5394,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": null
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "People's Republic of Angola"
+  ],
+  "capital": "Luanda",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ao.svg",
+  "iso2": "AO",
+  "iso3": "AGO",
+  "m49": "024",
+  "name": "Angola",
+  "pin": {
+   "kind": "label_point",
+   "lat": -12.1828,
+   "lon": 17.9842,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Antigua and Barb."
+  ],
+  "capital": "Saint John's",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/ag.svg",
+  "iso2": "AG",
+  "iso3": "ATG",
+  "m49": "028",
+  "name": "Antigua and Barbuda",
+  "pin": {
+   "kind": "label_point",
+   "lat": 17.3522,
+   "lon": -61.7906,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Argentine Republic"
+  ],
+  "capital": "Buenos Aires",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/ar.svg",
+  "iso2": "AR",
+  "iso3": "ARG",
+  "m49": "032",
+  "name": "Argentina",
+  "pin": {
+   "kind": "label_point",
+   "lat": -33.5012,
+   "lon": -64.1733,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Armenia"
+  ],
+  "capital": "Yerevan",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/am.svg",
+  "iso2": "AM",
+  "iso3": "ARM",
+  "m49": "051",
+  "name": "Armenia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 40.4591,
+   "lon": 44.8006,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Commonwealth of Australia"
+  ],
+  "capital": "Canberra",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/au.svg",
+  "iso2": "AU",
+  "iso3": "AUS",
+  "m49": "036",
+  "name": "Australia",
+  "pin": {
+   "kind": "label_point",
+   "lat": -24.1295,
+   "lon": 134.0497,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Austria"
+  ],
+  "capital": "Vienna",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/at.svg",
+  "iso2": "AT",
+  "iso3": "AUT",
+  "m49": "040",
+  "name": "Austria",
+  "pin": {
+   "kind": "label_point",
+   "lat": 47.5189,
+   "lon": 14.1305,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Azerbaijan"
+  ],
+  "capital": "Baku",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/az.svg",
+  "iso2": "AZ",
+  "iso3": "AZE",
+  "m49": "031",
+  "name": "Azerbaijan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 40.4024,
+   "lon": 47.211,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Bahamas, The",
+   "Commonwealth of the Bahamas",
+   "The Bahamas"
+  ],
+  "capital": "Nassau",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/bs.svg",
+  "iso2": "BS",
+  "iso3": "BHS",
+  "m49": "044",
+  "name": "Bahamas",
+  "pin": {
+   "kind": "label_point",
+   "lat": 26.4018,
+   "lon": -77.1467,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Bahrain"
+  ],
+  "capital": "Manama",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/bh.svg",
+  "iso2": "BH",
+  "iso3": "BHR",
+  "m49": "048",
+  "name": "Bahrain",
+  "pin": {
+   "kind": "label_point",
+   "lat": 26.056,
+   "lon": 50.5548,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "People's Republic of Bangladesh"
+  ],
+  "capital": "Dhaka",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/bd.svg",
+  "iso2": "BD",
+  "iso3": "BGD",
+  "m49": "050",
+  "name": "Bangladesh",
+  "pin": {
+   "kind": "label_point",
+   "lat": 24.215,
+   "lon": 89.685,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Bridgetown",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/bb.svg",
+  "iso2": "BB",
+  "iso3": "BRB",
+  "m49": "052",
+  "name": "Barbados",
+  "pin": {
+   "kind": "label_point",
+   "lat": 13.1637,
+   "lon": -59.569,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Belarus"
+  ],
+  "capital": "Minsk",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/by.svg",
+  "iso2": "BY",
+  "iso3": "BLR",
+  "m49": "112",
+  "name": "Belarus",
+  "pin": {
+   "kind": "label_point",
+   "lat": 53.8219,
+   "lon": 28.4177,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Belgium"
+  ],
+  "capital": "Brussels",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/be.svg",
+  "iso2": "BE",
+  "iso3": "BEL",
+  "m49": "056",
+  "name": "Belgium",
+  "pin": {
+   "kind": "label_point",
+   "lat": 50.7854,
+   "lon": 4.8004,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Belmopan",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/bz.svg",
+  "iso2": "BZ",
+  "iso3": "BLZ",
+  "m49": "084",
+  "name": "Belize",
+  "pin": {
+   "kind": "label_point",
+   "lat": 17.2021,
+   "lon": -88.713,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Central America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Benin"
+  ],
+  "capital": "Porto-Novo",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/bj.svg",
+  "iso2": "BJ",
+  "iso3": "BEN",
+  "m49": "204",
+  "name": "Benin",
+  "pin": {
+   "kind": "label_point",
+   "lat": 10.3248,
+   "lon": 2.352,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Bhutan"
+  ],
+  "capital": "Thimphu",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/bt.svg",
+  "iso2": "BT",
+  "iso3": "BTN",
+  "m49": "064",
+  "name": "Bhutan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 27.5367,
+   "lon": 90.0403,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Plurinational State of Bolivia"
+  ],
+  "capital": "La Paz",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/bo.svg",
+  "iso2": "BO",
+  "iso3": "BOL",
+  "m49": "068",
+  "name": "Bolivia",
+  "pin": {
+   "kind": "label_point",
+   "lat": -16.666,
+   "lon": -64.5934,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Bosnia and Herz."
+  ],
+  "capital": "Sarajevo",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/ba.svg",
+  "iso2": "BA",
+  "iso3": "BIH",
+  "m49": "070",
+  "name": "Bosnia and Herzegovina",
+  "pin": {
+   "kind": "label_point",
+   "lat": 44.0911,
+   "lon": 18.0684,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Botswana"
+  ],
+  "capital": "Gaborone",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/bw.svg",
+  "iso2": "BW",
+  "iso3": "BWA",
+  "m49": "072",
+  "name": "Botswana",
+  "pin": {
+   "kind": "label_point",
+   "lat": -22.1026,
+   "lon": 24.1792,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Federative Republic of Brazil"
+  ],
+  "capital": "Brasilia",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/br.svg",
+  "iso2": "BR",
+  "iso3": "BRA",
+  "m49": "076",
+  "name": "Brazil",
+  "pin": {
+   "kind": "label_point",
+   "lat": -12.0987,
+   "lon": -49.5594,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Brunei Darussalam",
+   "Negara Brunei Darussalam"
+  ],
+  "capital": "Bandar Seri Begawan",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/bn.svg",
+  "iso2": "BN",
+  "iso3": "BRN",
+  "m49": "096",
+  "name": "Brunei",
+  "pin": {
+   "kind": "label_point",
+   "lat": 4.4483,
+   "lon": 114.5519,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Bulgaria"
+  ],
+  "capital": "Sofia",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/bg.svg",
+  "iso2": "BG",
+  "iso3": "BGR",
+  "m49": "100",
+  "name": "Bulgaria",
+  "pin": {
+   "kind": "label_point",
+   "lat": 42.5088,
+   "lon": 25.1571,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Ouagadougou",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/bf.svg",
+  "iso2": "BF",
+  "iso3": "BFA",
+  "m49": "854",
+  "name": "Burkina Faso",
+  "pin": {
+   "kind": "label_point",
+   "lat": 12.673,
+   "lon": -1.3639,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Burundi"
+  ],
+  "capital": "Bujumbura",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/bi.svg",
+  "iso2": "BI",
+  "iso3": "BDI",
+  "m49": "108",
+  "name": "Burundi",
+  "pin": {
+   "kind": "label_point",
+   "lat": -3.3328,
+   "lon": 29.9171,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Cape Verde",
+   "Republic of Cabo Verde"
+  ],
+  "capital": "Praia",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/cv.svg",
+  "iso2": "CV",
+  "iso3": "CPV",
+  "m49": "132",
+  "name": "Cabo Verde",
+  "pin": {
+   "kind": "label_point",
+   "lat": 15.0748,
+   "lon": -23.6394,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Cambodia"
+  ],
+  "capital": "Phnom Penh",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/kh.svg",
+  "iso2": "KH",
+  "iso3": "KHM",
+  "m49": "116",
+  "name": "Cambodia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 12.6476,
+   "lon": 104.5049,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Cameroon"
+  ],
+  "capital": "Yaounde",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/cm.svg",
+  "iso2": "CM",
+  "iso3": "CMR",
+  "m49": "120",
+  "name": "Cameroon",
+  "pin": {
+   "kind": "label_point",
+   "lat": 4.585,
+   "lon": 12.4735,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Ottawa",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/ca.svg",
+  "iso2": "CA",
+  "iso3": "CAN",
+  "m49": "124",
+  "name": "Canada",
+  "pin": {
+   "kind": "label_point",
+   "lat": 60.3243,
+   "lon": -101.9107,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Northern America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Central African Rep."
+  ],
+  "capital": "Bangui",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/cf.svg",
+  "iso2": "CF",
+  "iso3": "CAF",
+  "m49": "140",
+  "name": "Central African Republic",
+  "pin": {
+   "kind": "label_point",
+   "lat": 6.9897,
+   "lon": 20.9069,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Chad"
+  ],
+  "capital": "N'Djamena",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/td.svg",
+  "iso2": "TD",
+  "iso3": "TCD",
+  "m49": "148",
+  "name": "Chad",
+  "pin": {
+   "kind": "label_point",
+   "lat": 15.143,
+   "lon": 18.645,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Chile"
+  ],
+  "capital": "Santiago",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/cl.svg",
+  "iso2": "CL",
+  "iso3": "CHL",
+  "m49": "152",
+  "name": "Chile",
+  "pin": {
+   "kind": "label_point",
+   "lat": -38.1518,
+   "lon": -72.3189,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "People's Republic of China"
+  ],
+  "capital": "Beijing",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/cn.svg",
+  "iso2": "CN",
+  "iso3": "CHN",
+  "m49": "156",
+  "name": "China",
+  "pin": {
+   "kind": "label_point",
+   "lat": 32.4982,
+   "lon": 106.3373,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Colombia"
+  ],
+  "capital": "Bogota",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/co.svg",
+  "iso2": "CO",
+  "iso3": "COL",
+  "m49": "170",
+  "name": "Colombia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 3.3731,
+   "lon": -73.1743,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Union of the Comoros"
+  ],
+  "capital": "Moroni",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/km.svg",
+  "iso2": "KM",
+  "iso3": "COM",
+  "m49": "174",
+  "name": "Comoros",
+  "pin": {
+   "kind": "label_point",
+   "lat": -11.7277,
+   "lon": 43.3181,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Congo, Rep.",
+   "Congo-Brazzaville",
+   "Republic of the Congo"
+  ],
+  "capital": "Brazzaville",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/cg.svg",
+  "iso2": "CG",
+  "iso3": "COG",
+  "m49": "178",
+  "name": "Congo",
+  "pin": {
+   "kind": "label_point",
+   "lat": 0.1423,
+   "lon": 15.9005,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Costa Rica"
+  ],
+  "capital": "San Jose",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/cr.svg",
+  "iso2": "CR",
+  "iso3": "CRI",
+  "m49": "188",
+  "name": "Costa Rica",
+  "pin": {
+   "kind": "label_point",
+   "lat": 10.0651,
+   "lon": -84.0779,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Central America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Cote d'Ivoire",
+   "Ivory Coast",
+   "Republic of Ivory Coast"
+  ],
+  "capital": "Yamoussoukro",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ci.svg",
+  "iso2": "CI",
+  "iso3": "CIV",
+  "m49": "384",
+  "name": "Côte d'Ivoire",
+  "pin": {
+   "kind": "label_point",
+   "lat": 7.4914,
+   "lon": -5.5686,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Croatia"
+  ],
+  "capital": "Zagreb",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/hr.svg",
+  "iso2": "HR",
+  "iso3": "HRV",
+  "m49": "191",
+  "name": "Croatia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 45.8058,
+   "lon": 16.3724,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Cuba"
+  ],
+  "capital": "Havana",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/cu.svg",
+  "iso2": "CU",
+  "iso3": "CUB",
+  "m49": "192",
+  "name": "Cuba",
+  "pin": {
+   "kind": "label_point",
+   "lat": 21.334,
+   "lon": -77.9759,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Cyprus"
+  ],
+  "capital": "Nicosia",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/cy.svg",
+  "iso2": "CY",
+  "iso3": "CYP",
+  "m49": "196",
+  "name": "Cyprus",
+  "pin": {
+   "kind": "label_point",
+   "lat": 34.9133,
+   "lon": 33.0842,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Czech Republic",
+   "Česko"
+  ],
+  "capital": "Prague",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/cz.svg",
+  "iso2": "CZ",
+  "iso3": "CZE",
+  "m49": "203",
+  "name": "Czechia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 49.8824,
+   "lon": 15.3776,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Dem. Rep. Korea",
+   "Democratic People's Republic of Korea",
+   "DPRK",
+   "Korea, Dem. People's Rep.",
+   "Korea, Dem. Rep."
+  ],
+  "capital": "Pyongyang",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/kp.svg",
+  "iso2": "KP",
+  "iso3": "PRK",
+  "m49": "408",
+  "name": "North Korea",
+  "pin": {
+   "kind": "label_point",
+   "lat": 39.8853,
+   "lon": 126.4445,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Congo, Dem. Rep.",
+   "Congo-Kinshasa",
+   "Dem. Rep. Congo",
+   "DR Congo",
+   "DRC"
+  ],
+  "capital": "Kinshasa",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/cd.svg",
+  "iso2": "CD",
+  "iso3": "COD",
+  "m49": "180",
+  "name": "Democratic Republic of the Congo",
+  "pin": {
+   "kind": "label_point",
+   "lat": -1.8582,
+   "lon": 23.4588,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Denmark"
+  ],
+  "capital": "Copenhagen",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/dk.svg",
+  "iso2": "DK",
+  "iso3": "DNK",
+  "m49": "208",
+  "name": "Denmark",
+  "pin": {
+   "kind": "label_point",
+   "lat": 55.967,
+   "lon": 9.0182,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Djibouti"
+  ],
+  "capital": "Djibouti",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/dj.svg",
+  "iso2": "DJ",
+  "iso3": "DJI",
+  "m49": "262",
+  "name": "Djibouti",
+  "pin": {
+   "kind": "label_point",
+   "lat": 11.9763,
+   "lon": 42.4988,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Commonwealth of Dominica"
+  ],
+  "capital": "Roseau",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/dm.svg",
+  "iso2": "DM",
+  "iso3": "DMA",
+  "m49": "212",
+  "name": "Dominica",
+  "pin": {
+   "kind": "label_point",
+   "lat": 15.4588,
+   "lon": -61.345,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Dominican Rep."
+  ],
+  "capital": "Santo Domingo",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/do.svg",
+  "iso2": "DO",
+  "iso3": "DOM",
+  "m49": "214",
+  "name": "Dominican Republic",
+  "pin": {
+   "kind": "label_point",
+   "lat": 19.1041,
+   "lon": -70.654,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Ecuador"
+  ],
+  "capital": "Quito",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/ec.svg",
+  "iso2": "EC",
+  "iso3": "ECU",
+  "m49": "218",
+  "name": "Ecuador",
+  "pin": {
+   "kind": "label_point",
+   "lat": -1.2591,
+   "lon": -78.1884,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Arab Republic of Egypt",
+   "Egypt, Arab Rep."
+  ],
+  "capital": "Cairo",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/eg.svg",
+  "iso2": "EG",
+  "iso3": "EGY",
+  "m49": "818",
+  "name": "Egypt",
+  "pin": {
+   "kind": "label_point",
+   "lat": 26.1862,
+   "lon": 29.4458,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of El Salvador"
+  ],
+  "capital": "San Salvador",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/sv.svg",
+  "iso2": "SV",
+  "iso3": "SLV",
+  "m49": "222",
+  "name": "El Salvador",
+  "pin": {
+   "kind": "label_point",
+   "lat": 13.6854,
+   "lon": -88.8901,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Central America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Eq. Guinea",
+   "Republic of Equatorial Guinea"
+  ],
+  "capital": "Malabo",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/gq.svg",
+  "iso2": "GQ",
+  "iso3": "GNQ",
+  "m49": "226",
+  "name": "Equatorial Guinea",
+  "pin": {
+   "kind": "label_point",
+   "lat": 2.333,
+   "lon": 8.9902,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "State of Eritrea"
+  ],
+  "capital": "Asmara",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/er.svg",
+  "iso2": "ER",
+  "iso3": "ERI",
+  "m49": "232",
+  "name": "Eritrea",
+  "pin": {
+   "kind": "label_point",
+   "lat": 15.7874,
+   "lon": 38.2856,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Estonia"
+  ],
+  "capital": "Tallinn",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/ee.svg",
+  "iso2": "EE",
+  "iso3": "EST",
+  "m49": "233",
+  "name": "Estonia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 58.7249,
+   "lon": 25.8671,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "eSwatini",
+   "Kingdom of eSwatini",
+   "Swaziland"
+  ],
+  "capital": "Mbabane",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/sz.svg",
+  "iso2": "SZ",
+  "iso3": "SWZ",
+  "m49": "748",
+  "name": "Eswatini",
+  "pin": {
+   "kind": "label_point",
+   "lat": -26.5337,
+   "lon": 31.4673,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Federal Democratic Republic of Ethiopia"
+  ],
+  "capital": "Addis Ababa",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/et.svg",
+  "iso2": "ET",
+  "iso3": "ETH",
+  "m49": "231",
+  "name": "Ethiopia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 8.0328,
+   "lon": 39.0886,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Fiji"
+  ],
+  "capital": "Suva",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/fj.svg",
+  "iso2": "FJ",
+  "iso3": "FJI",
+  "m49": "242",
+  "name": "Fiji",
+  "pin": {
+   "kind": "label_point",
+   "lat": -17.8261,
+   "lon": 177.9754,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Finland"
+  ],
+  "capital": "Helsinki",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/fi.svg",
+  "iso2": "FI",
+  "iso3": "FIN",
+  "m49": "246",
+  "name": "Finland",
+  "pin": {
+   "kind": "label_point",
+   "lat": 63.2524,
+   "lon": 27.2764,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "French Republic"
+  ],
+  "capital": "Paris",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/fr.svg",
+  "iso2": "FR",
+  "iso3": "FRA",
+  "m49": "250",
+  "name": "France",
+  "pin": {
+   "kind": "label_point",
+   "lat": 46.6961,
+   "lon": 2.5523,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Gabonese Republic"
+  ],
+  "capital": "Libreville",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ga.svg",
+  "iso2": "GA",
+  "iso3": "GAB",
+  "m49": "266",
+  "name": "Gabon",
+  "pin": {
+   "kind": "label_point",
+   "lat": -0.4377,
+   "lon": 11.8359,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Gambia, The",
+   "Republic of the Gambia",
+   "The Gambia"
+  ],
+  "capital": "Banjul",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/gm.svg",
+  "iso2": "GM",
+  "iso3": "GMB",
+  "m49": "270",
+  "name": "Gambia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 13.6417,
+   "lon": -14.9983,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Tbilisi",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/ge.svg",
+  "iso2": "GE",
+  "iso3": "GEO",
+  "m49": "268",
+  "name": "Georgia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 41.8701,
+   "lon": 43.7357,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Federal Republic of Germany"
+  ],
+  "capital": "Berlin",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/de.svg",
+  "iso2": "DE",
+  "iso3": "DEU",
+  "m49": "276",
+  "name": "Germany",
+  "pin": {
+   "kind": "label_point",
+   "lat": 50.9617,
+   "lon": 9.6783,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Ghana"
+  ],
+  "capital": "Accra",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/gh.svg",
+  "iso2": "GH",
+  "iso3": "GHA",
+  "m49": "288",
+  "name": "Ghana",
+  "pin": {
+   "kind": "label_point",
+   "lat": 7.7176,
+   "lon": -1.0369,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Hellenic Republic"
+  ],
+  "capital": "Athens",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/gr.svg",
+  "iso2": "GR",
+  "iso3": "GRC",
+  "m49": "300",
+  "name": "Greece",
+  "pin": {
+   "kind": "label_point",
+   "lat": 39.4928,
+   "lon": 21.7257,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Saint George's",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/gd.svg",
+  "iso2": "GD",
+  "iso3": "GRD",
+  "m49": "308",
+  "name": "Grenada",
+  "pin": {
+   "kind": "label_point",
+   "lat": 12.1132,
+   "lon": -61.6805,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Guatemala"
+  ],
+  "capital": "Guatemala City",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/gt.svg",
+  "iso2": "GT",
+  "iso3": "GTM",
+  "m49": "320",
+  "name": "Guatemala",
+  "pin": {
+   "kind": "label_point",
+   "lat": 14.9821,
+   "lon": -90.4971,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Central America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Guinea"
+  ],
+  "capital": "Conakry",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/gn.svg",
+  "iso2": "GN",
+  "iso3": "GIN",
+  "m49": "324",
+  "name": "Guinea",
+  "pin": {
+   "kind": "label_point",
+   "lat": 10.6185,
+   "lon": -10.0164,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Guinea-Bissau"
+  ],
+  "capital": "Bissau",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/gw.svg",
+  "iso2": "GW",
+  "iso3": "GNB",
+  "m49": "624",
+  "name": "Guinea-Bissau",
+  "pin": {
+   "kind": "label_point",
+   "lat": 12.1637,
+   "lon": -14.5241,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Co-operative Republic of Guyana"
+  ],
+  "capital": "Georgetown",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/gy.svg",
+  "iso2": "GY",
+  "iso3": "GUY",
+  "m49": "328",
+  "name": "Guyana",
+  "pin": {
+   "kind": "label_point",
+   "lat": 5.1243,
+   "lon": -58.9426,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Haiti"
+  ],
+  "capital": "Port-au-Prince",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/ht.svg",
+  "iso2": "HT",
+  "iso3": "HTI",
+  "m49": "332",
+  "name": "Haiti",
+  "pin": {
+   "kind": "label_point",
+   "lat": 19.2638,
+   "lon": -72.2241,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Honduras"
+  ],
+  "capital": "Tegucigalpa",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/hn.svg",
+  "iso2": "HN",
+  "iso3": "HND",
+  "m49": "340",
+  "name": "Honduras",
+  "pin": {
+   "kind": "label_point",
+   "lat": 14.7948,
+   "lon": -86.8876,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Central America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Hungary"
+  ],
+  "capital": "Budapest",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/hu.svg",
+  "iso2": "HU",
+  "iso3": "HUN",
+  "m49": "348",
+  "name": "Hungary",
+  "pin": {
+   "kind": "label_point",
+   "lat": 47.0868,
+   "lon": 19.4479,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Iceland"
+  ],
+  "capital": "Reykjavik",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/is.svg",
+  "iso2": "IS",
+  "iso3": "ISL",
+  "m49": "352",
+  "name": "Iceland",
+  "pin": {
+   "kind": "label_point",
+   "lat": 64.7793,
+   "lon": -18.6737,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of India"
+  ],
+  "capital": "New Delhi",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/in.svg",
+  "iso2": "IN",
+  "iso3": "IND",
+  "m49": "356",
+  "name": "India",
+  "pin": {
+   "kind": "label_point",
+   "lat": 22.6869,
+   "lon": 79.3581,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Indonesia"
+  ],
+  "capital": "Jakarta",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/id.svg",
+  "iso2": "ID",
+  "iso3": "IDN",
+  "m49": "360",
+  "name": "Indonesia",
+  "pin": {
+   "kind": "label_point",
+   "lat": -0.9544,
+   "lon": 101.8929,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Iran, Islamic Rep.",
+   "Islamic Republic of Iran"
+  ],
+  "capital": "Tehran",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/ir.svg",
+  "iso2": "IR",
+  "iso3": "IRN",
+  "m49": "364",
+  "name": "Iran",
+  "pin": {
+   "kind": "label_point",
+   "lat": 32.1662,
+   "lon": 54.9315,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Iraq"
+  ],
+  "capital": "Baghdad",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/iq.svg",
+  "iso2": "IQ",
+  "iso3": "IRQ",
+  "m49": "368",
+  "name": "Iraq",
+  "pin": {
+   "kind": "label_point",
+   "lat": 33.094,
+   "lon": 43.2618,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Dublin",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/ie.svg",
+  "iso2": "IE",
+  "iso3": "IRL",
+  "m49": "372",
+  "name": "Ireland",
+  "pin": {
+   "kind": "label_point",
+   "lat": 53.0787,
+   "lon": -7.7986,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "State of Israel"
+  ],
+  "capital": null,
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/il.svg",
+  "iso2": "IL",
+  "iso3": "ISR",
+  "m49": "376",
+  "name": "Israel",
+  "pin": {
+   "kind": "label_point",
+   "lat": 30.9111,
+   "lon": 34.8479,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Italian Republic"
+  ],
+  "capital": "Rome",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/it.svg",
+  "iso2": "IT",
+  "iso3": "ITA",
+  "m49": "380",
+  "name": "Italy",
+  "pin": {
+   "kind": "label_point",
+   "lat": 44.7325,
+   "lon": 11.0769,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Kingston",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/jm.svg",
+  "iso2": "JM",
+  "iso3": "JAM",
+  "m49": "388",
+  "name": "Jamaica",
+  "pin": {
+   "kind": "label_point",
+   "lat": 18.1371,
+   "lon": -77.3188,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Tokyo",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/jp.svg",
+  "iso2": "JP",
+  "iso3": "JPN",
+  "m49": "392",
+  "name": "Japan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 36.1425,
+   "lon": 138.4422,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Hashemite Kingdom of Jordan"
+  ],
+  "capital": "Amman",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/jo.svg",
+  "iso2": "JO",
+  "iso3": "JOR",
+  "m49": "400",
+  "name": "Jordan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 30.805,
+   "lon": 36.376,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Kazakhstan"
+  ],
+  "capital": "Astana",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/kz.svg",
+  "iso2": "KZ",
+  "iso3": "KAZ",
+  "m49": "398",
+  "name": "Kazakhstan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 49.0541,
+   "lon": 68.6855,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Kenya"
+  ],
+  "capital": "Nairobi",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ke.svg",
+  "iso2": "KE",
+  "iso3": "KEN",
+  "m49": "404",
+  "name": "Kenya",
+  "pin": {
+   "kind": "label_point",
+   "lat": 0.549,
+   "lon": 37.9076,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Kiribati"
+  ],
+  "capital": "Tarawa",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/ki.svg",
+  "iso2": "KI",
+  "iso3": "KIR",
+  "m49": "296",
+  "name": "Kiribati",
+  "pin": {
+   "kind": "label_point",
+   "lat": 1.8204,
+   "lon": -157.3846,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "State of Kuwait"
+  ],
+  "capital": "Kuwait City",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/kw.svg",
+  "iso2": "KW",
+  "iso3": "KWT",
+  "m49": "414",
+  "name": "Kuwait",
+  "pin": {
+   "kind": "label_point",
+   "lat": 29.4136,
+   "lon": 47.314,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kyrgyz Republic"
+  ],
+  "capital": "Bishkek",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/kg.svg",
+  "iso2": "KG",
+  "iso3": "KGZ",
+  "m49": "417",
+  "name": "Kyrgyzstan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 41.6685,
+   "lon": 74.5326,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Lao PDR",
+   "Lao People's Democratic Republic"
+  ],
+  "capital": "Vientiane",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/la.svg",
+  "iso2": "LA",
+  "iso3": "LAO",
+  "m49": "418",
+  "name": "Laos",
+  "pin": {
+   "kind": "label_point",
+   "lat": 19.4318,
+   "lon": 102.5339,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Latvia"
+  ],
+  "capital": "Riga",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/lv.svg",
+  "iso2": "LV",
+  "iso3": "LVA",
+  "m49": "428",
+  "name": "Latvia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 57.0669,
+   "lon": 25.4587,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Lebanese Republic"
+  ],
+  "capital": "Beirut",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/lb.svg",
+  "iso2": "LB",
+  "iso3": "LBN",
+  "m49": "422",
+  "name": "Lebanon",
+  "pin": {
+   "kind": "label_point",
+   "lat": 34.1334,
+   "lon": 35.9929,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Lesotho"
+  ],
+  "capital": "Maseru",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ls.svg",
+  "iso2": "LS",
+  "iso3": "LSO",
+  "m49": "426",
+  "name": "Lesotho",
+  "pin": {
+   "kind": "label_point",
+   "lat": -29.4802,
+   "lon": 28.2466,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Liberia"
+  ],
+  "capital": "Monrovia",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/lr.svg",
+  "iso2": "LR",
+  "iso3": "LBR",
+  "m49": "430",
+  "name": "Liberia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 6.4472,
+   "lon": -9.4604,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Tripoli",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ly.svg",
+  "iso2": "LY",
+  "iso3": "LBY",
+  "m49": "434",
+  "name": "Libya",
+  "pin": {
+   "kind": "label_point",
+   "lat": 26.6389,
+   "lon": 18.011,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Principality of Liechtenstein"
+  ],
+  "capital": "Vaduz",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/li.svg",
+  "iso2": "LI",
+  "iso3": "LIE",
+  "m49": "438",
+  "name": "Liechtenstein",
+  "pin": {
+   "kind": "label_point",
+   "lat": 47.1114,
+   "lon": 9.5594,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": null,
+   "power": null
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Lithuania"
+  ],
+  "capital": "Vilnius",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/lt.svg",
+  "iso2": "LT",
+  "iso3": "LTU",
+  "m49": "440",
+  "name": "Lithuania",
+  "pin": {
+   "kind": "label_point",
+   "lat": 55.1037,
+   "lon": 24.0899,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Grand Duchy of Luxembourg"
+  ],
+  "capital": "Luxembourg",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/lu.svg",
+  "iso2": "LU",
+  "iso3": "LUX",
+  "m49": "442",
+  "name": "Luxembourg",
+  "pin": {
+   "kind": "label_point",
+   "lat": 49.7337,
+   "lon": 6.0776,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Madagascar"
+  ],
+  "capital": "Antananarivo",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/mg.svg",
+  "iso2": "MG",
+  "iso3": "MDG",
+  "m49": "450",
+  "name": "Madagascar",
+  "pin": {
+   "kind": "label_point",
+   "lat": -18.6283,
+   "lon": 46.7042,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Malawi"
+  ],
+  "capital": "Lilongwe",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/mw.svg",
+  "iso2": "MW",
+  "iso3": "MWI",
+  "m49": "454",
+  "name": "Malawi",
+  "pin": {
+   "kind": "label_point",
+   "lat": -13.3867,
+   "lon": 33.6081,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Kuala Lumpur",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/my.svg",
+  "iso2": "MY",
+  "iso3": "MYS",
+  "m49": "458",
+  "name": "Malaysia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 2.5287,
+   "lon": 113.8371,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Maldives"
+  ],
+  "capital": "Male",
+  "continent": "Seven seas (open ocean)",
+  "flag_icon": "flag-icons/4x3/mv.svg",
+  "iso2": "MV",
+  "iso3": "MDV",
+  "m49": "462",
+  "name": "Maldives",
+  "pin": {
+   "kind": "label_point",
+   "lat": 4.1744,
+   "lon": 73.5076,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Mali"
+  ],
+  "capital": "Bamako",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ml.svg",
+  "iso2": "ML",
+  "iso3": "MLI",
+  "m49": "466",
+  "name": "Mali",
+  "pin": {
+   "kind": "label_point",
+   "lat": 18.6927,
+   "lon": -2.0385,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Malta"
+  ],
+  "capital": "Valletta",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/mt.svg",
+  "iso2": "MT",
+  "iso3": "MLT",
+  "m49": "470",
+  "name": "Malta",
+  "pin": {
+   "kind": "label_point",
+   "lat": 35.8929,
+   "lon": 14.433,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Marshall Is.",
+   "Republic of the Marshall Islands"
+  ],
+  "capital": "Majuro",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/mh.svg",
+  "iso2": "MH",
+  "iso3": "MHL",
+  "m49": "584",
+  "name": "Marshall Islands",
+  "pin": {
+   "kind": "label_point",
+   "lat": 7.0826,
+   "lon": 171.1936,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": null
+  },
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Islamic Republic of Mauritania"
+  ],
+  "capital": "Nouakchott",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/mr.svg",
+  "iso2": "MR",
+  "iso3": "MRT",
+  "m49": "478",
+  "name": "Mauritania",
+  "pin": {
+   "kind": "label_point",
+   "lat": 19.5871,
+   "lon": -9.7403,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Mauritius"
+  ],
+  "capital": "Port Louis",
+  "continent": "Seven seas (open ocean)",
+  "flag_icon": "flag-icons/4x3/mu.svg",
+  "iso2": "MU",
+  "iso3": "MUS",
+  "m49": "480",
+  "name": "Mauritius",
+  "pin": {
+   "kind": "label_point",
+   "lat": -20.2995,
+   "lon": 57.5658,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "United Mexican States"
+  ],
+  "capital": "Mexico City",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/mx.svg",
+  "iso2": "MX",
+  "iso3": "MEX",
+  "m49": "484",
+  "name": "Mexico",
+  "pin": {
+   "kind": "label_point",
+   "lat": 23.92,
+   "lon": -102.2894,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Central America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Federated States of Micronesia",
+   "Micronesia, Fed. Sts.",
+   "Micronesia, Federated States of"
+  ],
+  "capital": "Palikir",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/fm.svg",
+  "iso2": "FM",
+  "iso3": "FSM",
+  "m49": "583",
+  "name": "Micronesia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 6.8876,
+   "lon": 158.234,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": null
+  },
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Principality of Monaco"
+  ],
+  "capital": "Monaco",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/mc.svg",
+  "iso2": "MC",
+  "iso3": "MCO",
+  "m49": "492",
+  "name": "Monaco",
+  "pin": {
+   "kind": "label_point",
+   "lat": 43.7397,
+   "lon": 7.3983,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": null,
+   "power": null
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Ulaanbaatar",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/mn.svg",
+  "iso2": "MN",
+  "iso3": "MNG",
+  "m49": "496",
+  "name": "Mongolia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 45.9975,
+   "lon": 104.1504,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Podgorica",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/me.svg",
+  "iso2": "ME",
+  "iso3": "MNE",
+  "m49": "499",
+  "name": "Montenegro",
+  "pin": {
+   "kind": "label_point",
+   "lat": 42.8031,
+   "lon": 19.1437,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Morocco"
+  ],
+  "capital": "Rabat",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ma.svg",
+  "iso2": "MA",
+  "iso3": "MAR",
+  "m49": "504",
+  "name": "Morocco",
+  "pin": {
+   "kind": "label_point",
+   "lat": 31.6507,
+   "lon": -7.1873,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Mozambique"
+  ],
+  "capital": "Maputo",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/mz.svg",
+  "iso2": "MZ",
+  "iso3": "MOZ",
+  "m49": "508",
+  "name": "Mozambique",
+  "pin": {
+   "kind": "label_point",
+   "lat": -13.9432,
+   "lon": 37.8379,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Burma",
+   "Republic of the Union of Myanmar"
+  ],
+  "capital": "Naypyidaw",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/mm.svg",
+  "iso2": "MM",
+  "iso3": "MMR",
+  "m49": "104",
+  "name": "Myanmar",
+  "pin": {
+   "kind": "label_point",
+   "lat": 21.5739,
+   "lon": 95.8045,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Namibia"
+  ],
+  "capital": "Windhoek",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/na.svg",
+  "iso2": "NA",
+  "iso3": "NAM",
+  "m49": "516",
+  "name": "Namibia",
+  "pin": {
+   "kind": "label_point",
+   "lat": -20.5753,
+   "lon": 17.1082,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Naoero",
+   "Republic of Nauru"
+  ],
+  "capital": "Yaren District",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/nr.svg",
+  "iso2": "NR",
+  "iso3": "NRU",
+  "m49": "520",
+  "name": "Nauru",
+  "pin": {
+   "kind": "label_point",
+   "lat": -0.5203,
+   "lon": 166.9326,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Kathmandu",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/np.svg",
+  "iso2": "NP",
+  "iso3": "NPL",
+  "m49": "524",
+  "name": "Nepal",
+  "pin": {
+   "kind": "label_point",
+   "lat": 28.2979,
+   "lon": 83.6399,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Holland",
+   "Kingdom of the Netherlands"
+  ],
+  "capital": "Amsterdam",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/nl.svg",
+  "iso2": "NL",
+  "iso3": "NLD",
+  "m49": "528",
+  "name": "Netherlands",
+  "pin": {
+   "kind": "label_point",
+   "lat": 52.4222,
+   "lon": 5.6114,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Wellington",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/nz.svg",
+  "iso2": "NZ",
+  "iso3": "NZL",
+  "m49": "554",
+  "name": "New Zealand",
+  "pin": {
+   "kind": "label_point",
+   "lat": -39.759,
+   "lon": 172.787,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Nicaragua"
+  ],
+  "capital": "Managua",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/ni.svg",
+  "iso2": "NI",
+  "iso3": "NIC",
+  "m49": "558",
+  "name": "Nicaragua",
+  "pin": {
+   "kind": "label_point",
+   "lat": 12.6707,
+   "lon": -85.0693,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Central America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Niger"
+  ],
+  "capital": "Niamey",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ne.svg",
+  "iso2": "NE",
+  "iso3": "NER",
+  "m49": "562",
+  "name": "Niger",
+  "pin": {
+   "kind": "label_point",
+   "lat": 17.4462,
+   "lon": 9.5044,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Federal Republic of Nigeria"
+  ],
+  "capital": "Abuja",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ng.svg",
+  "iso2": "NG",
+  "iso3": "NGA",
+  "m49": "566",
+  "name": "Nigeria",
+  "pin": {
+   "kind": "label_point",
+   "lat": 9.4398,
+   "lon": 7.5032,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Macedonia",
+   "Republic of North Macedonia"
+  ],
+  "capital": "Skopje",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/mk.svg",
+  "iso2": "MK",
+  "iso3": "MKD",
+  "m49": "807",
+  "name": "North Macedonia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 41.5582,
+   "lon": 21.5558,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Norway"
+  ],
+  "capital": "Oslo",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/no.svg",
+  "iso2": "NO",
+  "iso3": "NOR",
+  "m49": "578",
+  "name": "Norway",
+  "pin": {
+   "kind": "label_point",
+   "lat": 61.3571,
+   "lon": 9.68,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Sultanate of Oman"
+  ],
+  "capital": "Muscat",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/om.svg",
+  "iso2": "OM",
+  "iso3": "OMN",
+  "m49": "512",
+  "name": "Oman",
+  "pin": {
+   "kind": "label_point",
+   "lat": 22.1204,
+   "lon": 57.3366,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Islamic Republic of Pakistan"
+  ],
+  "capital": "Islamabad",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/pk.svg",
+  "iso2": "PK",
+  "iso3": "PAK",
+  "m49": "586",
+  "name": "Pakistan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 29.3284,
+   "lon": 68.5456,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Palau"
+  ],
+  "capital": "Koror",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/pw.svg",
+  "iso2": "PW",
+  "iso3": "PLW",
+  "m49": "585",
+  "name": "Palau",
+  "pin": {
+   "kind": "label_point",
+   "lat": 7.5183,
+   "lon": 134.5802,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": null
+  },
+  "region": "Oceania",
+  "subregion": "Micronesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Panama"
+  ],
+  "capital": "Panama City",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/pa.svg",
+  "iso2": "PA",
+  "iso3": "PAN",
+  "m49": "591",
+  "name": "Panama",
+  "pin": {
+   "kind": "label_point",
+   "lat": 8.722,
+   "lon": -80.3521,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Central America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Independent State of Papua New Guinea"
+  ],
+  "capital": "Port Moresby",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/pg.svg",
+  "iso2": "PG",
+  "iso3": "PNG",
+  "m49": "598",
+  "name": "Papua New Guinea",
+  "pin": {
+   "kind": "label_point",
+   "lat": -5.6953,
+   "lon": 143.9102,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Paraguay"
+  ],
+  "capital": "Asuncion",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/py.svg",
+  "iso2": "PY",
+  "iso3": "PRY",
+  "m49": "600",
+  "name": "Paraguay",
+  "pin": {
+   "kind": "label_point",
+   "lat": -21.6745,
+   "lon": -60.1464,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Peru"
+  ],
+  "capital": "Lima",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/pe.svg",
+  "iso2": "PE",
+  "iso3": "PER",
+  "m49": "604",
+  "name": "Peru",
+  "pin": {
+   "kind": "label_point",
+   "lat": -12.9767,
+   "lon": -72.9002,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of the Philippines"
+  ],
+  "capital": "Manila",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/ph.svg",
+  "iso2": "PH",
+  "iso3": "PHL",
+  "m49": "608",
+  "name": "Philippines",
+  "pin": {
+   "kind": "label_point",
+   "lat": 11.198,
+   "lon": 122.465,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Poland"
+  ],
+  "capital": "Warsaw",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/pl.svg",
+  "iso2": "PL",
+  "iso3": "POL",
+  "m49": "616",
+  "name": "Poland",
+  "pin": {
+   "kind": "label_point",
+   "lat": 51.9903,
+   "lon": 19.4905,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Portuguese Republic"
+  ],
+  "capital": "Lisbon",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/pt.svg",
+  "iso2": "PT",
+  "iso3": "PRT",
+  "m49": "620",
+  "name": "Portugal",
+  "pin": {
+   "kind": "label_point",
+   "lat": 39.6067,
+   "lon": -8.2718,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "State of Qatar"
+  ],
+  "capital": "Doha",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/qa.svg",
+  "iso2": "QA",
+  "iso3": "QAT",
+  "m49": "634",
+  "name": "Qatar",
+  "pin": {
+   "kind": "label_point",
+   "lat": 25.2374,
+   "lon": 51.1435,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Korea",
+   "Korea, Rep.",
+   "Republic of Korea"
+  ],
+  "capital": "Seoul",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/kr.svg",
+  "iso2": "KR",
+  "iso3": "KOR",
+  "m49": "410",
+  "name": "South Korea",
+  "pin": {
+   "kind": "label_point",
+   "lat": 36.3849,
+   "lon": 128.1295,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Moldova"
+  ],
+  "capital": "Chisinau",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/md.svg",
+  "iso2": "MD",
+  "iso3": "MDA",
+  "m49": "498",
+  "name": "Moldova",
+  "pin": {
+   "kind": "label_point",
+   "lat": 47.435,
+   "lon": 28.4879,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Bucharest",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/ro.svg",
+  "iso2": "RO",
+  "iso3": "ROU",
+  "m49": "642",
+  "name": "Romania",
+  "pin": {
+   "kind": "label_point",
+   "lat": 45.7332,
+   "lon": 24.9726,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Russian Federation"
+  ],
+  "capital": "Moscow",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/ru.svg",
+  "iso2": "RU",
+  "iso3": "RUS",
+  "m49": "643",
+  "name": "Russia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 58.2494,
+   "lon": 44.6865,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Rwanda"
+  ],
+  "capital": "Kigali",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/rw.svg",
+  "iso2": "RW",
+  "iso3": "RWA",
+  "m49": "646",
+  "name": "Rwanda",
+  "pin": {
+   "kind": "label_point",
+   "lat": -1.8972,
+   "lon": 30.1039,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Federation of Saint Kitts and Nevis",
+   "St. Kitts and Nevis"
+  ],
+  "capital": "Basseterre",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/kn.svg",
+  "iso2": "KN",
+  "iso3": "KNA",
+  "m49": "659",
+  "name": "Saint Kitts and Nevis",
+  "pin": {
+   "kind": "label_point",
+   "lat": 17.3366,
+   "lon": -62.758,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "St. Lucia"
+  ],
+  "capital": "Castries",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/lc.svg",
+  "iso2": "LC",
+  "iso3": "LCA",
+  "m49": "662",
+  "name": "Saint Lucia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 13.8924,
+   "lon": -60.9801,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "St. Vin. and Gren.",
+   "St. Vincent and the Grenadines"
+  ],
+  "capital": "Kingstown",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/vc.svg",
+  "iso2": "VC",
+  "iso3": "VCT",
+  "m49": "670",
+  "name": "Saint Vincent and the Grenadines",
+  "pin": {
+   "kind": "label_point",
+   "lat": 13.0879,
+   "lon": -61.3359,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Independent State of Samoa"
+  ],
+  "capital": "Apia",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/ws.svg",
+  "iso2": "WS",
+  "iso3": "WSM",
+  "m49": "882",
+  "name": "Samoa",
+  "pin": {
+   "kind": "label_point",
+   "lat": -13.6391,
+   "lon": -172.4382,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of San Marino"
+  ],
+  "capital": "San Marino",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/sm.svg",
+  "iso2": "SM",
+  "iso3": "SMR",
+  "m49": "674",
+  "name": "San Marino",
+  "pin": {
+   "kind": "label_point",
+   "lat": 43.9339,
+   "lon": 12.4412,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": null
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Democratic Republic of São Tomé and Principe",
+   "São Tomé and Principe",
+   "São Tomé and Príncipe"
+  ],
+  "capital": "Sao Tome",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/st.svg",
+  "iso2": "ST",
+  "iso3": "STP",
+  "m49": "678",
+  "name": "Sao Tome and Principe",
+  "pin": {
+   "kind": "label_point",
+   "lat": 0.9709,
+   "lon": 7.021,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Middle Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Saudi Arabia"
+  ],
+  "capital": "Riyadh",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/sa.svg",
+  "iso2": "SA",
+  "iso3": "SAU",
+  "m49": "682",
+  "name": "Saudi Arabia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 23.8069,
+   "lon": 44.6996,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Senegal"
+  ],
+  "capital": "Dakar",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/sn.svg",
+  "iso2": "SN",
+  "iso3": "SEN",
+  "m49": "686",
+  "name": "Senegal",
+  "pin": {
+   "kind": "label_point",
+   "lat": 15.1381,
+   "lon": -14.7786,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Serbia"
+  ],
+  "capital": "Belgrade",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/rs.svg",
+  "iso2": "RS",
+  "iso3": "SRB",
+  "m49": "688",
+  "name": "Serbia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 44.1899,
+   "lon": 20.788,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Seychelles"
+  ],
+  "capital": "Victoria",
+  "continent": "Seven seas (open ocean)",
+  "flag_icon": "flag-icons/4x3/sc.svg",
+  "iso2": "SC",
+  "iso3": "SYC",
+  "m49": "690",
+  "name": "Seychelles",
+  "pin": {
+   "kind": "label_point",
+   "lat": -4.6767,
+   "lon": 55.4802,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Sierra Leone"
+  ],
+  "capital": "Freetown",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/sl.svg",
+  "iso2": "SL",
+  "iso3": "SLE",
+  "m49": "694",
+  "name": "Sierra Leone",
+  "pin": {
+   "kind": "label_point",
+   "lat": 8.6174,
+   "lon": -11.7637,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Singapore"
+  ],
+  "capital": "Singapore",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/sg.svg",
+  "iso2": "SG",
+  "iso3": "SGP",
+  "m49": "702",
+  "name": "Singapore",
+  "pin": {
+   "kind": "label_point",
+   "lat": 1.3666,
+   "lon": 103.8169,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Slovak Republic"
+  ],
+  "capital": "Bratislava",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/sk.svg",
+  "iso2": "SK",
+  "iso3": "SVK",
+  "m49": "703",
+  "name": "Slovakia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 48.734,
+   "lon": 19.0499,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Slovenia"
+  ],
+  "capital": "Ljubljana",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/si.svg",
+  "iso2": "SI",
+  "iso3": "SVN",
+  "m49": "705",
+  "name": "Slovenia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 46.0608,
+   "lon": 14.9153,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Solomon Is."
+  ],
+  "capital": "Honiara",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/sb.svg",
+  "iso2": "SB",
+  "iso3": "SLB",
+  "m49": "090",
+  "name": "Solomon Islands",
+  "pin": {
+   "kind": "label_point",
+   "lat": -8.0295,
+   "lon": 159.1705,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Federal Republic of Somalia",
+   "Somalia, Fed. Rep."
+  ],
+  "capital": "Mogadishu",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/so.svg",
+  "iso2": "SO",
+  "iso3": "SOM",
+  "m49": "706",
+  "name": "Somalia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 3.5689,
+   "lon": 45.1924,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of South Africa"
+  ],
+  "capital": "Pretoria",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/za.svg",
+  "iso2": "ZA",
+  "iso3": "ZAF",
+  "m49": "710",
+  "name": "South Africa",
+  "pin": {
+   "kind": "label_point",
+   "lat": -29.7088,
+   "lon": 23.6657,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Southern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of South Sudan",
+   "S. Sudan"
+  ],
+  "capital": "Juba",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ss.svg",
+  "iso2": "SS",
+  "iso3": "SSD",
+  "m49": "728",
+  "name": "South Sudan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 7.2305,
+   "lon": 30.3902,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Spain"
+  ],
+  "capital": "Madrid",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/es.svg",
+  "iso2": "ES",
+  "iso3": "ESP",
+  "m49": "724",
+  "name": "Spain",
+  "pin": {
+   "kind": "label_point",
+   "lat": 40.091,
+   "lon": -3.4647,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Democratic Socialist Republic of Sri Lanka"
+  ],
+  "capital": "Colombo",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/lk.svg",
+  "iso2": "LK",
+  "iso3": "LKA",
+  "m49": "144",
+  "name": "Sri Lanka",
+  "pin": {
+   "kind": "label_point",
+   "lat": 7.5811,
+   "lon": 80.7048,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Southern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of the Sudan"
+  ],
+  "capital": "Khartoum",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/sd.svg",
+  "iso2": "SD",
+  "iso3": "SDN",
+  "m49": "729",
+  "name": "Sudan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 16.3307,
+   "lon": 29.2607,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Suriname"
+  ],
+  "capital": "Paramaribo",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/sr.svg",
+  "iso2": "SR",
+  "iso3": "SUR",
+  "m49": "740",
+  "name": "Suriname",
+  "pin": {
+   "kind": "label_point",
+   "lat": 4.144,
+   "lon": -55.9109,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Sweden"
+  ],
+  "capital": "Stockholm",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/se.svg",
+  "iso2": "SE",
+  "iso3": "SWE",
+  "m49": "752",
+  "name": "Sweden",
+  "pin": {
+   "kind": "label_point",
+   "lat": 65.8592,
+   "lon": 19.0171,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Swiss Confederation"
+  ],
+  "capital": "Bern",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/ch.svg",
+  "iso2": "CH",
+  "iso3": "CHE",
+  "m49": "756",
+  "name": "Switzerland",
+  "pin": {
+   "kind": "label_point",
+   "lat": 46.7191,
+   "lon": 7.464,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Western Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Syrian Arab Republic"
+  ],
+  "capital": "Damascus",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/sy.svg",
+  "iso2": "SY",
+  "iso3": "SYR",
+  "m49": "760",
+  "name": "Syria",
+  "pin": {
+   "kind": "label_point",
+   "lat": 35.0066,
+   "lon": 38.2778,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Tajikistan"
+  ],
+  "capital": "Dushanbe",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/tj.svg",
+  "iso2": "TJ",
+  "iso3": "TJK",
+  "m49": "762",
+  "name": "Tajikistan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 38.1998,
+   "lon": 72.5873,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Thailand"
+  ],
+  "capital": "Bangkok",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/th.svg",
+  "iso2": "TH",
+  "iso3": "THA",
+  "m49": "764",
+  "name": "Thailand",
+  "pin": {
+   "kind": "label_point",
+   "lat": 15.4597,
+   "lon": 101.0732,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Democratic Republic of Timor-Leste",
+   "East Timor"
+  ],
+  "capital": "Dili",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/tl.svg",
+  "iso2": "TL",
+  "iso3": "TLS",
+  "m49": "626",
+  "name": "Timor-Leste",
+  "pin": {
+   "kind": "label_point",
+   "lat": -8.8037,
+   "lon": 125.8547,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": null
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Togolese Republic"
+  ],
+  "capital": "Lome",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/tg.svg",
+  "iso2": "TG",
+  "iso3": "TGO",
+  "m49": "768",
+  "name": "Togo",
+  "pin": {
+   "kind": "label_point",
+   "lat": 8.8072,
+   "lon": 1.0581,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Western Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Kingdom of Tonga"
+  ],
+  "capital": "Nuku'alofa",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/to.svg",
+  "iso2": "TO",
+  "iso3": "TON",
+  "m49": "776",
+  "name": "Tonga",
+  "pin": {
+   "kind": "label_point",
+   "lat": -21.21,
+   "lon": -175.163,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Trinidad and Tobago"
+  ],
+  "capital": "Port-of-Spain",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/tt.svg",
+  "iso2": "TT",
+  "iso3": "TTO",
+  "m49": "780",
+  "name": "Trinidad and Tobago",
+  "pin": {
+   "kind": "label_point",
+   "lat": 10.9989,
+   "lon": -60.9184,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Caribbean",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Tunisia"
+  ],
+  "capital": "Tunis",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/tn.svg",
+  "iso2": "TN",
+  "iso3": "TUN",
+  "m49": "788",
+  "name": "Tunisia",
+  "pin": {
+   "kind": "label_point",
+   "lat": 33.6873,
+   "lon": 9.0079,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Northern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Turkey",
+   "Turkey",
+   "Turkiye"
+  ],
+  "capital": "Ankara",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/tr.svg",
+  "iso2": "TR",
+  "iso3": "TUR",
+  "m49": "792",
+  "name": "Türkiye",
+  "pin": {
+   "kind": "label_point",
+   "lat": 39.3454,
+   "lon": 34.5083,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Ashgabat",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/tm.svg",
+  "iso2": "TM",
+  "iso3": "TKM",
+  "m49": "795",
+  "name": "Turkmenistan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 39.8552,
+   "lon": 58.6766,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Funafuti",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/tv.svg",
+  "iso2": "TV",
+  "iso3": "TUV",
+  "m49": "798",
+  "name": "Tuvalu",
+  "pin": {
+   "kind": "label_point",
+   "lat": -8.5137,
+   "lon": 179.2096,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": null
+  },
+  "region": "Oceania",
+  "subregion": "Polynesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Uganda"
+  ],
+  "capital": "Kampala",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/ug.svg",
+  "iso2": "UG",
+  "iso3": "UGA",
+  "m49": "800",
+  "name": "Uganda",
+  "pin": {
+   "kind": "label_point",
+   "lat": 1.9726,
+   "lon": 32.9486,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [],
+  "capital": "Kiev",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/ua.svg",
+  "iso2": "UA",
+  "iso3": "UKR",
+  "m49": "804",
+  "name": "Ukraine",
+  "pin": {
+   "kind": "label_point",
+   "lat": 49.7247,
+   "lon": 32.1409,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Eastern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "UAE"
+  ],
+  "capital": "Abu Dhabi",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/ae.svg",
+  "iso2": "AE",
+  "iso3": "ARE",
+  "m49": "784",
+  "name": "United Arab Emirates",
+  "pin": {
+   "kind": "label_point",
+   "lat": 23.4663,
+   "lon": 54.5473,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Britain",
+   "Great Britain",
+   "UK",
+   "United Kingdom of Great Britain and Northern Ireland"
+  ],
+  "capital": "London",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/gb.svg",
+  "iso2": "GB",
+  "iso3": "GBR",
+  "m49": "826",
+  "name": "United Kingdom",
+  "pin": {
+   "kind": "label_point",
+   "lat": 54.4027,
+   "lon": -2.1163,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Northern Europe",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "United Republic of Tanzania"
+  ],
+  "capital": "Dodoma",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/tz.svg",
+  "iso2": "TZ",
+  "iso3": "TZA",
+  "m49": "834",
+  "name": "Tanzania",
+  "pin": {
+   "kind": "label_point",
+   "lat": -6.0519,
+   "lon": 34.9592,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "America",
+   "United States of America",
+   "US",
+   "USA"
+  ],
+  "capital": "Washington D.C.",
+  "continent": "North America",
+  "flag_icon": "flag-icons/4x3/us.svg",
+  "iso2": "US",
+  "iso3": "USA",
+  "m49": "840",
+  "name": "United States",
+  "pin": {
+   "kind": "label_point",
+   "lat": 39.5385,
+   "lon": -97.4826,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "Northern America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Oriental Republic of Uruguay"
+  ],
+  "capital": "Montevideo",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/uy.svg",
+  "iso2": "UY",
+  "iso3": "URY",
+  "m49": "858",
+  "name": "Uruguay",
+  "pin": {
+   "kind": "label_point",
+   "lat": -32.9611,
+   "lon": -55.9669,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Uzbekistan"
+  ],
+  "capital": "Tashkent",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/uz.svg",
+  "iso2": "UZ",
+  "iso3": "UZB",
+  "m49": "860",
+  "name": "Uzbekistan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 41.6936,
+   "lon": 64.0054,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Central Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Vanuatu"
+  ],
+  "capital": "Port-Vila",
+  "continent": "Oceania",
+  "flag_icon": "flag-icons/4x3/vu.svg",
+  "iso2": "VU",
+  "iso3": "VUT",
+  "m49": "548",
+  "name": "Vanuatu",
+  "pin": {
+   "kind": "label_point",
+   "lat": -15.3715,
+   "lon": 166.9088,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Oceania",
+  "subregion": "Melanesia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Bolivarian Republic of Venezuela",
+   "Venezuela, RB"
+  ],
+  "capital": "Caracas",
+  "continent": "South America",
+  "flag_icon": "flag-icons/4x3/ve.svg",
+  "iso2": "VE",
+  "iso3": "VEN",
+  "m49": "862",
+  "name": "Venezuela",
+  "pin": {
+   "kind": "label_point",
+   "lat": 7.1825,
+   "lon": -64.5994,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Americas",
+  "subregion": "South America",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Socialist Republic of Vietnam",
+   "Viet Nam"
+  ],
+  "capital": "Hanoi",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/vn.svg",
+  "iso2": "VN",
+  "iso3": "VNM",
+  "m49": "704",
+  "name": "Vietnam",
+  "pin": {
+   "kind": "label_point",
+   "lat": 21.7154,
+   "lon": 105.3873,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "South-Eastern Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Yemen",
+   "Yemen, Rep."
+  ],
+  "capital": "Sana'a",
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/ye.svg",
+  "iso2": "YE",
+  "iso3": "YEM",
+  "m49": "887",
+  "name": "Yemen",
+  "pin": {
+   "kind": "label_point",
+   "lat": 15.3282,
+   "lon": 45.8744,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Zambia"
+  ],
+  "capital": "Lusaka",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/zm.svg",
+  "iso2": "ZM",
+  "iso3": "ZMB",
+  "m49": "894",
+  "name": "Zambia",
+  "pin": {
+   "kind": "label_point",
+   "lat": -14.6608,
+   "lon": 26.3953,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Republic of Zimbabwe"
+  ],
+  "capital": "Harare",
+  "continent": "Africa",
+  "flag_icon": "flag-icons/4x3/zw.svg",
+  "iso2": "ZW",
+  "iso3": "ZWE",
+  "m49": "716",
+  "name": "Zimbabwe",
+  "pin": {
+   "kind": "label_point",
+   "lat": -18.9116,
+   "lon": 29.9254,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Africa",
+  "subregion": "Eastern Africa",
+  "un_status": "member"
+ },
+ {
+  "aliases": [
+   "Holy See",
+   "State of the Vatican City",
+   "Vatican",
+   "Vatican (Holy See)"
+  ],
+  "capital": null,
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/va.svg",
+  "iso2": "VA",
+  "iso3": "VAT",
+  "m49": "336",
+  "name": "Vatican City",
+  "pin": {
+   "kind": "label_point",
+   "lat": 41.9033,
+   "lon": 12.4534,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": null,
+   "power": null
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "observer"
+ },
+ {
+  "aliases": [
+   "Palestine (West Bank and Gaza)",
+   "West Bank and Gaza"
+  ],
+  "capital": null,
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/ps.svg",
+  "iso2": "PS",
+  "iso3": "PSE",
+  "m49": "275",
+  "name": "Palestine",
+  "pin": {
+   "kind": "label_point",
+   "lat": 32.0474,
+   "lon": 35.2913,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Western Asia",
+  "un_status": "observer"
+ },
+ {
+  "aliases": [
+   "Chinese Taipei",
+   "Republic of China"
+  ],
+  "capital": null,
+  "continent": "Asia",
+  "flag_icon": "flag-icons/4x3/tw.svg",
+  "iso2": "TW",
+  "iso3": "TWN",
+  "m49": "158",
+  "name": "Taiwan",
+  "pin": {
+   "kind": "label_point",
+   "lat": 23.6524,
+   "lon": 120.8682,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": "daily",
+   "power": "daily"
+  },
+  "region": "Asia",
+  "subregion": "Eastern Asia",
+  "un_status": "none"
+ },
+ {
+  "aliases": [
+   "Republic of Kosovo"
+  ],
+  "capital": "Pristina",
+  "continent": "Europe",
+  "flag_icon": "flag-icons/4x3/xk.svg",
+  "iso2": "XK",
+  "iso3": "XKX",
+  "m49": null,
+  "name": "Kosovo",
+  "pin": {
+   "kind": "label_point",
+   "lat": 42.5936,
+   "lon": 20.8607,
+   "src": "natural_earth"
+  },
+  "pools": {
+   "exports": null,
+   "power": "daily"
+  },
+  "region": "Europe",
+  "subregion": "Southern Europe",
+  "un_status": "none"
+ }
+]

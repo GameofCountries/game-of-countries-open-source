@@ -1,0 +1,201 @@
+iso3,name,un_status,include,answer
+AFG,Afghanistan,member,yes,yes
+ALB,Albania,member,yes,yes
+DZA,Algeria,member,yes,yes
+AND,Andorra,member,yes,yes
+AGO,Angola,member,yes,yes
+ATG,Antigua and Barbuda,member,yes,yes
+ARG,Argentina,member,yes,yes
+ARM,Armenia,member,yes,yes
+AUS,Australia,member,yes,yes
+AUT,Austria,member,yes,yes
+AZE,Azerbaijan,member,yes,yes
+BHS,Bahamas,member,yes,yes
+BHR,Bahrain,member,yes,yes
+BGD,Bangladesh,member,yes,yes
+BRB,Barbados,member,yes,yes
+BLR,Belarus,member,yes,yes
+BEL,Belgium,member,yes,yes
+BLZ,Belize,member,yes,yes
+BEN,Benin,member,yes,yes
+BTN,Bhutan,member,yes,yes
+BOL,Bolivia,member,yes,yes
+BIH,Bosnia and Herzegovina,member,yes,yes
+BWA,Botswana,member,yes,yes
+BRA,Brazil,member,yes,yes
+BRN,Brunei,member,yes,yes
+BGR,Bulgaria,member,yes,yes
+BFA,Burkina Faso,member,yes,yes
+BDI,Burundi,member,yes,yes
+CPV,Cabo Verde,member,yes,yes
+KHM,Cambodia,member,yes,yes
+CMR,Cameroon,member,yes,yes
+CAN,Canada,member,yes,yes
+CAF,Central African Republic,member,yes,yes
+TCD,Chad,member,yes,yes
+CHL,Chile,member,yes,yes
+CHN,China,member,yes,yes
+COL,Colombia,member,yes,yes
+COM,Comoros,member,yes,yes
+COG,Congo,member,yes,yes
+CRI,Costa Rica,member,yes,yes
+CIV,Côte d'Ivoire,member,yes,yes
+HRV,Croatia,member,yes,yes
+CUB,Cuba,member,yes,yes
+CYP,Cyprus,member,yes,yes
+CZE,Czechia,member,yes,yes
+PRK,North Korea,member,yes,yes
+COD,Democratic Republic of the Congo,member,yes,yes
+DNK,Denmark,member,yes,yes
+DJI,Djibouti,member,yes,yes
+DMA,Dominica,member,yes,yes
+DOM,Dominican Republic,member,yes,yes
+ECU,Ecuador,member,yes,yes
+EGY,Egypt,member,yes,yes
+SLV,El Salvador,member,yes,yes
+GNQ,Equatorial Guinea,member,yes,yes
+ERI,Eritrea,member,yes,yes
+EST,Estonia,member,yes,yes
+SWZ,Eswatini,member,yes,yes
+ETH,Ethiopia,member,yes,yes
+FJI,Fiji,member,yes,yes
+FIN,Finland,member,yes,yes
+FRA,France,member,yes,yes
+GAB,Gabon,member,yes,yes
+GMB,Gambia,member,yes,yes
+GEO,Georgia,member,yes,yes
+DEU,Germany,member,yes,yes
+GHA,Ghana,member,yes,yes
+GRC,Greece,member,yes,yes
+GRD,Grenada,member,yes,yes
+GTM,Guatemala,member,yes,yes
+GIN,Guinea,member,yes,yes
+GNB,Guinea-Bissau,member,yes,yes
+GUY,Guyana,member,yes,yes
+HTI,Haiti,member,yes,yes
+HND,Honduras,member,yes,yes
+HUN,Hungary,member,yes,yes
+ISL,Iceland,member,yes,yes
+IND,India,member,yes,yes
+IDN,Indonesia,member,yes,yes
+IRN,Iran,member,yes,yes
+IRQ,Iraq,member,yes,yes
+IRL,Ireland,member,yes,yes
+ISR,Israel,member,yes,yes
+ITA,Italy,member,yes,yes
+JAM,Jamaica,member,yes,yes
+JPN,Japan,member,yes,yes
+JOR,Jordan,member,yes,yes
+KAZ,Kazakhstan,member,yes,yes
+KEN,Kenya,member,yes,yes
+KIR,Kiribati,member,yes,yes
+KWT,Kuwait,member,yes,yes
+KGZ,Kyrgyzstan,member,yes,yes
+LAO,Laos,member,yes,yes
+LVA,Latvia,member,yes,yes
+LBN,Lebanon,member,yes,yes
+LSO,Lesotho,member,yes,yes
+LBR,Liberia,member,yes,yes
+LBY,Libya,member,yes,yes
+LIE,Liechtenstein,member,yes,no
+LTU,Lithuania,member,yes,yes
+LUX,Luxembourg,member,yes,yes
+MDG,Madagascar,member,yes,yes
+MWI,Malawi,member,yes,yes
+MYS,Malaysia,member,yes,yes
+MDV,Maldives,member,yes,yes
+MLI,Mali,member,yes,yes
+MLT,Malta,member,yes,yes
+MHL,Marshall Islands,member,yes,yes
+MRT,Mauritania,member,yes,yes
+MUS,Mauritius,member,yes,yes
+MEX,Mexico,member,yes,yes
+FSM,Micronesia,member,yes,yes
+MCO,Monaco,member,yes,no
+MNG,Mongolia,member,yes,yes
+MNE,Montenegro,member,yes,yes
+MAR,Morocco,member,yes,yes
+MOZ,Mozambique,member,yes,yes
+MMR,Myanmar,member,yes,yes
+NAM,Namibia,member,yes,yes
+NRU,Nauru,member,yes,yes
+NPL,Nepal,member,yes,yes
+NLD,Netherlands,member,yes,yes
+NZL,New Zealand,member,yes,yes
+NIC,Nicaragua,member,yes,yes
+NER,Niger,member,yes,yes
+NGA,Nigeria,member,yes,yes
+MKD,North Macedonia,member,yes,yes
+NOR,Norway,member,yes,yes
+OMN,Oman,member,yes,yes
+PAK,Pakistan,member,yes,yes
+PLW,Palau,member,yes,yes
+PAN,Panama,member,yes,yes
+PNG,Papua New Guinea,member,yes,yes
+PRY,Paraguay,member,yes,yes
+PER,Peru,member,yes,yes
+PHL,Philippines,member,yes,yes
+POL,Poland,member,yes,yes
+PRT,Portugal,member,yes,yes
+QAT,Qatar,member,yes,yes
+KOR,South Korea,member,yes,yes
+MDA,Moldova,member,yes,yes
+ROU,Romania,member,yes,yes
+RUS,Russia,member,yes,yes
+RWA,Rwanda,member,yes,yes
+KNA,Saint Kitts and Nevis,member,yes,yes
+LCA,Saint Lucia,member,yes,yes
+VCT,Saint Vincent and the Grenadines,member,yes,yes
+WSM,Samoa,member,yes,yes
+SMR,San Marino,member,yes,yes
+STP,Sao Tome and Principe,member,yes,yes
+SAU,Saudi Arabia,member,yes,yes
+SEN,Senegal,member,yes,yes
+SRB,Serbia,member,yes,yes
+SYC,Seychelles,member,yes,yes
+SLE,Sierra Leone,member,yes,yes
+SGP,Singapore,member,yes,yes
+SVK,Slovakia,member,yes,yes
+SVN,Slovenia,member,yes,yes
+SLB,Solomon Islands,member,yes,yes
+SOM,Somalia,member,yes,yes
+ZAF,South Africa,member,yes,yes
+SSD,South Sudan,member,yes,yes
+ESP,Spain,member,yes,yes
+LKA,Sri Lanka,member,yes,yes
+SDN,Sudan,member,yes,yes
+SUR,Suriname,member,yes,yes
+SWE,Sweden,member,yes,yes
+CHE,Switzerland,member,yes,yes
+SYR,Syria,member,yes,yes
+TJK,Tajikistan,member,yes,yes
+THA,Thailand,member,yes,yes
+TLS,Timor-Leste,member,yes,yes
+TGO,Togo,member,yes,yes
+TON,Tonga,member,yes,yes
+TTO,Trinidad and Tobago,member,yes,yes
+TUN,Tunisia,member,yes,yes
+TUR,Türkiye,member,yes,yes
+TKM,Turkmenistan,member,yes,yes
+TUV,Tuvalu,member,yes,yes
+UGA,Uganda,member,yes,yes
+UKR,Ukraine,member,yes,yes
+ARE,United Arab Emirates,member,yes,yes
+GBR,United Kingdom,member,yes,yes
+TZA,Tanzania,member,yes,yes
+USA,United States,member,yes,yes
+URY,Uruguay,member,yes,yes
+UZB,Uzbekistan,member,yes,yes
+VUT,Vanuatu,member,yes,yes
+VEN,Venezuela,member,yes,yes
+VNM,Vietnam,member,yes,yes
+YEM,Yemen,member,yes,yes
+ZMB,Zambia,member,yes,yes
+ZWE,Zimbabwe,member,yes,yes
+VAT,Vatican City,observer,yes,no
+PSE,Palestine,observer,yes,yes
+TWN,Taiwan,none,yes,yes
+XKX,Kosovo,none,yes,power
+HKG,Hong Kong,none,no,no
+MAC,Macao,none,no,no
+ESH,Western Sahara,none,no,no

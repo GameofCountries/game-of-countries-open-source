@@ -1,0 +1,213 @@
+/* Manifest. Fonts are served locally. The device theme applies unless a player chooses one. */
+
+@font-face {
+  font-family: 'Pathway Extreme Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900; font-stretch: 75% 100%;
+  src: url('./fonts/pathway-extreme-latin-wdth-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Martian Mono Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 800; font-stretch: 75% 112.5%;
+  src: url('./fonts/martian-mono-latin-wdth-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+:root {
+  /* type */
+  --goc-font-text: 'Pathway Extreme Variable', 'Arial Narrow', system-ui, sans-serif;
+  --goc-font-display: 'Pathway Extreme Variable', 'Arial Narrow', system-ui, sans-serif;
+  --goc-font-figures: 'Martian Mono Variable', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --goc-frame: 2px;
+  --goc-cell-edge: rgba(17, 17, 17, 0.2);
+  --goc-rule-width: 1px;
+  /* colour: light */
+  /* surfaces and ink */
+  --goc-ground: #ffffff;
+  --goc-surface: #ffffff;
+  --goc-surface-2: #f1f1ef;
+  --goc-ink: #111111;
+  --goc-ink-2: #2e2e2e;
+  --goc-muted: #595959;
+  --goc-rule: #d4d4d0;
+  --goc-rule-strong: #111111;
+  --goc-input-border: #111111;
+  /* signal colours */
+  --goc-accent: #111111;
+  --goc-on-accent: #ffffff;
+  --goc-link: #111111;
+  --goc-daily: #d1381c;
+  --goc-on-daily: #ffffff;
+  --goc-daily-text: #c73419;
+  --goc-daily-tint: #fdeee9;
+  --goc-free: #2443c4;
+  --goc-on-free: #ffffff;
+  --goc-free-tint: #eaedfb;
+  /* status */
+  --goc-correct: #1d7336;
+  --goc-correct-tint: #e5f2e8;
+  --goc-wrong: #b42a17;
+  --goc-wrong-tint: #fbe8e4;
+  --goc-warning: #8a5600;
+  /* goods categories: fill, label colour on the fill, second stripe of the hatched remainder */
+  --goc-g-mach: #2e65d5; --goc-g-mach-ink: #ffffff; --goc-g-mach-hatch: #244fa6;
+  --goc-g-veh: #e25600; --goc-g-veh-ink: #111111; --goc-g-veh-hatch: #ec9159;
+  --goc-g-chem: #146954; --goc-g-chem-ink: #ffffff; --goc-g-chem-hatch: #105242;
+  --goc-g-metal: #f8e04a; --goc-g-metal-ink: #111111; --goc-g-metal-hatch: #faeb89;
+  --goc-g-text: #f99fd2; --goc-g-text-ink: #111111; --goc-g-text-hatch: #fbc1e2;
+  --goc-g-food: #78c892; --goc-g-food-ink: #111111; --goc-g-food-hatch: #a7dbb8;
+  --goc-g-fuel: #431e64; --goc-g-fuel-ink: #ffffff; --goc-g-fuel-hatch: #34174e;
+  --goc-g-other: #888b8f; --goc-g-other-ink: #111111; --goc-g-other-hatch: #b2b4b6;
+  /* power sources: fossil, then nuclear, then renewables */
+  --goc-p-coal: #0e0e0e;
+  --goc-p-gas: #8c948e;
+  --goc-p-other_fossil: #52301e;
+  --goc-p-nuclear: #58308e;
+  --goc-p-other_renewables: #e0485b;
+  --goc-p-hydro: #4a71e0;
+  --goc-p-solar: #f6d348;
+  --goc-p-wind: #24c6cb;
+  --goc-p-bioenergy: #327500;
+  /* where people work */
+  --goc-j-primary: #2c7a1c;
+  --goc-j-industry: #2c5fcc;
+  --goc-j-services: #454545;
+  /* population pyramid on the answer sheet */
+  --goc-pyr-m: #2e65d5; --goc-pyr-f: #e25600;
+  /* map */
+  --goc-map-sea: #e9eef9;
+  --goc-map-land: #cfcfcb;
+  --goc-map-land2: #ececea;
+  --goc-map-edge: #ffffff;
+  --goc-map-guessed: #e25600;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  /* surfaces and ink */
+  --goc-ground: #121212;
+  --goc-surface: #121212;
+  --goc-surface-2: #1e1e1e;
+  --goc-ink: #f2f2f0;
+  --goc-ink-2: #d6d6d3;
+  --goc-muted: #a8a8a4;
+  --goc-rule: #3a3a38;
+  --goc-rule-strong: #f2f2f0;
+  --goc-input-border: #f2f2f0;
+  /* signal colours */
+  --goc-accent: #f2f2f0;
+  --goc-on-accent: #121212;
+  --goc-link: #f2f2f0;
+  --goc-daily: #f0603f;
+  --goc-on-daily: #121212;
+  --goc-daily-text: #f0603f;
+  --goc-daily-tint: #2a1712;
+  --goc-free: #7d95f2;
+  --goc-on-free: #121212;
+  --goc-free-tint: #181d33;
+  /* status */
+  --goc-correct: #62c77c;
+  --goc-correct-tint: #15261a;
+  --goc-wrong: #ff8a73;
+  --goc-wrong-tint: #2d1712;
+  --goc-warning: #f0b440;
+  /* goods categories: fill, label colour on the fill, second stripe of the hatched remainder */
+  --goc-g-mach: #5c77dd; --goc-g-mach-ink: #111111; --goc-g-mach-hatch: #95a7e9;
+  --goc-g-veh: #f26a38; --goc-g-veh-ink: #111111; --goc-g-veh-hatch: #f79e7e;
+  --goc-g-chem: #299377; --goc-g-chem-ink: #111111; --goc-g-chem-hatch: #74b9a7;
+  --goc-g-metal: #f2d43a; --goc-g-metal-ink: #111111; --goc-g-metal-hatch: #f7e37f;
+  --goc-g-text: #fbb6df; --goc-g-text-ink: #111111; --goc-g-text-hatch: #fcd0ea;
+  --goc-g-food: #8ad69d; --goc-g-food-ink: #111111; --goc-g-food-hatch: #b3e4bf;
+  --goc-g-fuel: #a69ef8; --goc-g-fuel-ink: #111111; --goc-g-fuel-hatch: #c5c0fa;
+  --goc-g-other: #9ba0a7; --goc-g-other-ink: #111111; --goc-g-other-hatch: #bec1c6;
+  /* power sources: fossil, then nuclear, then renewables */
+  --goc-p-coal: #5e5e5e;
+  --goc-p-gas: #9fa8a3;
+  --goc-p-other_fossil: #73462a;
+  --goc-p-nuclear: #7943b6;
+  --goc-p-other_renewables: #cb3d6f;
+  --goc-p-hydro: #52a0ff;
+  --goc-p-solar: #f4d44f;
+  --goc-p-wind: #42dee3;
+  --goc-p-bioenergy: #47a234;
+  /* where people work */
+  --goc-j-primary: #72c274;
+  --goc-j-industry: #4f7fe6;
+  --goc-j-services: #a8a8a4;
+  /* population pyramid on the answer sheet */
+  --goc-pyr-m: #5c77dd; --goc-pyr-f: #f26a38;
+  /* map */
+  --goc-map-sea: #161b2a;
+  --goc-map-land: #4a4a48;
+  --goc-map-land2: #262626;
+  --goc-map-edge: #121212;
+  --goc-map-guessed: #f26a38;
+  --goc-cell-edge: rgba(242, 242, 240, 0.2);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    /* surfaces and ink */
+    --goc-ground: #121212;
+    --goc-surface: #121212;
+    --goc-surface-2: #1e1e1e;
+    --goc-ink: #f2f2f0;
+    --goc-ink-2: #d6d6d3;
+    --goc-muted: #a8a8a4;
+    --goc-rule: #3a3a38;
+    --goc-rule-strong: #f2f2f0;
+    --goc-input-border: #f2f2f0;
+    /* signal colours */
+    --goc-accent: #f2f2f0;
+    --goc-on-accent: #121212;
+    --goc-link: #f2f2f0;
+    --goc-daily: #f0603f;
+    --goc-on-daily: #121212;
+    --goc-daily-text: #f0603f;
+    --goc-daily-tint: #2a1712;
+    --goc-free: #7d95f2;
+    --goc-on-free: #121212;
+    --goc-free-tint: #181d33;
+    /* status */
+    --goc-correct: #62c77c;
+    --goc-correct-tint: #15261a;
+    --goc-wrong: #ff8a73;
+    --goc-wrong-tint: #2d1712;
+    --goc-warning: #f0b440;
+    /* goods categories: fill, label colour on the fill, second stripe of the hatched remainder */
+    --goc-g-mach: #5c77dd; --goc-g-mach-ink: #111111; --goc-g-mach-hatch: #95a7e9;
+    --goc-g-veh: #f26a38; --goc-g-veh-ink: #111111; --goc-g-veh-hatch: #f79e7e;
+    --goc-g-chem: #299377; --goc-g-chem-ink: #111111; --goc-g-chem-hatch: #74b9a7;
+    --goc-g-metal: #f2d43a; --goc-g-metal-ink: #111111; --goc-g-metal-hatch: #f7e37f;
+    --goc-g-text: #fbb6df; --goc-g-text-ink: #111111; --goc-g-text-hatch: #fcd0ea;
+    --goc-g-food: #8ad69d; --goc-g-food-ink: #111111; --goc-g-food-hatch: #b3e4bf;
+    --goc-g-fuel: #a69ef8; --goc-g-fuel-ink: #111111; --goc-g-fuel-hatch: #c5c0fa;
+    --goc-g-other: #9ba0a7; --goc-g-other-ink: #111111; --goc-g-other-hatch: #bec1c6;
+    /* power sources: fossil, then nuclear, then renewables */
+    --goc-p-coal: #5e5e5e;
+    --goc-p-gas: #9fa8a3;
+    --goc-p-other_fossil: #73462a;
+    --goc-p-nuclear: #7943b6;
+    --goc-p-other_renewables: #cb3d6f;
+    --goc-p-hydro: #52a0ff;
+    --goc-p-solar: #f4d44f;
+    --goc-p-wind: #42dee3;
+    --goc-p-bioenergy: #47a234;
+    /* where people work */
+    --goc-j-primary: #72c274;
+    --goc-j-industry: #4f7fe6;
+    --goc-j-services: #a8a8a4;
+    /* population pyramid on the answer sheet */
+    --goc-pyr-m: #5c77dd; --goc-pyr-f: #f26a38;
+    /* map */
+    --goc-map-sea: #161b2a;
+    --goc-map-land: #4a4a48;
+    --goc-map-land2: #262626;
+    --goc-map-edge: #121212;
+    --goc-map-guessed: #f26a38;
+    --goc-cell-edge: rgba(242, 242, 240, 0.2);
+    color-scheme: dark;
+  }
+}
