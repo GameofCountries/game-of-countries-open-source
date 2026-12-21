@@ -86,7 +86,8 @@ matches, totals, labels and the rendered profile. Review fields individually
 against the [data notice](docs/DATA-NOTICE.md). Keep missing breakdowns unknown.
 Do not replace the snapshot wholesale with a local build.
 
-By contributing, you agree to the [MIT licence](LICENSE) for original code and
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for your original
-guides, educational text and data. Identify third-party material separately
-and include evidence of permission for redistribution.
+By contributing, you agree to license your original contributions under
+the [MIT licence](LICENSE). This includes code, guides, educational text
+and your own contributions to the dataset. Identify third-party material
+separately and include its terms, required credits and evidence of permission
+to redistribute it.

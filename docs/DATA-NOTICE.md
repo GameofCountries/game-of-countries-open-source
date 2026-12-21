@@ -1,16 +1,18 @@
 # Game of Countries data notice
 
-**2024 public edition · Game of Countries.** This notice applies only to the selected
-public files when released. The public repository's MIT licence covers
-the project's software. The project's original contributions to the dataset, product
-labels, educational text and guides are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Credit [Game of Countries](https://github.com/GameofCountries/game-of-countries-open-source),
-link the material and licence, retain previous notices and indicate any changes.
-This grant is limited to rights the project holds. Third-party data, maps, names,
-fonts, flags and other third-party material have their own terms. Retain the applicable
-credits, source links, notices and modification history when sharing these files.
-The licences do not imply endorsement. The game and its calculations are provided
-without warranty. The project claims no exclusive rights in individual facts.
+**2024 public edition · Game of Countries.** The
+[MIT licence](https://github.com/GameofCountries/game-of-countries-open-source/blob/main/LICENSE)
+covers all original material the project owns in this public edition.
+“Software” in that licence includes the code, guides, educational text,
+questions, explanations, original labels and the project’s own selection
+and arrangement of data. Keep the copyright and permission notices with
+copies or substantial portions of this material.
+
+Third-party data, maps, fonts, flags, libraries and other material keep
+their own terms. Retain the applicable credits, source links, notices and
+modification history when sharing these files. The project claims no
+exclusive rights in individual facts. The licences do not imply endorsement.
+The game and its calculations are provided without warranty.
 
 The game selects countries and years, shortens labels, groups products, converts units,
 rounds figures and calculates shares, ranks, changes and per-person measures. See
