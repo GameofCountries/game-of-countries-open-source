@@ -87,12 +87,12 @@ export function AboutDialog({ data, onClose, at }: { data: GameData; onClose: ()
         </ul>
         <h4 className="info-h">Free and open source</h4>
         <p className="small13 lh">
-          This is an early version of Game of Countries, a non-commercial project. You can play all three challenges locally in Free play.
+          Game of Countries is a non-commercial project. You can play all three challenges locally in Free play.
         </p>
         <p className="small13 lh"><SourceCodeLink /> · <a href={SOURCE_URL + '#run-locally'} target="_blank" rel="noreferrer">Setup instructions</a></p>
         <p className="small13 lh">
           <TradleLink /> by the Observatory of Economic Complexity inspired the exports challenge.
-          We built the game with help from AI (Anthropic’s Claude). The figures come from the open and public data listed under Sources.
+          We built the game with help from AI. The figures come from the open and public data listed under Sources.
         </p>
         <p className="small muted">Data prepared on {fmtUtcDate(data.builtAt)}. Site updated on {__BUILD_DATE__}.</p>
       </InfoSection>
