@@ -188,6 +188,12 @@ try {
       await page.locator('.gg-free .gm-row').nth(i).click();
       await page.waitForFunction((g) => !!localStorage.getItem('cg1:free:' + g), game);
       const answer = await page.evaluate((g) => JSON.parse(localStorage.getItem('cg1:free:' + g)).answer, game);
+      const tip = page.getByRole('button', { name: 'Population & GDP' });
+      await tip.click();
+      // One credit for every answer, naming the exception, so it never points at the country being guessed.
+      await page.locator('.tip-panel').getByRole('button', { name: 'Source', exact: true }).click();
+      assert.match(await page.locator('.tip-panel .note-body').innerText(), /World Bank\.\s+For Taiwan we use its statistics agency \(DGBAS\)/);
+      await tip.click();
       const guess = page.getByRole('combobox');
       const map = page.locator('.map-box > svg');
       await map.waitFor();

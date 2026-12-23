@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { GameData, Round } from '../lib/types';
-import { PlusMinus, scrollBehavior } from './common';
+import { PlusMinus, scrollBehavior, SourceNotes } from './common';
 import { JobsPanel } from './ExportsClue';
 import { money, people } from '../lib/format';
 import { LandPanel } from './Land';
@@ -67,15 +67,29 @@ export function Tips({ data, round, narrow }: { data: GameData; round: Round; na
         {open && (
           <div ref={panelRef} id={panelId(open)} className="tip-panel" role="region" aria-label={tabs.find((t) => t.k === open)!.label}>
             {open === 'hint' ? (
-              <div className="hint-grid">
-                {items.map((h) => (
-                  <div key={h.k} className="hint">
-                    <div className="hint-k">{h.k}</div>
-                    <div className="num hint-v">{h.v}</div>
-                    {h.y && <div className="tiny muted">{h.y}</div>}
-                  </div>
-                ))}
-              </div>
+              <>
+                <div className="hint-grid">
+                  {items.map((h) => (
+                    <div key={h.k} className="hint">
+                      <div className="hint-k">{h.k}</div>
+                      <div className="num hint-v">{h.v}</div>
+                      {h.y && <div className="tiny muted">{h.y}</div>}
+                    </div>
+                  ))}
+                </div>
+                {/* The same words for every answer: a credit for this country alone would give Taiwan away. */}
+                <div className="hint-notes">
+                  <SourceNotes
+                    source={
+                      <>
+                        <p><strong>Population and GDP</strong> · World Bank.</p>
+                        {data.hints.TWN?.s === 'dgbas' && <p>For Taiwan we use its statistics agency (DGBAS).</p>}
+                        <p>GDP is in current US dollars.</p>
+                      </>
+                    }
+                  />
+                </div>
+              </>
             ) : game === 'exports' ? (
               <JobsPanel jobs={data.jobs[round.answer]} bare />
             ) : (
