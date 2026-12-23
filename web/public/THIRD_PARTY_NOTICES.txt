@@ -1,6 +1,6 @@
 Third-party material bundled in the web app
 
-src/assets/flags.png is rendered from the 4x3 SVG flags of flag-icons 7.8.0
+src/assets/flags.png is rendered from the 4x3 SVG flags of flag-icons 7.9.0
 (https://github.com/lipis/flag-icons), used under the following licence:
 
 The MIT License (MIT)
