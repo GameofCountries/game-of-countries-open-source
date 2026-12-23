@@ -9,17 +9,19 @@ import { GiveUp, GuessPanel } from './components/GuessPanel';
 import { Profile } from './components/Profile';
 import { Compare } from './components/Compare';
 import { useCompare } from './useCompare';
-import { CHARTS, GAMES, GamesDrawer, GamesRail } from './components/GameMenu';
+import { useSelection } from './useSelection';
+import { CHARTS, GamesDrawer, GamesRail } from './components/GameMenu';
 import { Footer, Header, SiteActions, useTheme } from './components/SiteLayout';
 import { AboutDialog, type InfoSectionId } from './components/dialogs/AboutDialog';
 import { FeedbackDialog } from './components/dialogs/FeedbackDialog';
 import { HowToDialog } from './components/dialogs/HowToDialog';
 import { loadedNotice, StatsDialog } from './components/dialogs/StatsDialog';
+import { HOME } from './lib/address';
 import { GAME_NAMES, MAX_GUESSES, epoch, hosted } from './lib/config';
 import { puzzleNumber } from './lib/daily';
 import { setBaseYear } from './lib/format';
 import { guessCountry, outOfGuesses } from './lib/model';
-import { loadDaily, loadPref } from './lib/storage';
+import { loadDaily } from './lib/storage';
 import type { Challenge, Country, Mode } from './lib/types';
 import { useGameData } from './useGameData';
 import { useRound } from './useRound';
@@ -30,9 +32,8 @@ export default function App() {
   const wide = !useNarrow(1099);
   const { data, failed, profile, world } = useGameData();
   const { theme, setTheme, cycleTheme } = useTheme();
-  // An old or edited save may contain a preference this version doesn't recognise.
-  const [game, setGame] = useState<Challenge>(() => GAMES.find((g) => g === loadPref('game', 'exports')) ?? 'exports');
-  const [mode, setMode] = useState<Mode>(() => !hosted || game === 'compare' || loadPref<string>('mode', 'daily') === 'free' ? 'free' : 'daily');
+  // Back closes the games menu as a pick would. Other dialogs stay: they may hold a feedback draft or an undo.
+  const { game, mode, select } = useSelection(() => setDialog((d) => (d === 'games' ? null : d)));
   const { round, dailyIssue, refresh, refreshIfStale, update, next: nextRound } = useRound(data, game, mode);
   const compare = useCompare(game === 'compare' ? data : null);
   const comparing = game === 'compare';
@@ -161,10 +162,9 @@ export default function App() {
   const onFeedback = () => setDialog('feedback');
   const onStats = () => setDialog('stats');
   const dailyNo = data && hosted ? puzzleNumber(epoch) : 0;
-  const pickGame = (m: Mode, g: Challenge) => {
+  const pickGame = (m: Mode, g: Challenge, address?: string) => {
     if (m === mode && g === game) refreshIfStale();
-    setMode(m);
-    setGame(g);
+    select({ game: g, mode: m }, address);
     if (window.scrollY > 0) window.scrollTo(0, 0);
   };
   const next = () => {
@@ -197,7 +197,7 @@ export default function App() {
         ))}
         <Header actions={actions} menu={data ? {
           game, mode, dailyNo, wide, theme, cycleTheme, onGames: () => setDialog('games'),
-          onHome: () => pickGame(hosted ? 'daily' : 'free', 'exports'),
+          onHome: () => pickGame(hosted ? 'daily' : 'free', 'exports', HOME),
         } : undefined} />
         {data && <DomainMove onTransfer={() => setDialog('transfer')} />}
         <div className={'body' + (wide && navigation ? ' with-rail' : '')}>
@@ -244,7 +244,7 @@ export default function App() {
           <button className="btn-outline" style={{ width: 'auto' }} onClick={refresh}>
             Try again
           </button>
-          <button className="btn-primary" style={{ width: 'auto' }} onClick={() => setMode('free')}>
+          <button className="btn-primary" style={{ width: 'auto' }} onClick={() => pickGame('free', game)}>
             Go to Free play
           </button>
         </div>

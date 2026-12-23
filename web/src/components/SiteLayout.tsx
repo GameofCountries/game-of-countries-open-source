@@ -76,13 +76,9 @@ export function Header({ menu, actions }: { menu?: Menu; actions: React.ReactNod
         href="./"
         onClick={(e) => {
           if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-          if (menu) {
-            e.preventDefault();
-            menu.onHome();
-          } else {
-            savePref('mode', hosted ? 'daily' : 'free');
-            savePref('game', 'exports');
-          }
+          if (!menu) return;
+          e.preventDefault();
+          menu.onHome();
         }}
       >
         <span className="serif brand-name">Game of Countries</span>

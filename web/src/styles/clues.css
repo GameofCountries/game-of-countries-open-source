@@ -172,6 +172,7 @@
   box-shadow: none; background: transparent; border-radius: 0; padding: 11px 14px;
 }
 .tip-panel .hint + .hint { border-top: 1px solid var(--goc-rule); }
+.hint-notes { padding: 6px 14px 10px; border-top: 1px solid var(--goc-rule); }
 .tip-panel .hint > .tiny { flex-basis: 100%; text-align: right; }
 .tip-lead { font-size: 14px; color: var(--goc-ink-2); }
 .tip-lead .num { font-size: 15px; font-weight: 600; color: var(--goc-ink); }
@@ -236,6 +237,7 @@
   .treemap ~ .legend, .jb-legend { flex-direction: column; align-items: flex-start; }
   .tv { font-size: 11px; }
   .tip-panel .hint { padding: 11px 12px; }
+  .hint-notes { padding-inline: 12px; }
 }
 
 @media (max-width: 380px) {

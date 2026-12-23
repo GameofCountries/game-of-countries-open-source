@@ -3,7 +3,7 @@ import { useCallback, useEffect, useLayoutEffect, useReducer, useState } from 'r
 import { puzzleNumber } from './lib/daily';
 import { answerPool } from './lib/model';
 import { fetchAnswers, sendDaily } from './lib/shared';
-import { loadDaily, loadFree, loadSolved, recordRound, savePref, saveRound } from './lib/storage';
+import { loadDaily, loadFree, loadSolved, recordRound, saveRound } from './lib/storage';
 import type { Challenge, GameData, GameId, Mode, Round } from './lib/types';
 
 /** Resume Free play, or draw another country when the player moves on. */
@@ -29,8 +29,6 @@ export function useRound(data: GameData | null, game: Challenge, mode: Mode) {
 
   useLayoutEffect(() => {
     if (!data) return;
-    savePref('game', game);
-    savePref('mode', mode);
     setDailyIssue(null);
     if (game === 'compare') return;
     if (mode === 'free') {
