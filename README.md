@@ -23,7 +23,8 @@ npm run dev
 ```
 
 Open the local address printed by Vite. Choose a challenge, then reload to check
-that your progress persists. Finish a chart round to see the country profile or
+that your progress persists. Add `exports`, `electricity` or `compare` to the address
+to open that challenge directly. Finish a chart round to see the country profile or
 make a pick in Compare to reveal the answer. In **Statistics**, expand **Back up
 or restore your statistics** to save or load a file. Loading replaces local
 progress. Choose **Undo import** in the reopened dialog before closing or reloading

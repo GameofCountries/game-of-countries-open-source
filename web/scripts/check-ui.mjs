@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { launchChromium } from './chromium.mjs';
 
+const PAGES = ['/exports', '/electricity', '/compare'];
 const world = JSON.parse(readFileSync(new URL('../dist/data/world.json', import.meta.url), 'utf8'));
 
 async function checkSwitches(page, phone, paths) {
@@ -39,6 +40,36 @@ async function checkSwitches(page, phone, paths) {
   assert.deepEqual(paths.filter((p) => p.endsWith('/game.json')), [preload]);
   assert.equal(paths.filter((p) => p.endsWith('/world.json')).length, 1);
   assert.equal(paths.some((p) => p.endsWith('/profile.json')), false);
+}
+
+// Each address opens its challenge in Free play. Back and Forward follow, even past an old Daily preference.
+async function checkAddresses(page) {
+  const clues = ['.treemap', '.waffle', '.compare-option'];
+  const shown = async (index, address = PAGES[index]) => {
+    await page.locator('.mode-free ' + clues[index]).first().waitFor();
+    const url = new URL(page.url());
+    assert.equal(url.pathname + url.search, address);
+  };
+  const titles = [];
+  for (const [i, address] of PAGES.entries()) {
+    await page.goto('https://local.test' + address);
+    await shown(i);
+    titles.push(await page.title());
+  }
+  assert.equal(new Set(titles).size, 3);
+  await page.locator('.brand-home').click();
+  await shown(0, '/');
+  assert.equal(await page.title(), 'Game of Countries');
+  await page.goBack();
+  await shown(2);
+  assert.equal(await page.title(), titles[2]);
+  await page.goForward();
+  await shown(0, '/');
+  // The hosted game's Free play links work here too.
+  await page.goto('https://local.test/electricity?play=free');
+  await shown(1, '/electricity?play=free');
+  await page.goto('https://local.test/');
+  await shown(0, '/');
 }
 
 async function checkGuessShortcut(page) {
@@ -170,13 +201,14 @@ try {
         errors.push(url.pathname);
         return route.abort();
       }
-      const path = url.pathname === '/' ? '/index.html' : url.pathname;
+      const path = url.pathname === '/' ? '/index.html' : PAGES.includes(url.pathname) ? url.pathname + '.html' : url.pathname;
       return route.fulfill({ path: fileURLToPath(new URL('../dist' + path, import.meta.url)) });
     });
     await page.addInitScript(() => localStorage.setItem('cg1:pref:mode', '"daily"'));
     await page.goto('https://local.test/');
     await page.locator('.mode-free #guess-input').waitFor();
     await checkSwitches(page, width < 500, paths);
+    await checkAddresses(page);
     if (width < 500) await checkGuessShortcut(page);
     else await checkDesktopMenu(page);
     await page.getByRole('button', { name: 'Open Statistics' }).click();
