@@ -76,10 +76,12 @@ WORLD_BANK_PROFILE_INDICATORS = {
     # Energy profile.
     "electricity_access_pct": "EG.ELC.ACCS.ZS",
     "renewable_final_energy_pct": "EG.FEC.RNEW.ZS",
-    # Economy profile: external balance on goods and services (share of GDP and current USD), and
-    # value added shares used to cross-check the UN sector breakdown.
+    # Economy profile: external balance on goods and services (share of GDP and current USD),
+    # current account balance (same units), and value added shares used to cross-check the UN sector breakdown.
     "gs_balance_pct_gdp": "NE.RSB.GNFS.ZS",
     "gs_balance_usd": "NE.RSB.GNFS.CD",
+    "current_account_pct_gdp": "BN.CAB.XOKA.GD.ZS",
+    "current_account_usd": "BN.CAB.XOKA.CD",
     "agriculture_va_pct_gdp": "NV.AGR.TOTL.ZS",
     "industry_va_pct_gdp": "NV.IND.TOTL.ZS",
     "manufacturing_va_pct_gdp": "NV.IND.MANF.ZS",

@@ -4,7 +4,7 @@ import { powerShares } from '../../lib/model';
 import type { EnergyBlock, EstimatedInputs } from '../../lib/types';
 import { SourceNotes } from '../common';
 import { PowerGroupNotes } from '../PowerClue';
-import { Kv, Indicators, ItemBars, signed, signed1, hintSource, growthNote, urbanNote, type ProfileFigures, type Section, type Stat } from './figures';
+import { Kv, Indicators, ItemBars, signed, signed1, hintSource, growthNote, currentAccountRow, urbanNote, type ProfileFigures, type Section, type Stat } from './figures';
 
 /** Shares of a world total, which are often well under 1%. */
 const pctW = (v: number) => (v >= 10 ? Math.round(v) + '%' : v >= 1 ? v.toFixed(1) + '%' : v >= 0.1 ? v.toFixed(2) + '%' : '<0.1%');
@@ -420,6 +420,7 @@ export function electricityProfile(figures: ProfileFigures) {
           { k: 'GDP', v: hints?.gdp ? money(hints.gdp[0]) : null, y: hints?.gdp?.[1] ?? null, note: 'The value of goods and services produced in the country, in current US dollars.', cmp: rank((id) => data.hints[id]?.gdp?.[0], money) },
           { k: 'GDP per person', v: hints?.pc ? usd(hints.pc[0]) : null, y: hints?.pc?.[1] ?? null, note: 'GDP divided by population, in current US dollars.', cmp: rank((id) => data.hints[id]?.pc?.[0], usd) },
           { k: 'Real GDP growth', v: formatIndicator('gdp_growth_pct', signed1), y: indicator('gdp_growth_pct')[1], note: growthNote, cmp: rank((id) => indicatorFor(id, 'gdp_growth_pct'), signed1) },
+          currentAccountRow(figures),
           { k: 'Industry', v: formatIndicator('industry_va_pct_gdp', (v) => pct(v) + ' of GDP'), y: indicator('industry_va_pct_gdp')[1], note: `The share of GDP added by mining, manufacturing, construction and utilities.${manufacturing != null ? ` Manufacturing alone accounted for ${pct(manufacturing)} of GDP in ${manufacturingYear}.` : ''}`, cmp: rank((id) => indicatorFor(id, 'industry_va_pct_gdp'), pct) },
           { k: 'Oil, gas and coal rents', v: fr != null ? pct(fr) + ' of GDP' : null, y: frY, years: mixedRents, note: 'The value of oil, gas and coal after extraction costs, as a share of GDP. We add the available World Bank figures for these fuels.', cmp: rank(fossilRents, pct) },
           { k: 'Urban population', v: formatIndicator('urban_pct', pct), y: indicator('urban_pct')[1], note: urbanNote, cmp: rank((id) => indicatorFor(id, 'urban_pct'), pct) },

@@ -114,6 +114,7 @@ linked individual records below. The contributors vary by indicator.
 | [Human capital](https://databank.worldbank.org/metadataglossary/human-capital-index/series/HD.HCI.OVRL), electricity access and resource rents (including [forest](https://data.worldbank.org/indicator/NY.GDP.FRST.RT.ZS)) | World Bank staff, SDG 7.1.1 Electrification Dataset and The Changing Wealth of Nations |
 | Renewables in final energy | International Energy Agency, Energy Statistics Data Browser |
 | Agricultural land, forest, area and freshwater | FAO, FAOSTAT and AQUASTAT |
+| Current account balance ([% of GDP](https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS), [USD](https://data.worldbank.org/indicator/BN.CAB.XOKA.CD)) | IMF, World Bank and OECD |
 | Remittances and tourism receipts | World Bank, IMF, OECD and UN Tourism |
 
 ## Taiwan national accounts
