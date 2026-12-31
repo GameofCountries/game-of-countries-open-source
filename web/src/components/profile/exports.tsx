@@ -5,7 +5,7 @@ import { exportGdpNote, exportWarning, productNote } from '../../lib/exportNotes
 import { catTotals } from '../../lib/model';
 import type { Country } from '../../lib/types';
 import { Flag, Fold, SourceNotes } from '../common';
-import { Indicators, ItemBars, signed1, signedSmall, hintSource, growthNote, urbanNote, type ProfileFigures, type Section, type Stat, type KvRow } from './figures';
+import { Indicators, ItemBars, signed1, signedSmall, hintSource, growthNote, currentAccountRow, urbanNote, type ProfileFigures, type Section, type Stat, type KvRow } from './figures';
 
 /** UN WPP population by age band and sex, as shares of the total. */
 function Pyramid({ bands, pyr, narrow }: { bands: string[]; pyr: { y: number; t: number; m: number[]; f: number[] }; narrow: boolean }) {
@@ -272,6 +272,7 @@ export function exportsProfile(figures: ProfileFigures, byId: Record<string, Cou
         rows={[
           { k: 'Trade (exports + imports)', v: formatIndicator('trade_pct_gdp', (v) => pct(v) + ' of GDP'), y: indicator('trade_pct_gdp')[1], note: 'Exports plus imports of goods and services as a share of GDP. This can exceed 100% because trade counts the full value of goods each time they cross a border.', cmp: rank((id) => indicatorFor(id, 'trade_pct_gdp'), pct) },
           { k: 'Balance of goods and services', v: formatIndicator('gs_balance_pct_gdp', (v) => signedSmall(v) + ' of GDP'), y: indicator('gs_balance_pct_gdp')[1], note: 'Exports minus imports of goods and services as a share of GDP. A positive balance means a surplus. A negative balance means a deficit.', cmp: rank((id) => indicatorFor(id, 'gs_balance_pct_gdp'), signedSmall) },
+          currentAccountRow(figures),
           { k: 'Real GDP growth', v: formatIndicator('gdp_growth_pct', signed1), y: indicator('gdp_growth_pct')[1], note: growthNote, cmp: rank((id) => indicatorFor(id, 'gdp_growth_pct'), signed1) },
           fp('resource_rents_pct_gdp', 'Natural-resource rents', 'The value of oil, gas, coal, minerals and timber after extraction or harvesting costs, as a share of GDP.'),
           fp('remittances_pct_gdp', 'Remittances received', 'Money received from abroad through personal transfers and earnings from work overseas, as a share of GDP.'),

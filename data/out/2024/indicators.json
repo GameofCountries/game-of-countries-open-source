@@ -24,6 +24,18 @@
    "value": 0.0193977562950517,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -15.7183027911684,
+   "year": 2020
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -3136733353.20761,
+   "year": 2020
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -235,6 +247,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 6.12127885547297,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 6309847179.39756,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -448,6 +472,18 @@
    "value": 0.0322572749578343,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.39685426330766,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -647909761.360201,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -648,6 +684,18 @@
    "value": 0.49084154971042,
    "year": 2024
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 16.045169836446,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 648906729.550315,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -823,6 +871,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 14.9509659613699,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 86859006126.6167,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -1017,6 +1077,18 @@
    "src": "worldbank",
    "value": 0.000157746419195732,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 0.922150889887919,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 5891404781.67859,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -1230,6 +1302,18 @@
    "value": 2.759777831075e-06,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -6.18880924460226,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1615203083.85318,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -1436,6 +1520,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -7.45715824054234,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -161251104.074074,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -1635,6 +1731,18 @@
    "src": "worldbank",
    "value": 0.786459619916648,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.25591723156743,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -39684920706.554,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -1841,6 +1949,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2.83536557783939,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 15343184473.9539,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -2054,6 +2174,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 6.27617767984307,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4671108000.0,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -2266,6 +2398,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -14.8434840641228,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -451967091.481231,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -2441,6 +2585,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 0.727607777060039,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4882125441.14351,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -2654,6 +2810,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -5.22496569203932,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1330139152.03149,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -2865,6 +3033,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.96877055984496,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -918235190.169741,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -3078,6 +3258,18 @@
    "value": 0.0132526717304666,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.669427813750077,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3013224673.36278,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -3283,6 +3475,18 @@
    "src": "worldbank",
    "value": 0.126365577523338,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.660080064833585,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -751850000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -3490,6 +3694,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4.83346638041051,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2281914893.61701,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -3684,6 +3900,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -6.56161868069676,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1052660800.08814,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -3877,6 +4105,18 @@
    "src": "worldbank",
    "value": 0.301983937935592,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.62214741545808,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1077131129.06248,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -4090,6 +4330,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.09981390446491,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1650282369.39,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -4302,6 +4554,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.6093021779176,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -51757791.5512711,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -4495,6 +4759,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.27985132583604,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -702399397.043212,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -4695,6 +4971,18 @@
    "src": "worldbank",
    "value": 0.0143152350634996,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.98801427062079,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -65312661657.7099,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -4902,6 +5190,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -5.06886376225887,
+   "year": 2017
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -296395806.963393,
+   "year": 2017
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -5089,6 +5389,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 14.5341402303265,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2229654630.44283,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -5289,6 +5601,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -19.5714484860709,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -656788427.114217,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -5495,6 +5819,18 @@
    "src": "worldbank",
    "value": 0.500235146664399,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.50458108479881,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -868764796.204765,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -5884,6 +6220,18 @@
    "value": 0.0730211132400775,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.487852623579787,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -11074626248.6308,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -6077,6 +6425,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 9.31089293076132,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 90308192825.4966,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -6290,6 +6650,18 @@
    "value": 0.0001519770108825,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.16817210444884,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3846330873.8,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -6502,6 +6874,18 @@
    "value": 0.607568894164746,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2.46818591485776,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 462283038233.159,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -6701,6 +7085,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.46811097764034,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3892313520.54065,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -6914,6 +7310,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.28354247246706,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1750019594.42489,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -7126,6 +7534,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.54445231363674,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2719446524.38377,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -7330,6 +7750,18 @@
    "flag": "other_year",
    "src": "worldbank",
    "value": 0.0,
+   "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 11.5738751772006,
+   "year": 2021
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 1715906879.16984,
    "year": 2021
   },
   "electricity_access_pct": {
@@ -7544,6 +7976,18 @@
    "value": 0.725814104210245,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.67708688697606,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -7052217999.62714,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -7755,6 +8199,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -1.69915528127061,
+   "year": 2023
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -24621420.954983,
+   "year": 2023
   },
   "electricity_access_pct": {
    "flag": null,
@@ -7968,6 +8424,18 @@
    "value": 17.1799974804718,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3.94294052915225,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 107000438.963554,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -8167,6 +8635,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.867937963911081,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -839431794.187024,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -8550,6 +9030,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -5.25376384909424,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2064117933.90041,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -8762,6 +9254,18 @@
    "value": 0.0939363572598997,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.69610102238122,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 5886870886.34373,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -8967,6 +9471,18 @@
    "src": "worldbank",
    "value": 0.014480866265137,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 5.81592653829685,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 276159859965.21,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -9174,6 +9690,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 15.2290512885495,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 632332340.687201,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -9368,6 +9896,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -37.8042228948697,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -260426290.74074,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -9549,6 +10089,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 11.2349916440598,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 48651492944.0425,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -9762,6 +10314,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.98151999182261,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3705500000.0,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -9967,6 +10531,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.08149213030868,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2912699281.37229,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -10180,6 +10756,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 5.73002723302821,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 7093909745.33544,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -10391,6 +10979,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -5.68596233493642,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -22121799999.9999,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -10690,6 +11290,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3.34280397978796,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 57839883034.6873,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -10883,6 +11495,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.66768175064238,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -719915328.822224,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -11096,6 +11720,18 @@
    "value": 0.000163832810177573,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.53176480494864,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3791072162.39893,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -11301,6 +11937,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.544866954767853,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1628609773.30448,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -11508,6 +12156,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -8.47773333253209,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -508539132.680525,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -11714,6 +12374,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.325361745840521,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -10336880404.1509,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -11914,6 +12586,18 @@
    "value": 28.5241054661672,
    "year": 2024
   },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 7.09101265822785,
+   "year": 2014
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 22407600.0,
+   "year": 2014
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -12095,6 +12779,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 0.980288664808838,
+   "year": 2015
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 140995975.044941,
+   "year": 2015
   },
   "electricity_access_pct": {
    "flag": null,
@@ -12296,6 +12992,18 @@
    "value": 0.00102273685261212,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.89963250447964,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -107657598012.428,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -12495,6 +13203,18 @@
    "src": "worldbank",
    "value": 0.00790127231235254,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -5.14469784763812,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1758942526.33999,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -12708,6 +13428,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.91923157284387,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1598500831.48758,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -12919,6 +13651,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.01725934517656,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -391820000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -13132,6 +13876,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.99771856113023,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -99793232.382092,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -13343,6 +14099,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -7.36550137505326,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -161732147.347224,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -13714,6 +14482,18 @@
    "value": 0.0146481346149569,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -7.46684975848539,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -19132934244.2613,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -13920,6 +14700,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -21.0853400629482,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -295760160.37037,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -14113,6 +14905,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2.91516242849223,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3300417910.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -14326,6 +15130,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 13.9022287975489,
+   "year": 2023
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 2352049079.19349,
+   "year": 2023
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -14507,6 +15323,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.31420899094408,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1595401881.2199,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -14713,6 +15541,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.66377381548048,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2515869590.60231,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -14926,6 +15766,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.598367468302651,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -145137963.590719,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -15131,6 +15983,18 @@
    "src": "worldbank",
    "value": 0.00936874396198461,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.80830761808362,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4029781176.89752,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -15344,6 +16208,18 @@
    "value": 1.22270966877205,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.614730078804115,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -8583487084.55384,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -15556,6 +16432,18 @@
    "value": 1.28029169863481,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.851524892313243,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -32015418428.3173,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -15761,6 +16649,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 17.0402119941566,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 103644261727.367,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -16168,6 +17068,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3.27538747586599,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 8366499999.99999,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -16368,6 +17280,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.42932676825385,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1137647111.28007,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -16561,6 +17485,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3.00888189977143,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 16316700000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -16774,6 +17710,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 0.757285813021184,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 18119611935.0475,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -16980,6 +17928,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3.08462893163597,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 679063447.641605,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -17161,6 +18121,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -5.37234749292763,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3149183098.59154,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -17349,6 +18321,18 @@
    "src": "worldbank",
    "value": 0.000357494585802386,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4.62202410018022,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 193663188265.458,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -17562,6 +18546,18 @@
    "value": 0.848889916850088,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.33956755795936,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -6819377943.53477,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -17768,6 +18764,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.75858874840526,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2117297553.984,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -17973,6 +18981,18 @@
    "src": "worldbank",
    "value": 0.257836525140979,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -22.6404884388812,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4111881898.69794,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -18186,6 +19206,18 @@
    "value": 0.00480544500071724,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 0.479815694572051,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 222407275.334267,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -18398,6 +19430,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -17.2532586889669,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -59540597.9620731,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -18598,6 +19642,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -12.189028494118,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -136808301.481481,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -18785,6 +19841,18 @@
    "src": "worldbank",
    "value": 0.00109890187258597,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 5.3155427544538,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 99973500000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -18998,6 +20066,18 @@
    "value": 0.0,
    "year": 2020
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 29.025293802042,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 46702599438.6504,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -19202,6 +20282,18 @@
    "flag": null,
    "src": "worldbank",
    "value": 16.771883812878,
+   "year": 2024
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3.1714612688116,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 523384132.161114,
    "year": 2024
   },
   "electricity_access_pct": {
@@ -19416,6 +20508,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -18.5609319262373,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -5659902281.95006,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -19622,6 +20726,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.00584365594897,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -143658312.901362,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -19785,6 +20901,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 4.23484464789464,
+   "year": 2023
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 1864600000.0,
+   "year": 2023
   },
   "electricity_access_pct": {
    "flag": null,
@@ -19961,6 +21089,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.53670013790358,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -40033315.1851851,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -20284,6 +21424,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.21195613729335,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1207303574.2165,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -20496,6 +21648,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4.10564210350276,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 98172529.5966895,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -20690,6 +21854,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.64183860936103,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1417987018.36964,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -20883,6 +22059,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.16166918582642,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1083603295.68172,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -21090,6 +22278,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.45094228309614,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1535479722.9618,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -21289,6 +22489,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.21717573282317,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1976673376.66779,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -21612,6 +22824,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -16.6902725005606,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3038771567.04,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -21823,6 +23047,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.99926800401841,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -703584529.01696,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -22036,6 +23272,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -18.5832015693916,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1308564842.46935,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -22241,6 +23489,18 @@
    "src": "worldbank",
    "value": 0.0161205544445626,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.915203270569426,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -16790722578.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -22448,6 +23708,18 @@
    "value": 19.7789480903662,
    "year": 2024
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 21.700872209917,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 62332652.1982605,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -22635,6 +23907,18 @@
    "src": "worldbank",
    "value": 0.00863232977360442,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.36662651075616,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -429309557.585751,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -22848,6 +24132,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.32105356468804,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1158694563.59332,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -23054,6 +24350,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.977077890490259,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -244265250.560416,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -23254,6 +24562,18 @@
    "value": 0.0464337290823448,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 0.0902156578672671,
+   "year": 2019
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 67720479.4120727,
+   "year": 2019
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -23447,6 +24767,18 @@
    "src": "worldbank",
    "value": 0.14484831357974,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -16.9729571014368,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1404391778.02547,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -23653,6 +24985,18 @@
    "src": "worldbank",
    "value": 4.89275510557756,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -10.4453984769033,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2485434521.30664,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -23866,6 +25210,18 @@
    "value": 3.78124905359831,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -10.9348206451383,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2493130139.18683,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -24077,6 +25433,18 @@
    "src": "worldbank",
    "value": 0.670017115111406,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -9.61189615362757,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1039382012.62756,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -24290,6 +25658,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -6.44062718234406,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1050013442.29992,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -24501,6 +25881,18 @@
    "src": "worldbank",
    "value": 0.0166282857564063,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -15.0776809909239,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1705934761.99079,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -24714,6 +26106,18 @@
    "value": 0.0252334817053191,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.41113239560013,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 5961011180.26051,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -24925,6 +26329,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -14.8658576602969,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2027879990.57899,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -25138,6 +26554,18 @@
    "value": 0.0372529254036624,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -6.08945443545421,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1201436331.53016,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -25350,6 +26778,18 @@
    "value": 0.000478431638825823,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 7.54413457345489,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 19030975715.3095,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -25537,6 +26977,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4.15112169998946,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 817618290.04,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -25731,6 +27183,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 7.76337118047199,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 93713748273.7748,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -25937,6 +27401,18 @@
    "src": "worldbank",
    "value": 0.000758175459027536,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 15.0417961615846,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 75342300464.1387,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -26150,6 +27626,18 @@
    "value": 0.00606226595390929,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3.86821171467739,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1674893574.70445,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -26350,6 +27838,18 @@
    "value": 16.1904761904762,
    "year": 2024
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 5.79750700742541,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 9730153.98650845,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -26525,6 +28025,18 @@
    "src": "worldbank",
    "value": 0.0306624632958425,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.62952800849338,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -12106086039.6825,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -26738,6 +28250,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3.5720604316313,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3825053991.84707,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -26949,6 +28473,18 @@
    "src": "worldbank",
    "value": 0.121668638591279,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 0.124565620188549,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 464287629.58884,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -27162,6 +28698,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 0.425156915446748,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 368005435.549998,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -27373,6 +28921,18 @@
    "src": "worldbank",
    "value": 0.00249271827303621,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2.38859228781389,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 6968754378.40909,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -27586,6 +29146,18 @@
    "value": 0.0944068332804607,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.02127897654362,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -18565085191.85,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -27792,6 +29364,18 @@
    "value": 2.76435784129575,
    "year": 2024
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -15.5327377319141,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -49384000.0,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -27986,6 +29570,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 15.4763187162178,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4767338039.46024,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -28167,6 +29763,18 @@
    "src": "worldbank",
    "value": 0.246377814021137,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 0.327615863350548,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3020000000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -28460,6 +30068,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2.52427765969762,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 7954961306.49373,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -28672,6 +30292,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -3.25034810477718,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1454167367.24308,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -28878,6 +30510,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -18.0999264452663,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2899047118.81186,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -29083,6 +30727,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 17.3425972853026,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 37884615384.6153,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -29296,6 +30952,18 @@
    "value": 0.0241444525656809,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -8.11085515861192,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -31176394244.6403,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -29507,6 +31175,18 @@
    "src": "worldbank",
    "value": 0.612542293942399,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2.89319193394336,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 63258550000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -29720,6 +31400,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -12.4950910421257,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1888141226.97104,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -29932,6 +31624,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.29603148573183,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -16254059643.409,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -30138,6 +31842,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.65471960837971,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2312112595.78862,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -30343,6 +32059,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -17.2949778806088,
+   "year": 2023
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -6071838779.4472,
+   "year": 2023
   },
   "electricity_access_pct": {
    "flag": null,
@@ -30556,6 +32284,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 17.2010838902762,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 98541098111.6072,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -30749,6 +32489,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.18133473457478,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -66230866.3413288,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -30956,6 +32708,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -14.1190349801252,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -984255892.687718,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -31155,6 +32919,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.76497895911378,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -964417195.495698,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -31361,6 +33137,18 @@
    "src": "worldbank",
    "value": 0.0150943420378973,
    "year": 2023
+  },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 21.9928746171677,
+   "year": 2023
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 422553290.272518,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -31684,6 +33472,18 @@
    "value": 0.235195620780373,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.54972917244785,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4104883017.49768,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -31890,6 +33690,18 @@
    "value": 0.0,
    "year": 2015
   },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 7.93071136395419,
+   "year": 2023
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 577900000.0,
+   "year": 2023
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -32083,6 +33895,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -6.31683649881247,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -52113431.0190974,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -32284,6 +34108,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -13.4091537389466,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -570390394.954196,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -32465,6 +34301,18 @@
    "src": "worldbank",
    "value": 0.00515044751380184,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.61427189349135,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -6503081481.78497,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -32672,6 +34520,18 @@
    "value": 0.0258661890048008,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4.54683851339565,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 3320860282.20763,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -32878,6 +34738,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 7.31588285467848,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 44604598998.4471,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -33078,6 +34950,18 @@
    "value": 0.13654443934385,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2.03997544653125,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 101194222.24242,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -33277,6 +35161,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -7.45776668599762,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -166204436.018909,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -33848,6 +35744,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -0.277018884474411,
+   "year": 2020
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -20737721.1240914,
+   "year": 2020
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -34060,6 +35968,18 @@
    "value": 0.0335556904365916,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 4.30950651736623,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 22813903526.9688,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -34271,6 +36191,18 @@
    "src": "worldbank",
    "value": 0.486026357740751,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 6.42365269759176,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 926619205.307403,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -34660,6 +36592,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -32.1739180893902,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -604747463.539632,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -34872,6 +36816,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -5.23695136714166,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -34202153.5076144,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -35072,6 +37028,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2.48996514072687,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 645480397.917488,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -35265,6 +37233,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1.60167924110681,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -823932006.065665,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -35478,6 +37458,18 @@
    "value": 0.0473618807971925,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.956581185006749,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -13027000000.0,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -35684,6 +37676,18 @@
    "value": 15.9163265306122,
    "year": 2015
   },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 34.5690415603969,
+   "year": 2023
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": 20210562.3626166,
+   "year": 2023
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -35861,6 +37865,18 @@
    "src": "worldbank",
    "value": 0.0494009697131187,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2.79193811829877,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2364163480.56248,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -36074,6 +38090,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -8.4495415991114,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4555309015.51849,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -36279,6 +38307,18 @@
    "src": "worldbank",
    "value": 0.336999214543813,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -8.34810030561017,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -15931000000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -36492,6 +38532,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.70644820826179,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -581568363.414655,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -36697,6 +38749,18 @@
    "src": "worldbank",
    "value": 0.165541837941739,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.09115799081665,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1198628000000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -36910,6 +38974,18 @@
    "value": 0.0535648008565471,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.20316651282482,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -5829110658.18892,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -37116,6 +39192,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -17.1401011675198,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -193079430.74074,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -37304,6 +39392,18 @@
    "value": 0.00682557967355252,
    "year": 2014
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.95245575493678,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 2354000000.0,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -37485,6 +39585,18 @@
    "src": "worldbank",
    "value": 0.376818816953012,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 6.33496605552948,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 30175000000.0,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -37685,6 +39797,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -11.0631077358069,
+   "year": 2022
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -127431932.031587,
+   "year": 2022
   },
   "electricity_access_pct": {
    "flag": null,
@@ -37892,6 +40016,18 @@
    "value": 0.0,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 5.57726960445614,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 65574735.4195784,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -38086,6 +40222,18 @@
    "value": 0.379080525110064,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -6.99740052067692,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -783921462.59851,
+   "year": 2024
+  },
   "forest_rents_pct_gdp": {
    "flag": "other_year",
    "src": "worldbank",
@@ -38237,6 +40385,18 @@
    "src": "worldbank",
    "value": 0.0,
    "year": 2018
+  },
+  "current_account_pct_gdp": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -7.72391058547812,
+   "year": 2016
+  },
+  "current_account_usd": {
+   "flag": "other_year",
+   "src": "worldbank",
+   "value": -2418960821.49167,
+   "year": 2016
   },
   "electricity_access_pct": {
    "flag": null,
@@ -38425,6 +40585,18 @@
    "src": "worldbank",
    "value": 2.44110582623372,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -0.613448580964444,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -2578559235.52211,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,
@@ -38638,6 +40810,18 @@
    "value": 0.231179863199288,
    "year": 2021
   },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -4.41103708042777,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": -1116132887.97606,
+   "year": 2024
+  },
   "electricity_access_pct": {
    "flag": null,
    "src": "worldbank",
@@ -38831,6 +41015,18 @@
    "src": "worldbank",
    "value": 0.290130858618712,
    "year": 2021
+  },
+  "current_account_pct_gdp": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 1.20656683007452,
+   "year": 2024
+  },
+  "current_account_usd": {
+   "flag": null,
+   "src": "worldbank",
+   "value": 501200767.466114,
+   "year": 2024
   },
   "electricity_access_pct": {
    "flag": null,

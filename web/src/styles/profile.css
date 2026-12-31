@@ -292,6 +292,7 @@ details.kvd > summary .ib { display: inline-flex; margin-left: 5px; vertical-ali
   .pager-folder .pcard > .pc-sub:first-child { margin-top: 0; }
   .kv-row > span:empty { display: none; }
   .kv-row .cmp-tap { grid-column: 1 / -1; justify-self: end; }
+  .kv-with-detail .cmp-tap { grid-area: 2 / 2; }
 }
 
 @media (max-width: 380px) {
@@ -316,6 +317,7 @@ details.kvd > summary .ib { display: inline-flex; margin-left: 5px; vertical-ali
   @container (max-width: 960px) {
     .kv-row { grid-template-columns: minmax(0, 1fr) auto; }
     .kv-row .cmp-tap, .kv-row > .r > .tiny { grid-column: 1 / -1; grid-row: auto; }
+    .kv-with-detail .cmp-tap { grid-area: 2 / 2; }
   }
   /* Keep the dated percentages aligned with one another and their ranks underneath. */
   #sec-all-energy .kv-row { grid-template-columns: minmax(0, 1fr) auto; }

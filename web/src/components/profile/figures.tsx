@@ -66,6 +66,23 @@ export function profileFigures(data: GameData, profile: ProfileData | null, coun
 
 export type ProfileFigures = ReturnType<typeof profileFigures>;
 
+/** The balance as a share of GDP, with the dollar total and its own rank on a second line.
+ *  The total appears only when both figures cover the same year. */
+export function currentAccountRow({ indicator, formatIndicator, rank, indicatorFor }: ProfileFigures): KvRow {
+  const [usd, usdYear] = indicator('current_account_usd');
+  const year = indicator('current_account_pct_gdp')[1];
+  const place = usdYear === year ? rank((id) => indicatorFor(id, 'current_account_usd'), money) : null;
+  return {
+    k: 'Current account balance',
+    v: formatIndicator('current_account_pct_gdp', (v) => signedSmall(v) + ' of GDP'),
+    y: year,
+    // Non-breaking spaces keep the amount and its rank whole, so a narrow screen wraps between them.
+    detail: usd != null && place ? `${withSign(usd, money(Math.abs(usd))).replace(' ', '\u00a0')} (#${place.rk}\u00a0of\u00a0${place.n})` : undefined,
+    note: `What the country earns from the rest of the world minus what it pays, as a share of GDP. It covers trade, income from investments and work, and transfers such as remittances and aid. A positive balance means a surplus. A negative balance means a deficit.${place ? ' The dollar total is the same balance in current US dollars. Its own rank runs from the largest surplus to the largest deficit.' : ''}`,
+    cmp: rank((id) => indicatorFor(id, 'current_account_pct_gdp'), signedSmall),
+  };
+}
+
 interface TableProps {
   rows: KvRow[];
   year: number;
